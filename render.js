@@ -3,7 +3,7 @@
 // y produce un MP4 H.264/AAC listo para YouTube.
 import { spawn } from "node:child_process";
 import { createWriteStream } from "node:fs";
-import { mkdir, writeFile, rm, stat, readFile } from "node:fs/promises";
+import { mkdir, writeFile, rm, stat, readFile, rename } from "node:fs/promises";
 import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import path from "node:path";
@@ -130,7 +130,7 @@ ScaledBorderAndShadow: yes
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,${fontName},${fontSize},${assColor(sub.color)},${assColor(sub.color)},&H00000000,&H64000000,0,0,0,0,100,100,${box ? 2 : 0},0,1,${outline},${Math.round(outline * 0.4)},2,${Math.round(W * 0.06)},${Math.round(W * 0.06)},${marginV},1
 Style: Box,${fontName},${fontSize},&H00000000,&H00000000,${assColor(sub.highlight)},&H00000000,0,0,0,0,100,100,${box ? 2 : 0},0,3,${boxPad},0,2,${Math.round(W * 0.06)},${Math.round(W * 0.06)},${marginV},1
-${titleStyles(spec)}${chapterStyles(spec)}${subscribeStyles(spec)}
+${titleStyles(spec)}${chapterStyles(spec)}${subscribeStyles(spec)}${brandStyles(spec)}
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 `;
@@ -148,12 +148,15 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     let cur = [];
     for (const w of words) {
       const candidate = [...cur, w].map((x) => x.w.toUpperCase()).join(" ");
-      if (cur.length && (cur.length >= sub.max_words || textW(candidate) > budget)) { chunks.push(cur); cur = []; }
+      // Con estilo de marca, cada línea acaba donde acaba la frase (no se mezcla «TEXAS, SE»)
+      const brk = sub.mode === "current" && cur.length && /[.,;:!?…]$/.test(cur[cur.length - 1].w);
+      if (cur.length && (brk || cur.length >= sub.max_words || textW(candidate) > budget)) { chunks.push(cur); cur = []; }
       cur.push(w);
     }
     if (cur.length) chunks.push(cur);
-    // Palabras clave de la escena: van siempre en amarillo. Sin lista (vídeos antiguos), se resalta la palabra que suena
-    const keys = new Set((sc.keywords || []).flatMap((k) => cleanWords(k)).map(norm).filter((w) => w && !STOP.has(w)));
+    // Palabras clave de la escena: van siempre en amarillo. Sin lista (vídeos antiguos), se resalta la palabra que suena.
+    // Con estilo de marca (sub.mode «current») solo se resalta la palabra que suena, en el color de la marca
+    const keys = new Set(sub.mode === "current" ? [] : (sc.keywords || []).flatMap((k) => cleanWords(k)).map(norm).filter((w) => w && !STOP.has(w)));
     const keyMode = keys.size > 0;
     chunks.forEach((chunk, ci) => {
       const next = chunks[ci + 1]?.[0];
@@ -167,6 +170,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
       chunk.forEach((w, j) => {
         const s = starts[i] + w.s;
         const e = starts[i] + (j < chunk.length - 1 ? chunk[j + 1].s : Math.min(chunkEnd, chunk[j].e + 0.6));
+        // Mientras hay un rótulo grande en pantalla (gancho, tarjeta), no se ponen subtítulos encima
+        if ((spec._bigSpans || []).some(([a, b]) => s >= a - 0.05 && s < b)) return;
         const text = chunk.map((x, n) => {
           const word = assEsc(x.w.toUpperCase());
           const isKey = keyMode && keys.has(norm(x.w));
@@ -188,7 +193,66 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
       });
     });
   });
-  return head + titleEvents(spec, starts) + chapterEvents(spec, starts) + subscribeEvents(spec, total) + lines.join("\n") + "\n";
+  return head + titleEvents(spec, starts) + chapterEvents(spec, starts) + subscribeEvents(spec, total) + brandEvents(spec, total) + lines.join("\n") + "\n";
+}
+// ---------- Estilo de marca (spec.brand): cabecera de serie, créditos de cada foto y rótulos documentales ----------
+// Rótulos por plano (sh.overlay): big = texto grande centrado (gancho), label = lugar y dato, lower = nombre y quién es
+function brandU(spec) { return Math.min(spec.width, spec.height) / 1080; }
+function brandStyles(spec) {
+  const b = spec.brand; if (!b) return "";
+  const u = brandU(spec), acc = assColor(b.accent || "#FF2800");
+  const st = (name, font, size, col, out, back, border, outline, shadow, align, spacing = 0) =>
+    `Style: ${name},${font},${Math.round(size * u)},${col},${col},${out},${back},0,0,0,0,100,100,${spacing},0,${border},${outline},${shadow},${align},0,0,0,1\n`;
+  return st("BHdr", "Montserrat ExtraBold", 28, "&H00FFFFFF", "&H00000000", "&H80000000", 1, 0, Math.round(2 * u), 7, Math.round(4 * u))
+    + st("BBar", "Montserrat ExtraBold", 28, acc, acc, acc, 1, 0, 0, 7)
+    + st("BCred", "Nunito ExtraBold", 20, "&H40FFFFFF", "&H00000000", "&H80000000", 1, Math.max(1, Math.round(1.5 * u)), 0, 9)
+    + st("BBigA", "Montserrat ExtraBold", 50, "&H00FFFFFF", "&H00000000", "&H96000000", 1, 0, Math.round(5 * u), 5, Math.round(10 * u))
+    + st("BBig", "Montserrat ExtraBold", 112, "&H00FFFFFF", "&H00000000", "&H96000000", 1, Math.round(2 * u), Math.round(6 * u), 5)
+    + st("BBigR", "Montserrat ExtraBold", 112, acc, "&H00000000", "&H96000000", 1, Math.round(2 * u), Math.round(6 * u), 5)
+    + st("BLab", "Montserrat ExtraBold", 60, "&H00FFFFFF", "&H00000000", "&H96000000", 1, 0, Math.round(4 * u), 7)
+    + st("BLabD", "Nunito ExtraBold", 34, "&H00FFFFFF", "&H00000000", "&H96000000", 1, Math.max(1, Math.round(2 * u)), Math.round(2 * u), 7)
+    + st("BLowN", "Montserrat ExtraBold", 60, "&H00FFFFFF", acc, "&H00000000", 3, Math.round(14 * u), 0, 7)
+    + st("BLowD", "Nunito ExtraBold", 32, "&H00FFFFFF", "&H00000000", "&H96000000", 1, Math.max(1, Math.round(2 * u)), Math.round(2 * u), 7);
+}
+function brandEvents(spec, total) {
+  const b = spec.brand; if (!b) return "";
+  const W = spec.width, H = spec.height, u = brandU(spec), v = W < H;
+  const L = Math.round(W * (v ? 0.059 : 0.035)), Y = Math.round(H * (v ? 0.078 : 0.07));
+  const out = [];
+  const T = (a, e) => `${assTime(a)},${assTime(Math.max(e, a + 0.05))}`;
+  const series = assEsc(String(b.series || "").toUpperCase());
+  if (series) {
+    const bh = Math.round(40 * u), bw = Math.round(8 * u);
+    out.push(`Dialogue: 7,${T(0.3, total)},BBar,,0,0,0,,{\\pos(${L},${Y - Math.round(6 * u)})\\fad(400,0)\\p1}m 0 0 l ${bw} 0 ${bw} ${bh} 0 ${bh}{\\p0}`);
+    out.push(`Dialogue: 7,${T(0.3, total)},BHdr,,0,0,0,,{\\pos(${L + bw + Math.round(16 * u)},${Y})\\fad(400,0)}${series}`);
+  }
+  const shots = spec.scenes.flatMap((sc) => sc.shots || []);
+  for (const sh of shots) {
+    if (sh._t0 == null) continue;
+    const a = sh._t0, e = sh._t1;
+    if (b.credits !== false && sh.credit) out.push(`Dialogue: 7,${T(a, e)},BCred,,0,0,0,,{\\pos(${W - Math.round(W * (v ? 0.052 : 0.03))},${Y + Math.round(56 * u)})}${assEsc(String(sh.credit).slice(0, 70))}`);
+    const o = sh.overlay; if (!o || !(o.a || o.b)) continue;
+    const A = assEsc(String(o.a || "")), B = assEsc(String(o.b || ""));
+    if (o.type === "big") {
+      const cy = Math.round(H * (v ? 0.42 : 0.45));
+      if (A) out.push(`Dialogue: 8,${T(a, e)},BBigA,,0,0,0,,{\\pos(${W / 2},${cy - Math.round(95 * u)})\\fad(150,100)\\fscx108\\fscy108\\t(0,250,\\fscx100\\fscy100)}${A.toUpperCase()}`);
+      if (B) {
+        const k = Math.min(100, Math.floor((W * 0.9) / Math.max(1, B.length * 112 * u * 0.72) * 100));
+        out.push(`Dialogue: 8,${T(a, e)},${o.red ? "BBigR" : "BBig"},,0,0,0,,{\\pos(${W / 2},${cy + Math.round(30 * u)})\\fad(120,100)\\fscx${Math.round(k * 1.08)}\\fscy${Math.round(k * 1.08)}\\t(0,250,\\fscx${k}\\fscy${k})\\q0}${B.toUpperCase()}`);
+      }
+    } else if (o.type === "label") {
+      const y0 = Math.round(H * (v ? 0.156 : 0.2));
+      out.push(`Dialogue: 8,${T(a + 0.2, e)},BLab,,0,0,0,,{\\pos(${L},${y0})\\fad(300,150)}${A.toUpperCase()}`);
+      const lw = Math.round(44 * u), lh = Math.max(3, Math.round(4 * u));
+      out.push(`Dialogue: 8,${T(a + 0.35, e)},BBar,,0,0,0,,{\\pos(${L},${y0 + Math.round(92 * u)})\\fad(300,150)\\p1}m 0 0 l ${lw} 0 ${lw} ${lh} 0 ${lh}{\\p0}`);
+      if (B) out.push(`Dialogue: 8,${T(a + 0.35, e)},BLabD,,0,0,0,,{\\pos(${L + lw + Math.round(14 * u)},${y0 + Math.round(72 * u)})\\fad(300,150)}${B}`);
+    } else if (o.type === "lower") {
+      const y0 = Math.round(H * (v ? 0.485 : 0.62));
+      out.push(`Dialogue: 8,${T(a + 0.15, e)},BLowN,,0,0,0,,{\\pos(${L + Math.round(14 * u)},${y0})\\fad(250,150)}${A.toUpperCase()}`);
+      if (B) out.push(`Dialogue: 8,${T(a + 0.3, e)},BLowD,,0,0,0,,{\\pos(${L},${y0 + Math.round(100 * u)})\\fad(250,150)}${B}`);
+    }
+  }
+  return out.length ? out.join("\n") + "\n" : "";
 }
 // Botón «Suscríbete» animado en los últimos segundos: aparece con un salto, se «pulsa» y pasa a «Suscrito»
 function subscribeSize(spec) { return Math.round(Math.min(spec.width, spec.height) * 0.075); }
@@ -340,7 +404,8 @@ export async function render(spec, workdir, progress = () => {}) {
     if (stills.has(key)) return stills.get(key);
     const job = (async () => {
       const out = path.join(workdir, `still${stills.size}.png`);
-      let contain = sh.fit === "contain";
+      // Estilo de marca: las fotos de archivo ocupan toda la pantalla (sin la versión difuminada detrás)
+      let contain = sh.fit === "contain" && !spec.brand?.fullbleed;
       if (contain) {
         const [iw, ih] = await probeSize(sh._file);
         if (iw && ih && Math.abs(iw / ih - W / H) / (W / H) < 0.15) contain = false; // casi el mismo formato: basta con recortar
@@ -378,6 +443,7 @@ export async function render(spec, workdir, progress = () => {}) {
       const sh = sc.shots[k];
       const d = Math.max(0.3, cuts[k + 1] - cuts[k]);
       const frames = Math.max(2, Math.round(d * FPS));
+      sh._t0 = starts[i] + cuts[k]; sh._t1 = starts[i] + cuts[k + 1];
       const out = path.join(workdir, `p${i}_${k}.mp4`);
       const rf = sh.reframe;
       const fx = Math.min(0.85, Math.max(0.15, Number(rf?.x ?? 0.5)));
@@ -418,6 +484,7 @@ export async function render(spec, workdir, progress = () => {}) {
   // 3) Unión con fundidos y subtítulos quemados
   progress(62, "Uniendo escenas y subtítulos");
   const assFile = path.join(workdir, "subs.ass");
+  spec._bigSpans = spec.brand ? scenes.flatMap((sc) => sc.shots.filter((sh) => sh.overlay?.type === "big" && sh._t0 != null).map((sh) => [sh._t0, sh._t1])) : [];
   await writeFile(assFile, spec.subtitles?.enabled === false ? "" : buildAss(spec, starts, total));
   const vin = scenes.flatMap((_, i) => ["-i", path.join(workdir, `c${i}.mp4`)]);
   const parts = scenes.map((_, i) => `[${i}:v]settb=AVTB,fps=${FPS}[s${i}]`);
@@ -484,8 +551,27 @@ export async function render(spec, workdir, progress = () => {}) {
   progress(95, "Empaquetando");
   const final = path.join(workdir, "final.mp4");
   await run("ffmpeg", ["-y", "-v", "error", "-i", videoOnly, "-i", audio, "-map", "0:v", "-map", "1:a", "-c", "copy", "-shortest", "-movflags", "+faststart", final]);
+  // Estilo de marca: final con el logo animado (vídeo con su propio sonido) pegado al final
+  let dur = total;
+  if (spec.brand?.outro_url) {
+    try {
+      progress(97, "Añadiendo el final de marca");
+      const outroFile = await download(spec.brand.outro_url, path.join(workdir, "outro.mp4"));
+      const od = (await probeDuration(outroFile)) || 0;
+      if (od > 0.5) {
+        const withOutro = path.join(workdir, "final_outro.mp4");
+        const norm = (n) => `[${n}:v]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},fps=${FPS},setsar=1,format=yuv420p[v${n}];[${n}:a]aresample=48000,aformat=channel_layouts=stereo[a${n}]`;
+        await run("ffmpeg", ["-y", "-v", "error", "-i", final, "-i", outroFile, "-filter_complex", `${norm(0)};${norm(1)};[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]`,
+          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", PRESET, "-crf", "18", "-pix_fmt", "yuv420p", "-profile:v", "high",
+          "-g", gop, "-keyint_min", gop, "-sc_threshold", "0", "-c:a", "aac", "-b:a", "384k", "-ar", "48000", "-movflags", "+faststart", withOutro]);
+        await rm(final, { force: true });
+        await rename(withOutro, final);
+        dur = total + od;
+      }
+    } catch (e) { progress(97, `Final de marca no disponible: ${e.message}`); }
+  }
   const st = await stat(final);
-  return { file: final, duration: total, size: st.size };
+  return { file: final, duration: dur, size: st.size };
 }
 
 export async function cleanup(dir) { await rm(dir, { recursive: true, force: true }); }

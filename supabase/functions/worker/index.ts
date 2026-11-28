@@ -622,7 +622,7 @@ function normalizeScene(sc: any) {
     let type = VTYPES.includes(x.visual_type) ? x.visual_type : "ai";
     if (type === "reframe" && k === 0 && !sc.n) type = "ai";
     const rf = type === "reframe" ? { x: Number(x.reframe?.x ?? 0.5), y: Number(x.reframe?.y ?? 0.4), zoom: Number(x.reframe?.zoom ?? 1.5) } : null;
-    return { line: String(x.line).trim(), visual_type: type, visual_prompt: x.visual_prompt ?? "", stock_query: x.stock_query ?? "", archive_query: x.archive_query ?? "", reframe: rf };
+    return { line: String(x.line).trim(), visual_type: type, visual_prompt: x.visual_prompt ?? "", stock_query: x.stock_query ?? "", archive_query: x.archive_query ?? "", reframe: rf, ...(x.animate ? { animate: true, ...(x.anim_prompt ? { anim_prompt: String(x.anim_prompt) } : {}) } : {}) };
   });
   const keywords = (Array.isArray(sc.keywords) ? sc.keywords : []).map((k: unknown) => String(k).trim()).filter(Boolean).slice(0, 4);
   // deno-lint-ignore no-explicit-any
@@ -1243,6 +1243,118 @@ async function commons(query: string, used: Set<string>) {
   } catch (_) { /* se usa el enlace original */ }
   return best;
 }
+// Vídeo real gratis (sin clave): Wikimedia Commons y NASA. Se guarda una copia propia (Wikimedia corta las descargas masivas)
+const UA = { "User-Agent": "FacelessStudio/1.0 (https://github.com/indoorwall/faceless-render)" };
+async function copyVideo(url: string, tag: string) {
+  const head = await fetch(url, { method: "HEAD", headers: UA }).catch(() => null);
+  const len = Number(head?.headers.get("content-length") ?? 0);
+  if (len > 60e6) return null; // demasiado grande para copiarlo en la función
+  const r = await fetch(url, { headers: UA });
+  if (!r.ok) return null;
+  const bytes = new Uint8Array(await r.arrayBuffer());
+  if (bytes.length > 60e6) return null;
+  const webm = /\.webm/i.test(url);
+  const h = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-1", new TextEncoder().encode(url)))).map((b) => b.toString(16).padStart(2, "0")).join("");
+  return await upload(`${tag}/${h}.${webm ? "webm" : "mp4"}`, bytes, webm ? "video/webm" : "video/mp4");
+}
+async function commonsVideo(query: string, used: Set<string>) {
+  const u = new URL("https://commons.wikimedia.org/w/api.php");
+  u.search = new URLSearchParams({ action: "query", format: "json", generator: "search", gsrsearch: `${query} filetype:video`, gsrnamespace: "6", gsrlimit: "15", prop: "videoinfo", viprop: "url|size|mime|extmetadata|derivatives" }).toString();
+  const r = await fetch(u, { headers: UA });
+  if (!r.ok) throw new Error(`Wikimedia ${r.status}`);
+  const d = await r.json();
+  // deno-lint-ignore no-explicit-any
+  const pages: any[] = Object.values(d?.query?.pages ?? {}).sort((a: any, b: any) => (a.index ?? 0) - (b.index ?? 0));
+  // deno-lint-ignore no-explicit-any
+  let best: any = null; let bestScore = 0;
+  for (const p of pages) {
+    const vi = p.videoinfo?.[0]; if (!vi) continue;
+    const md = vi.extmetadata ?? {};
+    const lic = stripHtml(md.LicenseShortName?.value);
+    if (!/^(public domain|pd|cc0|cc by)/i.test(lic) || /nc|nd/i.test(lic)) continue;
+    if (Number(vi.duration ?? md.Duration?.value ?? 0) > 1800) continue;
+    // deno-lint-ignore no-explicit-any
+    const ders: any[] = (vi.derivatives ?? []).filter((x: any) => /webm|mp4/.test(String(x.type)) && Number(x.height ?? 0) >= 360 && Number(x.height ?? 0) <= 1080);
+    ders.sort((a, b) => Math.abs(Number(a.height) - 720) - Math.abs(Number(b.height) - 720));
+    const url = ders[0]?.src || (/webm|mp4/.test(vi.mime ?? "") && (vi.size ?? 0) < 60e6 ? vi.url : null);
+    if (!url || used.has(url)) continue;
+    const text = `${p.title} ${stripHtml(md.ObjectName?.value)} ${stripHtml(md.ImageDescription?.value).slice(0, 600)} ${stripHtml(md.Categories?.value)}`;
+    const sc = matchScore(query, text);
+    if (sc > bestScore) { bestScore = sc; best = { url, kind: "video", fit: "cover", match: sc, credit: { title: stripHtml(md.ObjectName?.value || p.title?.replace(/^File:/, "")).slice(0, 90), author: stripHtml(md.Artist?.value).slice(0, 80) || "Autor desconocido", license: lic, source: vi.descriptionurl } }; }
+  }
+  const need = keyWords(query).filter((w) => !/^\d+s?$/.test(w)).length <= 2 ? 1 : 0.5;
+  if (!best || bestScore < need) return null;
+  const own = await copyVideo(best.url, "commons_v").catch(() => null);
+  if (!own) return null;
+  best.src = best.url; best.url = own;
+  return best;
+}
+async function nasaVideo(query: string, used: Set<string>) {
+  const r = await fetch(`https://images-api.nasa.gov/search?media_type=video&q=${encodeURIComponent(query)}`);
+  if (!r.ok) throw new Error(`NASA ${r.status}`);
+  const d = await r.json();
+  for (const it of (d?.collection?.items ?? []).slice(0, 10)) {
+    const meta = it.data?.[0] ?? {};
+    if (matchScore(query, `${meta.title ?? ""} ${String(meta.description ?? "").slice(0, 600)} ${(meta.keywords ?? []).join(" ")}`) < 0.5) continue;
+    const m = await fetch(it.href).then((x) => x.ok ? x.json() : []).catch(() => []);
+    // deno-lint-ignore no-explicit-any
+    const files: string[] = (m as any[]).filter((x) => typeof x === "string" && /\.mp4$/i.test(x));
+    const pick = files.find((x) => /~mobile\.mp4$/i.test(x)) ?? files.find((x) => /~small\.mp4$/i.test(x)) ?? files.find((x) => /~medium\.mp4$/i.test(x));
+    if (!pick || used.has(pick)) continue;
+    const own = await copyVideo(pick.replace(/^http:/, "https:"), "nasa_v").catch(() => null);
+    if (!own) continue;
+    return { url: own, src: pick, kind: "video", fit: "cover", credit: { title: String(meta.title ?? "NASA").slice(0, 90), author: "NASA", license: "Public domain", source: `https://images.nasa.gov/details/${meta.nasa_id}` } };
+  }
+  return null;
+}
+// Animación con IA (fal.ai, cola asíncrona): convierte la imagen de un plano marcado con «animate» en un clip de 5 s
+async function falVideoModel() {
+  const { data } = await sb.from("app_config").select("value").eq("key", "fal_video_model").maybeSingle();
+  return String(data?.value ?? "fal-ai/kling-video/v1.6/standard/image-to-video");
+}
+// Devuelve true si queda alguna animación en curso
+// deno-lint-ignore no-explicit-any
+async function animateShots(job: Job, v: any, short: boolean) {
+  if (!KEYS["FAL_KEY"]) return false;
+  const { data: scs } = await sb.from("scenes").select("id,n,shots").eq("video_id", v.id).order("n");
+  let pending = false; const model = await falVideoModel();
+  const H = { Authorization: `Key ${key("FAL_KEY")}`, "Content-Type": "application/json" };
+  for (const sc of scs ?? []) {
+    let changed = false;
+    for (const sh of sc.shots ?? []) {
+      if (!sh.animate || sh.anim_done || !sh.media_url || sh.media_kind === "video") continue;
+      try {
+        if (!sh.anim_req) {
+          await reserve("fal_video", 1);
+          const prompt = `${String(sh.anim_prompt || sh.visual_prompt || sh.line).slice(0, 400)}. Subtle cinematic motion, slow camera push-in, natural movement (wind, snow, clouds), no text, no new objects.`;
+          const r = await fetch(`https://queue.fal.run/${model}`, { method: "POST", headers: H, body: JSON.stringify({ prompt, image_url: String(sh.media_url).split("?")[0], duration: "5", aspect_ratio: short ? "9:16" : "16:9" }) });
+          if (!r.ok) { await unreserve("fal_video", 1); throw new Error(`fal vídeo ${r.status}: ${(await r.text()).slice(0, 160)}`); }
+          const q = await r.json();
+          sh.anim_req = { status_url: q.status_url, response_url: q.response_url, at: Date.now() };
+          changed = true; pending = true; continue;
+        }
+        const st = await fetch(sh.anim_req.status_url, { headers: H }).then((x) => x.json());
+        if (st.status === "COMPLETED") {
+          const res = await fetch(sh.anim_req.response_url, { headers: H }).then((x) => x.json());
+          const url = res?.video?.url;
+          if (!url) throw new Error("fal vídeo sin resultado");
+          const bytes = new Uint8Array(await (await fetch(url)).arrayBuffer());
+          const own = await upload(`${v.id}/anim_${String(sc.n).padStart(3, "0")}_${(sc.shots ?? []).indexOf(sh)}_${Date.now()}.mp4`, bytes, "video/mp4");
+          Object.assign(sh, { still_url: sh.media_url, media_url: own, media_kind: "video", fit: "cover", reframe: null, anim_done: true });
+          changed = true;
+        } else if (Date.now() - Number(sh.anim_req.at ?? 0) > 20 * 60e3) {
+          sh.anim_done = true; sh.anim_error = "tiempo agotado"; changed = true;
+        } else pending = true;
+      } catch (e) {
+        if (e instanceof OverBudget) throw e;
+        sh.anim_done = true; sh.anim_error = String((e as Error).message ?? e).slice(0, 200); changed = true;
+        await log(job, `No se pudo animar el plano «${String(sh.line).slice(0, 50)}»: se queda la imagen fija (${sh.anim_error})`, "warn");
+      }
+    }
+    if (changed) await sb.from("scenes").update({ shots: sc.shots }).eq("id", sc.id);
+  }
+  return pending;
+}
 // Prompt de imagen siempre con contexto: nunca se genera a partir de la frase suelta (salían imágenes sin relación)
 // deno-lint-ignore no-explicit-any
 function ctxPrompt(sh: any, v: any, ch: any) {
@@ -1317,6 +1429,12 @@ async function stepVisuals(job: Job) {
       if (!media && (type === "stock_photo" || type === "stock_video") && KEYS["PIXABAY_API_KEY"]) {
         const q = sh.stock_query || sh.visual_prompt?.split(",")[0] || v.idea_title;
         try { media = await pixabay(type === "stock_video" ? "video" : "photo", q, short, used); if (!media && type === "stock_video") media = await pixabay("photo", q, short, used); } catch (_) { /* sigue */ }
+      }
+      // Vídeo real sin clave: Wikimedia Commons y NASA
+      if (!media && type === "stock_video") {
+        const q = sh.stock_query || sh.visual_prompt?.split(",")[0] || v.idea_title;
+        try { media = await commonsVideo(q, used); } catch (_) { /* sigue */ }
+        if (!media) { try { media = await nasaVideo(q, used); } catch (_) { /* sigue */ } }
       }
       if (!media && (type === "stock_photo" || type === "stock_video") && sh.stock_query) {
         try { media = await commons(sh.stock_query, used); } catch (_) { /* sigue */ }
@@ -1407,6 +1525,8 @@ async function stepVisuals(job: Job) {
       const baseDesc = String(v.description ?? "").split(/\n\n(?:Imágenes de archivo|Archive images|Imagens de arquivo):/)[0];
       await sb.from("videos").update({ description: `${baseDesc}\n\n${lbl}:\n${lines.join("\n")}`.trim() }).eq("id", v.id);
     }
+    // Planos marcados para animar: se esperan (la cola de fal tarda 1-3 min por clip)
+    if (await animateShots(job, v, short)) { await sb.from("videos").update({ stage: "Animando planos con IA" }).eq("id", v.id); throw new Pending(); }
     await enqueue("visual_check", { video_id: v.id }); await log(job, "Visuales terminados");
   }
 }

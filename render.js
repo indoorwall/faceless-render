@@ -551,24 +551,35 @@ export async function render(spec, workdir, progress = () => {}) {
   progress(95, "Empaquetando");
   const final = path.join(workdir, "final.mp4");
   await run("ffmpeg", ["-y", "-v", "error", "-i", videoOnly, "-i", audio, "-map", "0:v", "-map", "1:a", "-c", "copy", "-shortest", "-movflags", "+faststart", final]);
-  // Estilo de marca: final con el logo animado (vídeo con su propio sonido) pegado al final
+  // Estilo de marca: intro (solo largos) y final con el logo animado (vídeos con su propio sonido) pegados al principio y al final
   let dur = total;
-  if (spec.brand?.outro_url) {
+  if (spec.brand?.outro_url || spec.brand?.intro_url) {
     try {
-      progress(97, "Añadiendo el final de marca");
-      const outroFile = await download(spec.brand.outro_url, path.join(workdir, "outro.mp4"));
-      const od = (await probeDuration(outroFile)) || 0;
-      if (od > 0.5) {
-        const withOutro = path.join(workdir, "final_outro.mp4");
-        const norm = (n) => `[${n}:v]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},fps=${FPS},setsar=1,format=yuv420p[v${n}];[${n}:a]aresample=48000,aformat=channel_layouts=stereo[a${n}]`;
-        await run("ffmpeg", ["-y", "-v", "error", "-i", final, "-i", outroFile, "-filter_complex", `${norm(0)};${norm(1)};[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]`,
-          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", PRESET, "-crf", "18", "-pix_fmt", "yuv420p", "-profile:v", "high",
-          "-g", gop, "-keyint_min", gop, "-sc_threshold", "0", "-c:a", "aac", "-b:a", "384k", "-ar", "48000", "-movflags", "+faststart", withOutro]);
-        await rm(final, { force: true });
-        await rename(withOutro, final);
-        dur = total + od;
+      progress(97, "Añadiendo la intro y el final de marca");
+      const parts = [];
+      let extra = 0;
+      for (const [k, u] of [["intro", spec.brand.intro_url], ["main", null], ["outro", spec.brand.outro_url]]) {
+        if (k === "main") { parts.push(final); continue; }
+        if (!u) continue;
+        try {
+          const f = await download(u, path.join(workdir, `${k}.mp4`));
+          const d = (await probeDuration(f)) || 0;
+          if (d > 0.5) { parts.push(f); extra += d; }
+        } catch (e) { progress(97, `${k === "intro" ? "Intro" : "Final"} de marca no disponible: ${e.message}`); }
       }
-    } catch (e) { progress(97, `Final de marca no disponible: ${e.message}`); }
+      if (parts.length > 1) {
+        const withBrand = path.join(workdir, "final_brand.mp4");
+        const norm = (n) => `[${n}:v]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},fps=${FPS},setsar=1,format=yuv420p[v${n}];[${n}:a]aresample=48000,aformat=channel_layouts=stereo[a${n}]`;
+        const ins = parts.flatMap((f) => ["-i", f]);
+        const fc = parts.map((_, i) => norm(i)).join(";") + ";" + parts.map((_, i) => `[v${i}][a${i}]`).join("") + `concat=n=${parts.length}:v=1:a=1[v][a]`;
+        await run("ffmpeg", ["-y", "-v", "error", ...ins, "-filter_complex", fc,
+          "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", PRESET, "-crf", "18", "-pix_fmt", "yuv420p", "-profile:v", "high",
+          "-g", gop, "-keyint_min", gop, "-sc_threshold", "0", "-c:a", "aac", "-b:a", "384k", "-ar", "48000", "-movflags", "+faststart", withBrand]);
+        await rm(final, { force: true });
+        await rename(withBrand, final);
+        dur = total + extra;
+      }
+    } catch (e) { progress(97, `Marca no disponible: ${e.message}`); }
   }
   const st = await stat(final);
   return { file: final, duration: dur, size: st.size };

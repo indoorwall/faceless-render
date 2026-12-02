@@ -1618,7 +1618,7 @@ async function stepRender(job: Job) {
     const outro = brand ? (sh ? brand.outro_short_url : brand.outro_long_url) : null;
     const spec = {
       id: v.id, width: sh ? 1080 : 1920, height: sh ? 1920 : 1080, fps: 30, transition: 0.5,
-      ...(brand ? { brand: { series: v.script?.series || brand.series || "", accent: brand.accent ?? "#FF2800", fullbleed: brand.fullbleed !== false, credits: brand.credits !== false, outro_url: outro ?? null } } : {}),
+      ...(brand ? { brand: { series: v.script?.series || brand.series || "", accent: brand.accent ?? "#FF2800", fullbleed: brand.fullbleed !== false, credits: brand.credits !== false, outro_url: outro ?? null, intro_url: sh ? null : (brand.intro_long_url ?? null) } } : {}),
       upload_url: signed.signedUrl,
       // deno-lint-ignore no-explicit-any
       scenes: (scenes ?? []).map((s) => ({ media_url: s.media_url, media_kind: s.media_kind, audio_url: s.audio_url, sfx_url: s.sfx_url, narration: s.narration, voice_duration: s.audio_duration, words: s.words, keywords: s.keywords ?? [], shots: (s.shots ?? []).map((x: any) => ({ media_url: x.media_url, media_kind: x.media_kind, fit: x.fit ?? "cover", reframe: x.reframe ?? null, line: x.line, ...(brand ? { overlay: x.overlay ?? null, credit: creditLine(x.credit) } : {}) })) })),

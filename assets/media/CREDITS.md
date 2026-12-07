@@ -3,3 +3,55 @@
 - naranjo_cara_norte.jpg — "La cara norte del Picu Urriellu.jpg", Davidfase, CC BY-SA 2.5, Wikimedia Commons
 - naranjo_noche.jpg — "Urriellu.jpg", Juan lacruz, CC BY 3.0 / GFDL, Wikimedia Commons (reducida)
 - naranjo_niebla.jpg — "Pico Urriello.JPG", Florentino Alonso, CC BY-SA 3.0 / GFDL, Wikimedia Commons
+
+## Cervino 1865 (vídeo largo Indoorwall)
+Encuadradas a 1920x1080 (las verticales, sobre fondo desenfocado de la misma imagen).
+
+- cerv_1.jpg — "Matterhorn ascent Dore.jpg", Gustave Doré, Dominio público, Wikimedia Commons
+- cerv_4.jpg — "Catastrophe arrivée le 14 juillet au mont Cervin (Alpes Italiennes). (D’après le croquis de M. Pajot.).png", Jules Férat y Léonce Petit, Dominio público, Wikimedia Commons
+- cerv_5.jpg — "MatterhornZermattEdwardWhymper1865 crop.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_6.jpg — "Page 008 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_7.jpg — "Page 450 - Scrambles amongst the Alps - Whymper.jpg", Josiah Wood Whymper, Dominio público, Wikimedia Commons
+- cerv_8.jpg — "Page 452 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_9.jpg — "Page 455 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_10.jpg — "Page 458 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_11.jpg — "Page 463 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_12.jpg — "Page 465 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_16.jpg — "Page 222 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_18.jpg — "Page 123 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_20.jpg — "Page 311 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_21.jpg — "Page 338 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_28.jpg — "Page 157 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_29.jpg — "Page 166 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_30.jpg — "Page 216 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_31.jpg — "Page 125 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_32.jpg — "Page 160 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_43.jpg — "Charles Hudson.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_44.jpg — "Lord Francis Douglas.jpg", Edward Whymper, Dominio público, Wikimedia Commons
+- cerv_46.jpg — "Edward Whymper Calkin.jpg", George Lance Calkin, Dominio público, Wikimedia Commons
+- cerv_47.jpg — "Edward Whymper 1910.jpg", Frédéric Boissonnas, Dominio público, Wikimedia Commons
+- cerv_58.jpg — "Unfall am Matterhorn 14. Juli 1865, Rechtsgrund und Beschluss des Bezirksgerichts.jpg", Bezirksgericht Visp (archivo Christian Imboden), CC BY-SA 4.0, Wikimedia Commons
+- cerv_59.jpg — "Edward Whympers Antworten 12, 13 und 14 des diesbezüglichen Verhörs vom Juli 1865 , Gerichtsschreiber Donat Andenmatten.jpg", Donat Andenmatten, Bezirksgericht Visp (archivo Christian Imboden), CC BY-SA 4.0, Wikimedia Commons
+- cerv_61.jpg — "Matterhorn Museum Seil.JPG", Adrian Michael, CC BY 3.0, Wikimedia Commons
+- cerv_62.jpg — "MATTERHORN MUSEUM ZERMATLANTIS Seil der Erstbesteiger zerrissen.jpg", Evelyscher, CC BY-SA 4.0, Wikimedia Commons
+- cerv_65.jpg — "Matterhorn Museum Ausrüstung.JPG", Adrian Michael, CC BY 3.0, Wikimedia Commons
+- cerv_69.jpg — "The memorial to Charles Hudson.jpg", Tom N Waugh, CC BY-SA 4.0, Wikimedia Commons
+- cerv_71.jpg — "Taugwalder.jpg", Kogo, CC BY-SA 3.0, Wikimedia Commons
+- cerv_72.jpg — "Zermatt Bergsteigerfriedhof Taugwalder.jpg", Whgler, CC BY-SA 4.0, Wikimedia Commons
+- cerv_83.jpg — "Chamonix-Mont-Blanc -- Cimetière (Edward Whymper).JPG", AntonyB, CC BY 3.0, Wikimedia Commons
+- cerv_86.jpg — "View of the Matterhorn from Zermatt.jpg", CaramelizedOnions, CC BY-SA 4.0, Wikimedia Commons
+- cerv_87.jpg — "Peak of the Matterhorn, seen from Zermatt, Switzerland.jpg", Alps, Dominio público, Wikimedia Commons
+- cerv_90.jpg — "Matterhorn by Juan Rubiano.jpg", Juan Rubiano, CC BY 2.0, Wikimedia Commons
+- cerv_91.jpg — "Matterhorn (north face).jpg", Franco Pecchio, CC BY 2.0, Wikimedia Commons
+- cerv_93.jpg — "Hörnlihütte weg.jpg", The hiker, CC BY-SA 3.0, Wikimedia Commons
+- cerv_94.jpg — "Matterhorn und hoernlihuette august 2010.JPG", Simplon2010, Dominio público, Wikimedia Commons
+- cerv_97.jpg — "Matterhorn from the south.jpg", Cortomaltese, CC BY 2.0, Wikimedia Commons
+- cerv_98.jpg — "Matterhorn from Cervinia.jpg", The hiker, CC BY-SA 3.0, Wikimedia Commons
+- cerv_100.jpg — "Matterhorn, south face.jpg", Giustino, CC BY 2.0, Wikimedia Commons
+- cerv_103.jpg — "Testa Cervino.JPG", Bertubertu, CC BY-SA 3.0, Wikimedia Commons
+- cerv_104.jpg — "On the summit.jpg", oargi, CC BY-SA 2.0, Wikimedia Commons
+- cerv_109.jpg — "Matterhorn and waterfall.jpg", Jeff Pang, CC BY 2.0, Wikimedia Commons
+- cerv_115.jpg — "Aerial image of Matterhorn (view from the north).jpg", Carsten Steger, CC BY-SA 4.0, Wikimedia Commons
+- cerv_116.jpg — "Aerial image of Matterhorn (view from the south).jpg", Carsten Steger, CC BY-SA 4.0, Wikimedia Commons
+- cerv_117.jpg — "Aerial image of Matterhorn (view from the northwest).jpg", Carsten Steger, CC BY-SA 4.0, Wikimedia Commons
+- cerv_122.jpg — "Compton, 1879, Matterhorn.jpg", Edward Theodore Compton, Dominio público, Wikimedia Commons

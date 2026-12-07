@@ -56,3 +56,11 @@ Encuadradas a 1920x1080 (las verticales, sobre fondo desenfocado de la misma ima
 - cerv_116.jpg — "Aerial image of Matterhorn (view from the south).jpg", Carsten Steger, CC BY-SA 4.0, Wikimedia Commons
 - cerv_117.jpg — "Aerial image of Matterhorn (view from the northwest).jpg", Carsten Steger, CC BY-SA 4.0, Wikimedia Commons
 - cerv_122.jpg — "Compton, 1879, Matterhorn.jpg", Edward Theodore Compton, Dominio público, Wikimedia Commons
+
+## Cervino — Shorts tráiler (originales verticales, Wikimedia Commons)
+- cervs_1.jpg — "Matterhorn ascent Dore.jpg", Gustave Doré, Dominio público
+- cervs_2.jpg — "Matterhorn disaster Dore.jpg", Gustave Doré (1865), Dominio público
+- cervs_5.jpg, cervs_9.jpg, cervs_21.jpg, cervs_28.jpg, cervs_29.jpg, cervs_31.jpg, cervs_10.jpg, cervs_11.jpg, cervs_12.jpg — grabados de "Scrambles amongst the Alps" (1871), Edward Whymper, Dominio público
+- cervs_61.jpg — "Matterhorn Museum Seil.JPG", Adrian Michael, CC BY 3.0
+- cervs_62.jpg — "MATTERHORN MUSEUM ZERMATLANTIS Seil der Erstbesteiger zerrissen.jpg", Evelyscher, CC BY-SA 4.0
+- cervs_91.jpg — "Matterhorn (north face).jpg", Franco Pecchio, CC BY 2.0

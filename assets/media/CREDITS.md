@@ -8,6 +8,7 @@
 Encuadradas a 1920x1080 (las verticales, sobre fondo desenfocado de la misma imagen).
 
 - cerv_1.jpg — "Matterhorn ascent Dore.jpg", Gustave Doré, Dominio público, Wikimedia Commons
+- cerv_2.jpg — "Matterhorn disaster Dore.jpg", Gustave Doré (1865), Dominio público, Wikimedia Commons
 - cerv_4.jpg — "Catastrophe arrivée le 14 juillet au mont Cervin (Alpes Italiennes). (D’après le croquis de M. Pajot.).png", Jules Férat y Léonce Petit, Dominio público, Wikimedia Commons
 - cerv_5.jpg — "MatterhornZermattEdwardWhymper1865 crop.jpg", Edward Whymper, Dominio público, Wikimedia Commons
 - cerv_6.jpg — "Page 008 - Scrambles amongst the Alps - Whymper.jpg", Edward Whymper, Dominio público, Wikimedia Commons

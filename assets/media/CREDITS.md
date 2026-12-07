@@ -65,3 +65,5 @@ Encuadradas a 1920x1080 (las verticales, sobre fondo desenfocado de la misma ima
 - cervs_61.jpg — "Matterhorn Museum Seil.JPG", Adrian Michael, CC BY 3.0
 - cervs_62.jpg — "MATTERHORN MUSEUM ZERMATLANTIS Seil der Erstbesteiger zerrissen.jpg", Evelyscher, CC BY-SA 4.0
 - cervs_91.jpg — "Matterhorn (north face).jpg", Franco Pecchio, CC BY 2.0
+
+- alpine_marmot_muveran_v.jpg / alpine_marmot_fat_v.jpg — recortes verticales de las mismas fotos (Giles Laurent, CC BY-SA 4.0; David Monniaux, CC BY-SA 3.0)

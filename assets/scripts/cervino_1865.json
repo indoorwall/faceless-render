@@ -1,0 +1,2314 @@
+{
+ "desc": "El 14 de julio de 1865, siete hombres llegaron por primera vez a la cima del Cervino (Matterhorn, 4.478 m). Una hora después, cuatro habían muerto: Michel Croz, Charles Hudson, Douglas Hadow y lord Francis Douglas. La cuerda que se rompió era la más débil que llevaban, y hoy se conserva en el Matterhorn Museum de Zermatt.\n\nLa historia de Edward Whymper, de su rival Jean-Antoine Carrel y de la primera ascensión más famosa del alpinismo, contada con las ilustraciones originales del libro de Whymper y documentos de la época.\n\nImágenes (Wikimedia Commons): Gustave Doré (Dominio público) · Jules Férat y Léonce Petit (Dominio público) · Edward Whymper, ilustraciones y retratos de Scrambles Amongst the Alps (1871), dominio público · Josiah Wood Whymper (Dominio público) · George Lance Calkin (Dominio público) · Frédéric Boissonnas (Dominio público) · Bezirksgericht Visp (archivo Christian Imboden) (CC BY-SA 4.0) · Donat Andenmatten, Bezirksgericht Visp (archivo Christian Imboden) (CC BY-SA 4.0) · Adrian Michael (CC BY 3.0) · Evelyscher (CC BY-SA 4.0) · Tom N Waugh (CC BY-SA 4.0) · Kogo (CC BY-SA 3.0) · Whgler (CC BY-SA 4.0) · AntonyB (CC BY 3.0) · CaramelizedOnions (CC BY-SA 4.0) · Alps (Dominio público) · Juan Rubiano (CC BY 2.0) · Franco Pecchio (CC BY 2.0) · The hiker (CC BY-SA 3.0) · Simplon2010 (Dominio público) · Cortomaltese (CC BY 2.0) · Giustino (CC BY 2.0) · Bertubertu (CC BY-SA 3.0) · oargi (CC BY-SA 2.0) · Jeff Pang (CC BY 2.0) · Carsten Steger (CC BY-SA 4.0) · Edward Theodore Compton (Dominio público).",
+ "script": {
+  "title": "Siete subieron al Cervino. Solo bajaron tres.",
+  "scenes": [
+   {
+    "n": 1,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "El catorce de julio de 1865, siete hombres llegaron por primera vez a la cima del Cervino.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_1.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.35,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Gustave Doré",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "big",
+       "a": "El Cervino",
+       "b": "14 de julio de 1865"
+      }
+     },
+     {
+      "line": "Una hora después, cuatro de ellos estaban muertos.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_4.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.55,
+       "zoom": 1.15
+      },
+      "credit": {
+       "author": "Jules Férat y Léonce Petit",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Entre los que murieron y los que vivieron solo había un trozo de cuerda. Y era la cuerda más débil que llevaban.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_10.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Ese trozo roto todavía existe. Está en una vitrina, en Zermatt.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_61.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Adrian Michael",
+       "license": "CC BY 3.0"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "La cuerda rota",
+       "b": "Matterhorn Museum, Zermatt"
+      }
+     },
+     {
+      "line": "Esta es la historia de cómo se conquistó la montaña más famosa de los Alpes… y de por qué casi nadie celebró la victoria.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_87.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Alps",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "El catorce de julio de 1865, siete hombres llegaron por primera vez a la cima del Cervino. Una hora después, cuatro de ellos estaban muertos. Entre los que murieron y los que vivieron solo había un trozo de cuerda. Y era la cuerda más débil que llevaban. Ese trozo roto todavía existe. Está en una vitrina, en Zermatt. Esta es la historia de cómo se conquistó la montaña más famosa de los Alpes… y de por qué casi nadie celebró la victoria."
+   },
+   {
+    "n": 2,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "El Cervino, o Matterhorn, mide 4.478 metros y está en la frontera entre Suiza e Italia.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_115.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Carsten Steger",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "Cervino · Matterhorn",
+       "b": "4.478 m · Suiza e Italia"
+      }
+     },
+     {
+      "line": "A mediados del siglo diecinueve ya se habían subido casi todos los grandes picos de los Alpes. Este no.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_5.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Desde Zermatt parece una pirámide vertical. Muchos pensaban que era inescalable.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_86.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "CaramelizedOnions",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "El Cervino, o Matterhorn, mide 4.478 metros y está en la frontera entre Suiza e Italia. A mediados del siglo diecinueve ya se habían subido casi todos los grandes picos de los Alpes. Este no. Desde Zermatt parece una pirámide vertical. Muchos pensaban que era inescalable."
+   },
+   {
+    "n": 3,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "En 1860 llegó a los Alpes un inglés de veinte años, Edward Whymper.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_46.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "George Lance Calkin",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "Edward Whymper",
+       "b": "1840–1911"
+      }
+     },
+     {
+      "line": "No era alpinista. Era grabador: un editor de Londres le había mandado a dibujar montañas.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_21.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Y se obsesionó con el Cervino.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_122.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Theodore Compton",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "En 1861 lo intentó por primera vez, por la vertiente italiana.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_31.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "En 1862 lo intentó solo. Al bajar resbaló y cayó casi sesenta metros, rebotando siete u ocho veces.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_28.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Tres metros más y habría caído doscientos cincuenta metros hasta el glaciar.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_28.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.55,
+       "zoom": 1.35
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Se tapó las heridas de la cabeza con un bloque de nieve y bajó como pudo.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_28.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.45,
+       "zoom": 1.15
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "En el pueblo le frotaron los cortes con vino caliente y sal. Tardó días en poder moverse.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_32.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.2
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Y mientras se recuperaba, hizo una promesa: si algún inglés caía enfermo en ese valle, no estaría tan solo como él.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_46.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.45,
+       "zoom": 1.2
+      },
+      "credit": {
+       "author": "George Lance Calkin",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Siguió intentándolo, verano tras verano. Una y otra vez.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_29.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Solo en julio de 1862 lo intentó cinco veces.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_29.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "En 1860 llegó a los Alpes un inglés de veinte años, Edward Whymper. No era alpinista. Era grabador: un editor de Londres le había mandado a dibujar montañas. Y se obsesionó con el Cervino. En 1861 lo intentó por primera vez, por la vertiente italiana. En 1862 lo intentó solo. Al bajar resbaló y cayó casi sesenta metros, rebotando siete u ocho veces. Tres metros más y habría caído doscientos cincuenta metros hasta el glaciar. Se tapó las heridas de la cabeza con un bloque de nieve y bajó como pudo. En el pueblo le frotaron los cortes con vino caliente y sal. Tardó días en poder moverse. Y mientras se recuperaba, hizo una promesa: si algún inglés caía enfermo en ese valle, no estaría tan solo como él. Siguió intentándolo, verano tras verano. Una y otra vez. Solo en julio de 1862 lo intentó cinco veces."
+   },
+   {
+    "n": 4,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "Tenía un rival. Jean-Antoine Carrel, un guía de Valtournenche, en el lado italiano.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_18.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "Jean-Antoine Carrel",
+       "b": "Guía de Valtournenche"
+      }
+     },
+     {
+      "line": "Llevaba intentándolo desde 1857. Quería que el Cervino fuera italiano.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_97.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Cortomaltese",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "En 1862, Carrel guió al científico John Tyndall hasta el hombro de la montaña, a cuatro mil doscientos cincuenta y ocho metros. Tampoco pasaron de ahí.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_100.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.4,
+       "y": 0.4,
+       "zoom": 1.15
+      },
+      "credit": {
+       "author": "Giustino",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "A veces escalaron juntos. Pero ninguno llegaba arriba.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_30.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "En 1863 quedaron atrapados en la arista por una tormenta de nieve de veintiséis horas.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_30.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Cuando bajaron a Breuil, el posadero no les creyó: «Aquí no ha nevado. Solo había una nubecita sobre la montaña».",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_32.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "Tenía un rival. Jean-Antoine Carrel, un guía de Valtournenche, en el lado italiano. Llevaba intentándolo desde 1857. Quería que el Cervino fuera italiano. En 1862, Carrel guió al científico John Tyndall hasta el hombro de la montaña, a cuatro mil doscientos cincuenta y ocho metros. Tampoco pasaron de ahí. A veces escalaron juntos. Pero ninguno llegaba arriba. En 1863 quedaron atrapados en la arista por una tormenta de nieve de veintiséis horas. Cuando bajaron a Breuil, el posadero no les creyó: «Aquí no ha nevado. Solo había una nubecita sobre la montaña»."
+   },
+   {
+    "n": 5,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "En julio de 1865, Whymper volvió a Breuil para intentarlo otra vez con Carrel.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_32.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "Breuil",
+       "b": "Julio de 1865"
+      }
+     },
+     {
+      "line": "El ocho de julio le avisaron de que en el valle había un inglés muy enfermo. Era el momento de cumplir su promesa.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_97.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.2
+      },
+      "credit": {
+       "author": "Cortomaltese",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "El domingo nueve de julio se lo cruzó en el camino. Carrel cargaba barómetros.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_98.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "The hiker",
+       "license": "CC BY-SA 3.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Ayudaba a un caballero extranjero con su equipaje.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_98.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.55,
+       "y": 0.5,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "The hiker",
+       "license": "CC BY-SA 3.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Le dijo que después del martes no podría acompañarle: estaba comprometido con «una familia distinguida».",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_18.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.45,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "El martes por la mañana, Whymper miró el Cervino con un catalejo.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_100.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Giustino",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Vio una expedición entera subiendo por la arista italiana. Y al frente iba Carrel.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_100.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.3,
+       "y": 0.45,
+       "zoom": 1.4
+      },
+      "credit": {
+       "author": "Giustino",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "La «familia distinguida» era una expedición italiana, organizada para el ministro Quintino Sella.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_116.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Carsten Steger",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Whymper lo escribió así: «Vi en un momento que me habían engañado».",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_46.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.35,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "George Lance Calkin",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Se había quedado sin guías, en el lado equivocado de la montaña.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_98.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.45,
+       "y": 0.45,
+       "zoom": 1.25
+      },
+      "credit": {
+       "author": "The hiker",
+       "license": "CC BY-SA 3.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "En julio de 1865, Whymper volvió a Breuil para intentarlo otra vez con Carrel. El ocho de julio le avisaron de que en el valle había un inglés muy enfermo. Era el momento de cumplir su promesa. El domingo nueve de julio se lo cruzó en el camino. Carrel cargaba barómetros. Ayudaba a un caballero extranjero con su equipaje. Le dijo que después del martes no podría acompañarle: estaba comprometido con «una familia distinguida». El martes por la mañana, Whymper miró el Cervino con un catalejo. Vio una expedición entera subiendo por la arista italiana. Y al frente iba Carrel. La «familia distinguida» era una expedición italiana, organizada para el ministro Quintino Sella. Whymper lo escribió así: «Vi en un momento que me habían engañado». Se había quedado sin guías, en el lado equivocado de la montaña."
+   },
+   {
+    "n": 6,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "Ese mismo día llegó a Breuil un joven escocés, lord Francis Douglas, de dieciocho años.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_44.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "Lord Francis Douglas",
+       "b": "18 años"
+      }
+     },
+     {
+      "line": "Al día siguiente cruzaron juntos a Zermatt, al otro lado. Contrataron al guía Peter Taugwalder y a su hijo.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_72.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Whgler",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "Peter Taugwalder",
+       "b": "Padre e hijo, guías de Zermatt"
+      }
+     },
+     {
+      "line": "En el hotel encontraron a Michel Croz, el guía favorito de Whymper. Estaba con el reverendo Charles Hudson, que planeaba subir por el mismo lado al día siguiente.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_16.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "Michel Croz",
+       "b": "Guía de Chamonix"
+      }
+     },
+     {
+      "line": "Decidieron unirse. Hudson traía a un chico de diecinueve años, Douglas Hadow. Era su primera temporada en los Alpes.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_43.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "Charles Hudson",
+       "b": "Reverendo y alpinista"
+      }
+     },
+     {
+      "line": "Llevaban unos ciento ochenta metros de cuerda, de tres tipos. Recordad este detalle.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_11.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Siete hombres que nunca habían escalado juntos.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_20.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "Ese mismo día llegó a Breuil un joven escocés, lord Francis Douglas, de dieciocho años. Al día siguiente cruzaron juntos a Zermatt, al otro lado. Contrataron al guía Peter Taugwalder y a su hijo. En el hotel encontraron a Michel Croz, el guía favorito de Whymper. Estaba con el reverendo Charles Hudson, que planeaba subir por el mismo lado al día siguiente. Decidieron unirse. Hudson traía a un chico de diecinueve años, Douglas Hadow. Era su primera temporada en los Alpes. Llevaban unos ciento ochenta metros de cuerda, de tres tipos. Recordad este detalle. Siete hombres que nunca habían escalado juntos."
+   },
+   {
+    "n": 7,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "Salieron de Zermatt el trece de julio, de madrugada.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_93.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "The hiker",
+       "license": "CC BY-SA 3.0"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "13 de julio de 1865",
+       "b": ""
+      }
+     },
+     {
+      "line": "La arista desde Zermatt resultó mucho más fácil de lo que parecía. Whymper escribió que en algunos tramos «podíamos correr».",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_94.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Simplon2010",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Durmieron en una tienda, a unos tres mil trescientos ochenta metros.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_90.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Juan Rubiano",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "El catorce, al amanecer, siguieron subiendo.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_90.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.55,
+       "y": 0.35,
+       "zoom": 1.35
+      },
+      "credit": {
+       "author": "Juan Rubiano",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Cerca de la cima pasaron a la cara norte. Era lo más delicado. Hadow necesitaba ayuda constante.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_91.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Franco Pecchio",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "Salieron de Zermatt el trece de julio, de madrugada. La arista desde Zermatt resultó mucho más fácil de lo que parecía. Whymper escribió que en algunos tramos «podíamos correr». Durmieron en una tienda, a unos tres mil trescientos ochenta metros. El catorce, al amanecer, siguieron subiendo. Cerca de la cima pasaron a la cara norte. Era lo más delicado. Hadow necesitaba ayuda constante."
+   },
+   {
+    "n": 8,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "A la una y cuarenta de la tarde, Croz y Whymper se desataron y corrieron los últimos metros. Llegaron a la vez.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_8.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "14 de julio · 13:40",
+       "b": "La cima"
+      }
+     },
+     {
+      "line": "No había ni una huella. Eran los primeros.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_9.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Y entonces, muy abajo, en la arista italiana, vieron a Carrel y a los suyos.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_7.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Josiah Wood Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Whymper y Croz gritaron y tiraron piedras para que los vieran.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_7.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Josiah Wood Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Los italianos se dieron la vuelta. Contarían que en la cima había espíritus.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_100.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.35,
+       "y": 0.4,
+       "zoom": 1.25
+      },
+      "credit": {
+       "author": "Giustino",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "No tenían bandera. Croz ató su blusa a un palo de la tienda.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_8.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "En Breuil la vieron y gritaron: «¡La victoria es nuestra!». Creían que era Carrel.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_98.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.1
+      },
+      "credit": {
+       "author": "The hiker",
+       "license": "CC BY-SA 3.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Estuvieron una hora en la cumbre.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_9.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.2
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "A la una y cuarenta de la tarde, Croz y Whymper se desataron y corrieron los últimos metros. Llegaron a la vez. No había ni una huella. Eran los primeros. Y entonces, muy abajo, en la arista italiana, vieron a Carrel y a los suyos. Whymper y Croz gritaron y tiraron piedras para que los vieran. Los italianos se dieron la vuelta. Contarían que en la cima había espíritus. No tenían bandera. Croz ató su blusa a un palo de la tienda. En Breuil la vieron y gritaron: «¡La victoria es nuestra!». Creían que era Carrel. Estuvieron una hora en la cumbre."
+   },
+   {
+    "n": 9,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "Bajaron atados en este orden: Croz primero, luego Hadow, Hudson, Douglas y el viejo Taugwalder.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_1.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.25
+      },
+      "credit": {
+       "author": "Gustave Doré",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Whymper y el hijo de Taugwalder se ataron detrás.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_1.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.3,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Gustave Doré",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Poco después de las tres, en un tramo difícil, Hadow resbaló.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_4.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Jules Férat y Léonce Petit",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Golpeó a Croz y lo derribó. Los dos arrastraron a Hudson, y después a Douglas.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_4.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.55,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Jules Férat y Léonce Petit",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Taugwalder y Whymper se agarraron a la roca. La cuerda se tensó… y se rompió.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_10.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Se rompió justo entre Douglas y Taugwalder.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_10.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.7,
+       "zoom": 1.4
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Los cuatro cayeron, de precipicio en precipicio, hasta el glaciar del Matterhorn. Más de mil metros.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_91.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.6,
+       "zoom": 1.1
+      },
+      "credit": {
+       "author": "Franco Pecchio",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "En Zermatt, en ese momento, un niño entró corriendo en el hotel. Dijo que había visto caer una avalancha desde la cima.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_5.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.6,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Le regañaron por contar cuentos.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_87.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.15
+      },
+      "credit": {
+       "author": "Alps",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "Bajaron atados en este orden: Croz primero, luego Hadow, Hudson, Douglas y el viejo Taugwalder. Whymper y el hijo de Taugwalder se ataron detrás. Poco después de las tres, en un tramo difícil, Hadow resbaló. Golpeó a Croz y lo derribó. Los dos arrastraron a Hudson, y después a Douglas. Taugwalder y Whymper se agarraron a la roca. La cuerda se tensó… y se rompió. Se rompió justo entre Douglas y Taugwalder. Los cuatro cayeron, de precipicio en precipicio, hasta el glaciar del Matterhorn. Más de mil metros. En Zermatt, en ese momento, un niño entró corriendo en el hotel. Dijo que había visto caer una avalancha desde la cima. Le regañaron por contar cuentos."
+   },
+   {
+    "n": 10,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "Arriba, los tres supervivientes estuvieron media hora sin poder moverse.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_117.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Carsten Steger",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Whymper pidió ver el extremo roto.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_10.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.2
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Llevaban tres cuerdas. Dos fuertes… y una más ligera y más débil.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_11.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Sesenta metros de cuerda de Manila. Unos cuarenta y cinco de otra más gruesa. Y más de sesenta de una cuerda ligera, como las de colgar ventanas.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_12.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "La que se rompió era la débil. La única cuerda débil de toda la cordada. Y estaba justo ahí.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_61.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.25
+      },
+      "credit": {
+       "author": "Adrian Michael",
+       "license": "CC BY 3.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "Arriba, los tres supervivientes estuvieron media hora sin poder moverse. Whymper pidió ver el extremo roto. Llevaban tres cuerdas. Dos fuertes… y una más ligera y más débil. Sesenta metros de cuerda de Manila. Unos cuarenta y cinco de otra más gruesa. Y más de sesenta de una cuerda ligera, como las de colgar ventanas. La que se rompió era la débil. La única cuerda débil de toda la cordada. Y estaba justo ahí."
+   },
+   {
+    "n": 11,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "Bajaron como pudieron. Hacia las seis y media vieron en el cielo un arco de niebla con dos cruces.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_6.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.3,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Whymper lo dibujó. Es la primera imagen de su libro.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_6.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "Scrambles Amongst the Alps",
+       "b": "Edward Whymper, 1871"
+      }
+     },
+     {
+      "line": "Pasaron la noche en una losa de roca, sin dormir. Llegaron a Zermatt a la mañana siguiente.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_86.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.2
+      },
+      "credit": {
+       "author": "CaramelizedOnions",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "Bajaron como pudieron. Hacia las seis y media vieron en el cielo un arco de niebla con dos cruces. Whymper lo dibujó. Es la primera imagen de su libro. Pasaron la noche en una losa de roca, sin dormir. Llegaron a Zermatt a la mañana siguiente."
+   },
+   {
+    "n": 12,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "El domingo subió una partida a buscar los cuerpos.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_91.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Franco Pecchio",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Los guías de Zermatt no fueron: sus curas los amenazaron con la excomunión si faltaban a misa.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_5.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Encontraron a Croz, a Hudson y a Hadow en el glaciar.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_69.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Tom N Waugh",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "De lord Francis Douglas solo aparecieron unos guantes, un cinturón y una bota. Su cuerpo nunca se encontró.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_65.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Adrian Michael",
+       "license": "CC BY 3.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Diez días después, su madre mandó un telegrama a Zermatt.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_44.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.45,
+       "zoom": 1.25
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Preguntaba si no se podía buscar en las rocas de más arriba… o bajarle comida.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_91.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.35,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Franco Pecchio",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "El domingo subió una partida a buscar los cuerpos. Los guías de Zermatt no fueron: sus curas los amenazaron con la excomunión si faltaban a misa. Encontraron a Croz, a Hudson y a Hadow en el glaciar. De lord Francis Douglas solo aparecieron unos guantes, un cinturón y una bota. Su cuerpo nunca se encontró. Diez días después, su madre mandó un telegrama a Zermatt. Preguntaba si no se podía buscar en las rocas de más arriba… o bajarle comida."
+   },
+   {
+    "n": 13,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "Tres días después del accidente, Carrel volvió a intentarlo por la arista italiana.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_18.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Y llegó a la cima. Fue la segunda ascensión del Cervino.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_103.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Bertubertu",
+       "license": "CC BY-SA 3.0"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "17 de julio de 1865",
+       "b": "Segunda ascensión"
+      }
+     },
+     {
+      "line": "Con él iba Jean-Baptiste Bich.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_103.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.3,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Bertubertu",
+       "license": "CC BY-SA 3.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Desde abajo, el jefe de la expedición italiana, Felice Giordano, vio su bandera en la cima. Y escribió en su diario: «La bandera inglesa parecía un chal negro tirado sobre la nieve».",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_116.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.25
+      },
+      "credit": {
+       "author": "Carsten Steger",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Whymper escribió que Carrel era el hombre que más merecía haber sido el primero.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_18.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.25
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "Tres días después del accidente, Carrel volvió a intentarlo por la arista italiana. Y llegó a la cima. Fue la segunda ascensión del Cervino. Con él iba Jean-Baptiste Bich. Desde abajo, el jefe de la expedición italiana, Felice Giordano, vio su bandera en la cima. Y escribió en su diario: «La bandera inglesa parecía un chal negro tirado sobre la nieve». Whymper escribió que Carrel era el hombre que más merecía haber sido el primero."
+   },
+   {
+    "n": 14,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "En el pueblo empezó a correr un rumor: que Taugwalder había cortado la cuerda para salvarse.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_72.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.45,
+       "zoom": 1.2
+      },
+      "credit": {
+       "author": "Whgler",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Hubo una investigación oficial. Whymper declaró. Taugwalder fue absuelto.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_58.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Bezirksgericht Visp (archivo Christian Imboden)",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": {
+       "type": "lower",
+       "a": "Tribunal de Visp",
+       "b": "1865"
+      }
+     },
+     {
+      "line": "Whymper escribió que no pudo cortarla en el momento de la caída, y que el extremo que él guardaba demostraba que tampoco antes.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_59.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Donat Andenmatten, Bezirksgericht Visp (archivo Christian Imboden)",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "La cuerda se había roto en el aire.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_62.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Evelyscher",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Aun así, añadió una frase que persiguió a Taugwalder toda su vida: le parecía «sospechoso» que la cuerda débil estuviera justo ahí.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_10.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.45,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Edward Whymper",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Taugwalder murió en 1888, al pie del Cervino.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_71.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Kogo",
+       "license": "CC BY-SA 3.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "En 2015, uno de sus descendientes dijo a la BBC que, muy probablemente, Taugwalder le salvó la vida a Whymper.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_72.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Whgler",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "En el pueblo empezó a correr un rumor: que Taugwalder había cortado la cuerda para salvarse. Hubo una investigación oficial. Whymper declaró. Taugwalder fue absuelto. Whymper escribió que no pudo cortarla en el momento de la caída, y que el extremo que él guardaba demostraba que tampoco antes. La cuerda se había roto en el aire. Aun así, añadió una frase que persiguió a Taugwalder toda su vida: le parecía «sospechoso» que la cuerda débil estuviera justo ahí. Taugwalder murió en 1888, al pie del Cervino. En 2015, uno de sus descendientes dijo a la BBC que, muy probablemente, Taugwalder le salvó la vida a Whymper."
+   },
+   {
+    "n": 15,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "En un mes, The Times publicó más de cuarenta artículos sobre el accidente.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_4.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Jules Férat y Léonce Petit",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Se llegó a hablar de prohibir el alpinismo.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_4.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.6,
+       "zoom": 1.3
+      },
+      "credit": {
+       "author": "Jules Férat y Léonce Petit",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "No se prohibió. Hoy, en verano, intentan subirlo hasta ciento cincuenta personas al día.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_104.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "oargi",
+       "license": "CC BY-SA 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Y a finales de los años ochenta ya se calculaba que había matado a más de quinientas.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_91.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.15
+      },
+      "credit": {
+       "author": "Franco Pecchio",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "En 2015, en el ciento cincuenta aniversario, se prohibió escalarlo durante un día, el catorce de julio, en memoria de los muertos.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_115.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.2
+      },
+      "credit": {
+       "author": "Carsten Steger",
+       "license": "CC BY-SA 4.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "En un mes, The Times publicó más de cuarenta artículos sobre el accidente. Se llegó a hablar de prohibir el alpinismo. No se prohibió. Hoy, en verano, intentan subirlo hasta ciento cincuenta personas al día. Y a finales de los años ochenta ya se calculaba que había matado a más de quinientas. En 2015, en el ciento cincuenta aniversario, se prohibió escalarlo durante un día, el catorce de julio, en memoria de los muertos."
+   },
+   {
+    "n": 16,
+    "sfx": "",
+    "keywords": [],
+    "shots": [
+     {
+      "line": "Whymper vivió hasta 1911. Siguió escalando: en 1880 hizo la primera ascensión del Chimborazo, en los Andes.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_47.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.4,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Frédéric Boissonnas",
+       "license": "Dominio público"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Pero en su libro dejó escrito un consejo para los que suben montañas.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_83.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "AntonyB",
+       "license": "CC BY 3.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "«Escalad si queréis, pero recordad que el valor y la fuerza no son nada sin prudencia… y que un descuido de un momento puede destruir la felicidad de toda una vida.»",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_109.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.0
+      },
+      "credit": {
+       "author": "Jeff Pang",
+       "license": "CC BY 2.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     },
+     {
+      "line": "Y el trozo de cuerda sigue ahí, en Zermatt. Recordándolo.",
+      "visual_type": "archive",
+      "visual_prompt": "",
+      "stock_query": "",
+      "archive_query": "",
+      "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/63ee7075619f57002c1fe2e26de7f9ec8653affb/assets/media/cerv_61.jpg",
+      "media_kind": "image",
+      "fit": "cover",
+      "reframe": {
+       "x": 0.5,
+       "y": 0.5,
+       "zoom": 1.1
+      },
+      "credit": {
+       "author": "Adrian Michael",
+       "license": "CC BY 3.0"
+      },
+      "vfix": 1,
+      "overlay": null
+     }
+    ],
+    "narration": "Whymper vivió hasta 1911. Siguió escalando: en 1880 hizo la primera ascensión del Chimborazo, en los Andes. Pero en su libro dejó escrito un consejo para los que suben montañas. «Escalad si queréis, pero recordad que el valor y la fuerza no son nada sin prudencia… y que un descuido de un momento puede destruir la felicidad de toda una vida.» Y el trozo de cuerda sigue ahí, en Zermatt. Recordándolo."
+   }
+  ],
+  "tags": [
+   "cervino",
+   "matterhorn",
+   "edward whymper",
+   "1865",
+   "historia del alpinismo",
+   "primera ascensión",
+   "jean-antoine carrel",
+   "zermatt",
+   "alpinismo",
+   "montaña"
+  ],
+  "sources": [
+   {
+    "title": "Edward Whymper, Scrambles Amongst the Alps (1871) — Proyecto Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/41234"
+   },
+   {
+    "title": "First ascent of the Matterhorn — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/First_ascent_of_the_Matterhorn"
+   },
+   {
+    "title": "Matterhorn — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Matterhorn"
+   },
+   {
+    "title": "Timeline of climbing the Matterhorn — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_climbing_the_Matterhorn"
+   },
+   {
+    "title": "Second ascent of the Matterhorn — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Second_ascent_of_the_Matterhorn"
+   },
+   {
+    "title": "Edward Whymper — Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Edward_Whymper"
+   },
+   {
+    "title": "Cervino — Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Cervino"
+   },
+   {
+    "title": "D.F.O. Dangar y T.S. Blakeney, 'Old' Peter Taugwalder — The Alpine Journal (1965)",
+    "url": "http://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%207-47%20Matterhorn.pdf"
+   }
+  ],
+  "music_prompt": "slow mysterious orchestral score, distant wind, building tension, melancholic piano at the end",
+  "music_meta": {
+   "sec": 180,
+   "prompt": "slow mysterious orchestral score, distant wind, building tension, melancholic piano at the end",
+   "library": true
+  },
+  "thumbnail_text": "LA CUERDA MÁS DÉBIL",
+  "thumbnail_texts": [
+   "LA CUERDA MÁS DÉBIL",
+   "7 SUBIERON, 3 BAJARON",
+   "1865"
+  ],
+  "thumbnail_concepts": [],
+  "thumbnail_prompt": ""
+ }
+}

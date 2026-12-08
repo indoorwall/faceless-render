@@ -72,3 +72,13 @@ Encuadradas a 1920x1080 (las verticales, sobre fondo desenfocado de la misma ima
 - cervs_59.jpg — "Edward Whympers Antworten 12, 13 und 14 des diesbezüglichen Verhörs vom Juli 1865…", Donat Andenmatten, Bezirksgericht Visp (archivo Christian Imboden), CC BY-SA 4.0
 - cervs_71.jpg — "Taugwalder.jpg", Kogo, CC BY-SA 3.0
 - cervs_72.jpg — "Zermatt Bergsteigerfriedhof Taugwalder.jpg", Whgler, CC BY-SA 4.0
+
+## 5 curiosidades — 10 sentidos animales (Wikimedia Commons)
+- sent_robin.jpg — "Erithacus rubecula with cocked head.jpg", Francis C. Franklin, CC BY-SA 3.0
+- sent_platypus.jpg — "Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.jpg", Charles J. Sharp, CC BY-SA 4.0
+- sent_chiton.jpg — "Tonicella-lineata.jpg", Kirt L. Onthank, CC BY-SA 3.0
+- sent_scallop_eyes.jpg — "Scallop eyes2.jpg", Matthew Krummins, CC BY 2.0
+- sent_rattlesnake.jpg — "Timber Rattlesnake by Trisha.jpg", Ltshears, CC BY-SA 3.0
+- sent_mole.jpg — "Condylura.jpg", US National Park Service, Dominio público
+- sent_moth.jpg — "Galleria mellonella 1.jpg", dhobern, CC BY 2.0
+- sent_box.jpg — "Avispa marina cropped.png" (convertida a JPG), Guido Gautsch, CC BY-SA 2.0

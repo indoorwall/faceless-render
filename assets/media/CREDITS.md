@@ -67,3 +67,8 @@ Encuadradas a 1920x1080 (las verticales, sobre fondo desenfocado de la misma ima
 - cervs_91.jpg — "Matterhorn (north face).jpg", Franco Pecchio, CC BY 2.0
 
 - alpine_marmot_muveran_v.jpg / alpine_marmot_fat_v.jpg — recortes verticales de las mismas fotos (Giles Laurent, CC BY-SA 4.0; David Monniaux, CC BY-SA 3.0)
+- cervs_7.jpg, cervs_8.jpg, cervs_18.jpg — grabados de "Scrambles amongst the Alps" (1871), Edward Whymper / Josiah Wood Whymper, Dominio público
+- cervs_58.jpg — "Unfall am Matterhorn 14. Juli 1865, Rechtsgrund und Beschluss des Bezirksgerichts.jpg", Bezirksgericht Visp (archivo Christian Imboden), CC BY-SA 4.0
+- cervs_59.jpg — "Edward Whympers Antworten 12, 13 und 14 des diesbezüglichen Verhörs vom Juli 1865…", Donat Andenmatten, Bezirksgericht Visp (archivo Christian Imboden), CC BY-SA 4.0
+- cervs_71.jpg — "Taugwalder.jpg", Kogo, CC BY-SA 3.0
+- cervs_72.jpg — "Zermatt Bergsteigerfriedhof Taugwalder.jpg", Whgler, CC BY-SA 4.0

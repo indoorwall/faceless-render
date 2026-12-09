@@ -87,3 +87,8 @@ Encuadradas a 1920x1080 (las verticales, sobre fondo desenfocado de la misma ima
 - lyr_scrub.jpg (y recorte vertical lyr_scrub_v.jpg) — "Superb lyrbird in scrub.jpg", Fir0002 (flagstaffotos), GFDL 1.2, https://commons.wikimedia.org/wiki/File:Superb_lyrbird_in_scrub.jpg
 - lyr_dance.jpg — "Superb Lyrebird mound dance.jpg", Fir0002 (flagstaffotos), GFDL 1.2, https://commons.wikimedia.org/wiki/File:Superb_Lyrebird_mound_dance.jpg
 - lyr_kookaburra.jpg (y recorte vertical lyr_kookaburra_v.jpg) — "Dacelo novaeguineae waterworks.jpg", JJ Harrison, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dacelo_novaeguineae_waterworks.jpg
+
+## Indoorwall — Lynn Hill y The Nose (Short 11-dic)
+- nose_elcap_v.jpg — recorte vertical de "The Nose El Capitan Yosemite.jpg", Roy Luck, CC BY 2.0, https://commons.wikimedia.org/wiki/File:The_Nose_El_Capitan_Yosemite.jpg
+- nose_route_v.jpg — recorte vertical de "El Capitan Nose Route, Yosemite Valley, California.jpg", Meros Felsenmaus, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:El_Capitan_Nose_Route,_Yosemite_Valley,_California.jpg
+- nose_roof_v.jpg — recorte vertical de "Great Roof El Capitan.JPG", OMCV, dominio público, https://commons.wikimedia.org/wiki/File:Great_Roof_El_Capitan.JPG

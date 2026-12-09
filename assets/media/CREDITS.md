@@ -82,3 +82,8 @@ Encuadradas a 1920x1080 (las verticales, sobre fondo desenfocado de la misma ima
 - sent_mole.jpg — "Condylura.jpg", US National Park Service, Dominio público
 - sent_moth.jpg — "Galleria mellonella 1.jpg", dhobern, CC BY 2.0
 - sent_box.jpg — "Avispa marina cropped.png" (convertida a JPG), Guido Gautsch, CC BY-SA 2.0
+
+## 5 curiosidades — ave lira (Short 10-dic)
+- lyr_scrub.jpg — "Superb lyrbird in scrub.jpg", Fir0002 (flagstaffotos), GFDL 1.2, https://commons.wikimedia.org/wiki/File:Superb_lyrbird_in_scrub.jpg
+- lyr_dance.jpg — "Superb Lyrebird mound dance.jpg", Fir0002 (flagstaffotos), GFDL 1.2, https://commons.wikimedia.org/wiki/File:Superb_Lyrebird_mound_dance.jpg
+- lyr_kookaburra.jpg — "Dacelo novaeguineae waterworks.jpg", JJ Harrison, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dacelo_novaeguineae_waterworks.jpg

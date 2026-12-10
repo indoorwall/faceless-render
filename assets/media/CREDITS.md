@@ -92,3 +92,10 @@ Encuadradas a 1920x1080 (las verticales, sobre fondo desenfocado de la misma ima
 - nose_elcap_v.jpg — recorte vertical de "The Nose El Capitan Yosemite.jpg", Roy Luck, CC BY 2.0, https://commons.wikimedia.org/wiki/File:The_Nose_El_Capitan_Yosemite.jpg
 - nose_route_v.jpg — recorte vertical de "El Capitan Nose Route, Yosemite Valley, California.jpg", Meros Felsenmaus, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:El_Capitan_Nose_Route,_Yosemite_Valley,_California.jpg
 - nose_roof_v.jpg — recorte vertical de "Great Roof El Capitan.JPG", OMCV, dominio público, https://commons.wikimedia.org/wiki/File:Great_Roof_El_Capitan.JPG
+
+## 5 curiosidades — mixino (Short 11-dic)
+- hag_noaa_v.jpg — "Myxine NOAA.jpg", NOAA, dominio público (recorte vertical).
+- hag_hex_v.jpg, hag_hexhead_v.jpg — "Eptatretus hexatrema 15727711.jpg", Peter Southwood, CC BY-SA 4.0 (recortes verticales).
+- hag_pair_v.jpg, hag_pair2_v.jpg — "Eptatretus stoutii.jpg", Linda Snook / NOAA, dominio público (recortes verticales).
+- hag_glut_v.jpg — "Myxine glutinosa no.JPG", Arnstein Rønning, CC BY-SA 3.0 (recorte vertical).
+- hag_slime_v.jpg — recorte de imagen IA del propio vídeo (solo baba, sin animal).

@@ -107,3 +107,9 @@ Encuadradas a 1920x1080 (las verticales, sobre fondo desenfocado de la misma ima
 - axo_albino_v.jpg — "Ambystoma mexicanum photo.jpg", Nasreddine Nas'h, CC BY-SA 4.0.
 - xochi_canal_v.jpg ("Canal entre dos chinampas.JPG"), xochi_pais_v.jpg ("Paisaje del canal y chinampas en Xochimilco.JPG") — Emmanuel Eslava, CC BY-SA 4.0.
 Todas recortadas en vertical 9:16.
+
+## The Money Slice — Domino's / Volkswagen Beetle (Short 11-dic)
+- vw1960_red_v.jpg — "1960 Volkswagen Beetle (Type 1) (5061414014).jpg", sv1ambo, CC BY 2.0.
+- vw1960_white_v.jpg — "Gilmer September 2018 14 (1960 Volkswagen Beetle).jpg", Michael Barera, CC BY-SA 4.0.
+- vw1960_parked_v.jpg — "1960 Volkswagen Beetle 1200 (8949123062).jpg", Niels de Wit, CC BY 2.0.
+Recortes verticales 9:16.

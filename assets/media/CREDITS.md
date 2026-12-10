@@ -99,3 +99,11 @@ Encuadradas a 1920x1080 (las verticales, sobre fondo desenfocado de la misma ima
 - hag_pair_v.jpg, hag_pair2_v.jpg — "Eptatretus stoutii.jpg", Linda Snook / NOAA, dominio público (recortes verticales).
 - hag_glut_v.jpg — "Myxine glutinosa no.JPG", Arnstein Rønning, CC BY-SA 3.0 (recorte vertical).
 - hag_slime_v.jpg — recorte de imagen IA del propio vídeo (solo baba, sin animal).
+
+## 5 curiosidades — ajolote (Short 11-dic)
+- axo_portrait_v.jpg ("Axolotl Portrait.jpg"), axo_ganz_v.jpg ("Axolotl ganz.jpg") — LoKiLeCh, CC BY-SA 3.0.
+- axo_liege_v.jpg — "Axolotl Ambystoma mexicanum Aquarium Liège 30012016 3.jpg", Vassil, CC0.
+- axo_chapu_v.jpg — "Axolotl of Xochimilco (Ambystoma mexicanum) - Anfibium - Chapultepec Zoo - Mexico 2024.jpg", José Luiz, CC BY-SA 4.0.
+- axo_albino_v.jpg — "Ambystoma mexicanum photo.jpg", Nasreddine Nas'h, CC BY-SA 4.0.
+- xochi_canal_v.jpg ("Canal entre dos chinampas.JPG"), xochi_pais_v.jpg ("Paisaje del canal y chinampas en Xochimilco.JPG") — Emmanuel Eslava, CC BY-SA 4.0.
+Todas recortadas en vertical 9:16.

@@ -1,0 +1,232 @@
+{
+ "title": "¿Un animal al que le vuelve a crecer una pata entera?",
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Si este animal pierde una pata… le vuelve a crecer entera.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/__SHA__/assets/media/axo_portrait_v.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "LoKiLeCh",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    },
+    {
+     "line": "Con huesos, músculos y nervios.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/__SHA__/assets/media/axo_ganz_v.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "LoKiLeCh",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Si este animal pierde una pata… le vuelve a crecer entera. Con huesos, músculos y nervios."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Es el ajolote, un anfibio de México.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/__SHA__/assets/media/axo_liege_v.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Vassil",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    },
+    {
+     "line": "Y no solo regenera patas: también la cola, partes del corazón y hasta del cerebro.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/__SHA__/assets/media/axo_chapu_v.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "José Luiz",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Es el ajolote, un anfibio de México. Y no solo regenera patas: también la cola, partes del corazón y hasta del cerebro."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Además, de adulto sigue pareciendo una cría: conserva por fuera las branquias, esas plumas de la cabeza.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/__SHA__/assets/media/axo_albino_v.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Nasreddine Nas'h",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Además, de adulto sigue pareciendo una cría: conserva por fuera las branquias, esas plumas de la cabeza."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En libertad ya casi solo queda en los canales de Xochimilco, en Ciudad de México.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/__SHA__/assets/media/xochi_canal_v.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Emmanuel Eslava",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "line": "Y está en peligro crítico de extinción.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/__SHA__/assets/media/xochi_pais_v.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Emmanuel Eslava",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "En libertad ya casi solo queda en los canales de Xochimilco, en Ciudad de México. Y está en peligro crítico de extinción."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Los científicos lo estudian para entender cómo se regenera sin dejar cicatriz.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/__SHA__/assets/media/axo_ganz_v.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "LoKiLeCh",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    },
+    {
+     "line": "Un animal que, si se rompe, se vuelve a construir.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/__SHA__/assets/media/axo_liege_v.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Vassil",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    }
+   ],
+   "narration": "Los científicos lo estudian para entender cómo se regenera sin dejar cicatriz. Un animal que, si se rompe, se vuelve a construir."
+  }
+ ],
+ "tags": [
+  "ajolote",
+  "axolotl",
+  "regeneración",
+  "anfibios",
+  "animales",
+  "curiosidades"
+ ],
+ "overlay": "CURIOSIDADES DE ANIMALES RAROS",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Axolotl",
+   "title": "Axolotl — Wikipedia"
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Ambystoma_mexicanum",
+   "title": "Ambystoma mexicanum — Wikipedia"
+  }
+ ],
+ "description": "¿Un animal al que le vuelve a crecer una pata entera? El ajolote (Ambystoma mexicanum) regenera extremidades completas, con hueso, músculo y nervios, y también la cola, la médula espinal y partes del corazón y del cerebro, sin dejar cicatriz. Es neoténico: de adulto conserva rasgos de larva, como las branquias externas. En libertad sobrevive casi solo en los canales de Xochimilco (Ciudad de México) y la UICN lo clasifica en peligro crítico.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Axolotl\nhttps://es.wikipedia.org/wiki/Ambystoma_mexicanum",
+ "music_prompt": "light curious woodwinds with soft water percussion, playful",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": []
+}

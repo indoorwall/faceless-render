@@ -1,0 +1,1035 @@
+{
+ "title": "10 animales tramposos: los mayores engaños de la naturaleza",
+ "tags": [
+  "animales tramposos",
+  "engaños de la naturaleza",
+  "mimetismo",
+  "animales curiosos",
+  "curiosidades de animales",
+  "pulpo mimo",
+  "drongo",
+  "araña Portia",
+  "araña boleadora",
+  "luciérnagas Photuris",
+  "mantis orquídea",
+  "cuco común",
+  "margay",
+  "tortuga caimán",
+  "serpiente de nariz de cerdo"
+ ],
+ "overlay": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Alligator_snapping_turtle",
+   "title": "Alligator snapping turtle — Wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Eastern_hognose_snake",
+   "title": "Eastern hognose snake — Wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hymenopus_coronatus",
+   "title": "Hymenopus coronatus — Wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Common_cuckoo",
+   "title": "Common cuckoo — Wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Margay",
+   "title": "Margay — Wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Photuris",
+   "title": "Photuris — Wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Firefly",
+   "title": "Firefly — Wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bolas_spider",
+   "title": "Bolas spider — Wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Portia_(spider)",
+   "title": "Portia (spider) — Wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fork-tailed_drongo",
+   "title": "Fork-tailed drongo — Wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mimic_octopus",
+   "title": "Mimic octopus — Wikipedia"
+  }
+ ],
+ "description": "Un pulpo que se disfraza de serpiente marina, un pájaro que da falsas alarmas para robar comida, arañas que pescan polillas con perfume y luciérnagas que fingen ser una pareja para devorar a sus víctimas. Repasamos, del diez al uno, los diez animales más tramposos de la naturaleza, con datos comprobados.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Alligator_snapping_turtle\nhttps://en.wikipedia.org/wiki/Eastern_hognose_snake\nhttps://en.wikipedia.org/wiki/Hymenopus_coronatus\nhttps://en.wikipedia.org/wiki/Common_cuckoo\nhttps://en.wikipedia.org/wiki/Margay\nhttps://en.wikipedia.org/wiki/Photuris\nhttps://en.wikipedia.org/wiki/Firefly\nhttps://en.wikipedia.org/wiki/Bolas_spider\nhttps://en.wikipedia.org/wiki/Portia_(spider)\nhttps://en.wikipedia.org/wiki/Fork-tailed_drongo\nhttps://en.wikipedia.org/wiki/Mimic_octopus",
+ "music_prompt": "Cinematic nature documentary underscore, 90 BPM, sly pizzicato and soft marimba with warm strings, mischievous curiosity building to awe, soft swells between chapters, instrumental, never covering the voice",
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Hay un pulpo que se disfraza de serpiente marina, de pez león y de pez plano. Y hay un pájaro africano que da la voz de alarma cuando no hay ningún peligro, solo para quedarse con la comida de otros.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a mimic octopus (Thaumoctopus mimicus) on a sandy seabed with brown and white striped arms spread like lionfish spines, murky tropical water, soft light, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Hay un pulpo que se disfraza de serpiente marina, de pez león y de pez plano. Y hay un pájaro africano que da la voz de alarma cuando no hay ningún peligro, solo para quedarse con la comida de otros."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En la naturaleza, engañar es una forma de sobrevivir. Hoy te traigo diez animales tramposos, del número diez al número uno. Y el último de la lista es el más sorprendente de todos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Fork-tailed_drongo_on_Madlabantu_Trail_01.jpg/1920px-Fork-tailed_drongo_on_Madlabantu_Trail_01.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Bernard Gagnon",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "En la naturaleza, engañar es una forma de sobrevivir. Hoy te traigo diez animales tramposos, del número diez al número uno. Y el último de la lista es el más sorprendente de todos."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Número diez: la tortuga caimán. Es la tortuga de agua dulce más grande de Norteamérica, y solo vive en aguas dulces de Estados Unidos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Alligator_Snapping_Turtle_%28Macrochelys_temminckii%29_%2835856633000%29.jpg/1920px-Alligator_Snapping_Turtle_%28Macrochelys_temminckii%29_%2835856633000%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Peter Paplanus",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "Número diez: la tortuga caimán. Es la tortuga de agua dulce más grande de Norteamérica, y solo vive en aguas dulces de Estados Unidos."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Su truco está dentro de la boca. En la punta de la lengua tiene un apéndice con forma de gusano, pequeño y rosado, que destaca sobre el interior gris de su boca.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, close-up of an alligator snapping turtle (Macrochelys temminckii) with its jaws wide open underwater, showing a small pink worm-like appendage on its tongue inside a grey mouth, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Su truco está dentro de la boca. En la punta de la lengua tiene un apéndice con forma de gusano, pequeño y rosado, que destaca sobre el interior gris de su boca."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "La tortuga se queda quieta en el fondo de aguas turbias, con las mandíbulas abiertas, y mueve ese falso gusano. Cuando un pez se acerca, la boca se cierra con una velocidad y una fuerza tremendas.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, an alligator snapping turtle lying motionless on the muddy bottom of a murky river with its mouth open, a small minnow swimming toward the pink lure on its tongue, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "La tortuga se queda quieta en el fondo de aguas turbias, con las mandíbulas abiertas, y mueve ese falso gusano. Cuando un pez se acerca, la boca se cierra con una velocidad y una fuerza tremendas."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Número nueve: la serpiente de nariz de cerdo oriental. Vive en Norteamérica y tiene el hocico respingón. Cuando se siente amenazada, aplana el cuello y levanta la cabeza, igual que una cobra.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Eastern_Hognose_Snake_%28Heterodon_platirhinos%29_%2817130316660%29.jpg/1920px-Eastern_Hognose_Snake_%28Heterodon_platirhinos%29_%2817130316660%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Peter Paplanus",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "Número nueve: la serpiente de nariz de cerdo oriental. Vive en Norteamérica y tiene el hocico respingón. Cuando se siente amenazada, aplana el cuello y levanta la cabeza, igual que una cobra."
+  },
+  {
+   "n": 7,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Bufa y lanza golpes, pero con la boca cerrada: es un farol. Si el farol no funciona, pasa al plan B.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, an eastern hognose snake (Heterodon platirhinos) with flattened neck and raised head in a cobra-like bluff display on sandy ground among grass, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Bufa y lanza golpes, pero con la boca cerrada: es un farol. Si el farol no funciona, pasa al plan B."
+  },
+  {
+   "n": 8,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Se pone panza arriba, suelta un olor fétido por la cloaca y deja la lengua colgando, como si estuviera muerta. Se ha observado a un ejemplar haciéndose el muerto durante cuarenta y cinco minutos antes de volver a moverse y marcharse.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Heterodon_platirhinos_%28Stanton_10%29.jpg/1920px-Heterodon_platirhinos_%28Stanton_10%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Rstanton13",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Se pone panza arriba, suelta un olor fétido por la cloaca y deja la lengua colgando, como si estuviera muerta. Se ha observado a un ejemplar haciéndose el muerto durante cuarenta y cinco minutos antes de volver a moverse y marcharse."
+  },
+  {
+   "n": 9,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Número ocho: la mantis orquídea. Vive en los bosques tropicales del sudeste asiático. Es blanca y rosa, y sus cuatro patas para caminar parecen pétalos de flor.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Hymenopus_coronatus_Resting_on_Orchid_Petals.jpg/1920px-Hymenopus_coronatus_Resting_on_Orchid_Petals.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "MicrocosmicWorld",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Número ocho: la mantis orquídea. Vive en los bosques tropicales del sudeste asiático. Es blanca y rosa, y sus cuatro patas para caminar parecen pétalos de flor."
+  },
+  {
+   "n": 10,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Además, se balancea de un lado a otro, como una flor movida por la brisa. Cuando un insecto se posa cerca, lo atrapa con sus patas delanteras.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a pink and white orchid mantis (Hymenopus coronatus) perched on pink flowers in a tropical forest, a small fly landing nearby, soft morning light, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Además, se balancea de un lado a otro, como una flor movida por la brisa. Cuando un insecto se posa cerca, lo atrapa con sus patas delanteras."
+  },
+  {
+   "n": 11,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Un estudio encontró que atrae a más polinizadores que las flores de verdad. Y, para los ojos de esos insectos, su color no se distingue del de una flor auténtica.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Mantis_Hymenopus_coronatus_1_Luc_Viatour.jpg/1920px-Mantis_Hymenopus_coronatus_1_Luc_Viatour.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Luc Viatour",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Un estudio encontró que atrae a más polinizadores que las flores de verdad. Y, para los ojos de esos insectos, su color no se distingue del de una flor auténtica."
+  },
+  {
+   "n": 12,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Hasta sus crías recién nacidas engañan: imitan a las chinches asesinas, que tienen una picadura potente y mal sabor.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a tiny first-instar orchid mantis nymph (Hymenopus coronatus), dark red and black, resembling an assassin bug, on a green leaf, macro view, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Hasta sus crías recién nacidas engañan: imitan a las chinches asesinas, que tienen una picadura potente y mal sabor."
+  },
+  {
+   "n": 13,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Número siete: el cuco común. Este pájaro no cría a sus propios hijos. La hembra pone sus huevos en nidos ajenos, como los de carriceros, acentores o bisbitas. Se han registrado más de cien especies anfitrionas.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, an adult common cuckoo (Cuculus canorus), grey upperparts and white underparts with dark horizontal barring, long tail, perched on a reed stem in a European wetland, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Número siete: el cuco común. Este pájaro no cría a sus propios hijos. La hembra pone sus huevos en nidos ajenos, como los de carriceros, acentores o bisbitas. Se han registrado más de cien especies anfitrionas."
+  },
+  {
+   "n": 14,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Cada grupo de hembras se especializa en una especie concreta, y pone huevos que imitan el color y el dibujo de los de su anfitrión.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.36.jpg/1920px-Cuculus_canorus_canorus_MHNT.ZOO.2010.11.150.36.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Roger Culos",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Cada grupo de hembras se especializa en una especie concreta, y pone huevos que imitan el color y el dibujo de los de su anfitrión."
+  },
+  {
+   "n": 15,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Incluso el adulto se parece a un gavilán, un ave rapaz, y eso le da tiempo a la hembra para poner sus huevos sin ser atacada.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, an adult common cuckoo (Cuculus canorus) in flight showing grey plumage and barred underparts resembling a sparrowhawk, over a reed bed, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Incluso el adulto se parece a un gavilán, un ave rapaz, y eso le da tiempo a la hembra para poner sus huevos sin ser atacada."
+  },
+  {
+   "n": 16,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Y cuando el pollo de cuco nace, empuja fuera del nido los huevos de sus padres adoptivos.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a naked newly hatched common cuckoo chick (Cuculus canorus) in a reed warbler nest woven among reeds, pushing a small speckled egg over the rim with its back, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Y cuando el pollo de cuco nace, empuja fuera del nido los huevos de sus padres adoptivos."
+  },
+  {
+   "n": 17,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Número seis: el margay. Es un pequeño felino salvaje de México, Centroamérica y Sudamérica, que vive sobre todo en bosques densos y pasa gran parte del tiempo en los árboles.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Leopardus_wiedii_-_Tigrillo_Boliviano_-_Joel_Huanca_Martinez.jpg/1920px-Leopardus_wiedii_-_Tigrillo_Boliviano_-_Joel_Huanca_Martinez.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Joel Huanca Martinez",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Número seis: el margay. Es un pequeño felino salvaje de México, Centroamérica y Sudamérica, que vive sobre todo en bosques densos y pasa gran parte del tiempo en los árboles."
+  },
+  {
+   "n": 18,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Puede girar los tobillos hasta ciento ochenta grados, así que se agarra a las ramas igual de bien con las patas delanteras que con las traseras.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a margay (Leopardus wiedii) climbing head-first down a mossy tree trunk in a dense tropical rainforest at night, hind feet rotated to grip the bark, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Puede girar los tobillos hasta ciento ochenta grados, así que se agarra a las ramas igual de bien con las patas delanteras que con las traseras."
+  },
+  {
+   "n": 19,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Pero lo más curioso es otra cosa. Se ha registrado a un margay imitando la llamada de una cría de tamarino bicolor, un pequeño mono, mientras cazaba.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Saguinus_bicolor_at_the_Bronx_Zoo_01.jpg/1920px-Saguinus_bicolor_at_the_Bronx_Zoo_01.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Postdlf",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Pero lo más curioso es otra cosa. Se ha registrado a un margay imitando la llamada de una cría de tamarino bicolor, un pequeño mono, mientras cazaba."
+  },
+  {
+   "n": 20,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Fue la primera vez que se observaba a un depredador del Neotrópico usando este tipo de imitación.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a margay (Leopardus wiedii) hidden among rainforest branches, ears forward, watching a group of pied tamarins (Saguinus bicolor) with white faces and bare dark heads in the canopy, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Fue la primera vez que se observaba a un depredador del Neotrópico usando este tipo de imitación."
+  },
+  {
+   "n": 21,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Número cinco: las luciérnagas Photuris. En muchas luciérnagas, los machos vuelan emitiendo destellos y las hembras responden con su propia señal de luz.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, many fireflies flashing yellow-green lights above a meadow at dusk in eastern North America, long exposure feel, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Número cinco: las luciérnagas Photuris. En muchas luciérnagas, los machos vuelan emitiendo destellos y las hembras responden con su propia señal de luz."
+  },
+  {
+   "n": 22,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Las hembras de Photuris se aprovechan de este código. Imitan los destellos de las hembras de otras luciérnagas, sobre todo del género Photinus.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Photuris_lucicrescens.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Bruce Marlin",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.5"
+     }
+    }
+   ],
+   "narration": "Las hembras de Photuris se aprovechan de este código. Imitan los destellos de las hembras de otras luciérnagas, sobre todo del género Photinus."
+  },
+  {
+   "n": 23,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El macho acude creyendo que ha encontrado pareja, y acaba devorado. Por eso se las conoce como luciérnagas «femme fatale».",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a female Photuris firefly on a grass blade at night seizing a smaller Photinus firefly male, both beetles glowing faintly, macro view, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "El macho acude creyendo que ha encontrado pareja, y acaba devorado. Por eso se las conoce como luciérnagas «femme fatale»."
+  },
+  {
+   "n": 24,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Y así obtienen unas sustancias tóxicas defensivas, las lucibufaginas. Hay al menos sesenta y cuatro especies, todas de Norteamérica.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Photuris_P1460557a.jpg/1920px-Photuris_P1460557a.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "xpda",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Y así obtienen unas sustancias tóxicas defensivas, las lucibufaginas. Hay al menos sesenta y cuatro especies, todas de Norteamérica."
+  },
+  {
+   "n": 25,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Número cuatro: la araña boleadora. Pertenece a la familia de las arañas tejedoras, pero no teje telarañas. De día, algunas hembras descansan a la vista, disfrazadas de excremento de pájaro.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Bolas_Spider%2C_Mastophora_phrynosoma_-_Julie_Metz_Wetlands%2C_Woodbridge%2C_Virginia.jpg/1920px-Bolas_Spider%2C_Mastophora_phrynosoma_-_Julie_Metz_Wetlands%2C_Woodbridge%2C_Virginia.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Judy Gallagher",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "Número cuatro: la araña boleadora. Pertenece a la familia de las arañas tejedoras, pero no teje telarañas. De día, algunas hembras descansan a la vista, disfrazadas de excremento de pájaro."
+  },
+  {
+   "n": 26,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "De noche salen a pescar. Cuelgan de un hilo de seda con una gota pegajosa en la punta, como una boleadora.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Mastophora_conifera.jpg/1920px-Mastophora_conifera.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Nicolas Olejnik",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0"
+     }
+    }
+   ],
+   "narration": "De noche salen a pescar. Cuelgan de un hilo de seda con una gota pegajosa en la punta, como una boleadora."
+  },
+  {
+   "n": 27,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Y desprenden un olor que imita las feromonas sexuales de las polillas hembra. Cuando un macho de polilla se acerca, la araña balancea la gota hacia él como un péndulo y lo deja pegado.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a bolas spider (Mastophora) at night hanging from a twig holding a single silk line with a sticky glistening droplet at the end, a male noctuid moth flying toward it, moonlit forest, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Y desprenden un olor que imita las feromonas sexuales de las polillas hembra. Cuando un macho de polilla se acerca, la araña balancea la gota hacia él como un péndulo y lo deja pegado."
+  },
+  {
+   "n": 28,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Las hembras del género Mastophora cazan una media de dos polillas por noche. Y una especie norteamericana incluso cambia su mezcla de olores a lo largo de la noche, según qué polilla está volando a cada hora.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a bolas spider (Mastophora hutchinsoni) silhouetted on a leaf edge at night, a faint stylized scent trail drifting into the dark air, moths in the distance, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Las hembras del género Mastophora cazan una media de dos polillas por noche. Y una especie norteamericana incluso cambia su mezcla de olores a lo largo de la noche, según qué polilla está volando a cada hora."
+  },
+  {
+   "n": 29,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Número tres: la araña Portia. Es una araña saltadora diminuta, de pocos milímetros, y su presa favorita son otras arañas.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Portia_fimbriata_1.jpg/1920px-Portia_fimbriata_1.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Charles Lam",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "Número tres: la araña Portia. Es una araña saltadora diminuta, de pocos milímetros, y su presa favorita son otras arañas."
+  },
+  {
+   "n": 30,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Para cazar a las que viven en telarañas, Portia hace vibrar los hilos. Imita el forcejeo de un insecto atrapado o las señales de cortejo de un macho, y repite el patrón que hace que la víctima se acerque.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a small brown hairy Portia jumping spider at the edge of an orb web plucking the silk threads with its legs, a web-building spider in the centre of the web, tropical forest background, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Para cazar a las que viven en telarañas, Portia hace vibrar los hilos. Imita el forcejeo de un insecto atrapado o las señales de cortejo de un macho, y repite el patrón que hace que la víctima se acerque."
+  },
+  {
+   "n": 31,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Se ha observado a una Portia haciendo vibrar una telaraña durante tres días, hasta que la presa fue a investigar. También aprovecha las brisas suaves para disimular las vibraciones de su avance.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Portia_fimbriata_%2815857541765%29.jpg/1920px-Portia_fimbriata_%2815857541765%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Donald Hobern",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "Se ha observado a una Portia haciendo vibrar una telaraña durante tres días, hasta que la presa fue a investigar. También aprovecha las brisas suaves para disimular las vibraciones de su avance."
+  },
+  {
+   "n": 32,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Y puede dar rodeos de hasta una hora, perdiendo de vista a su presa, para atacarla desde el mejor ángulo. Todo con un cerebro más pequeño que la cabeza de un alfiler.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a Portia jumping spider taking a long detour along twigs and leaves around a web, the target spider visible far away in its web, wide view of rainforest undergrowth, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Y puede dar rodeos de hasta una hora, perdiendo de vista a su presa, para atacarla desde el mejor ángulo. Todo con un cerebro más pequeño que la cabeza de un alfiler."
+  },
+  {
+   "n": 33,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Número dos: el drongo ahorquillado. Es un pájaro negro, de ojos rojos y cola en forma de horquilla, que vive en África al sur del Sáhara.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Common_drongo_%28Dicrurus_adsimilis_fugax%29.jpg/1920px-Common_drongo_%28Dicrurus_adsimilis_fugax%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Charles J. Sharp",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Número dos: el drongo ahorquillado. Es un pájaro negro, de ojos rojos y cola en forma de horquilla, que vive en África al sur del Sáhara."
+  },
+  {
+   "n": 34,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "A menudo sigue a animales que buscan comida en el suelo, como los suricatos, y hace de centinela. Cuando ve un depredador, da la alarma de verdad.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Fork-tailed_Drongo_%28Dicrurus_adsimilis%29_%2846511317722%29.jpg/1920px-Fork-tailed_Drongo_%28Dicrurus_adsimilis%29_%2846511317722%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Dominic Sherony",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "A menudo sigue a animales que buscan comida en el suelo, como los suricatos, y hace de centinela. Cuando ve un depredador, da la alarma de verdad."
+  },
+  {
+   "n": 35,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Pero a veces lanza una falsa alarma. Los demás huyen, y el drongo se queda con su comida. Puede imitar las llamadas de alarma de otras aves, e incluso las de los suricatos.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a fork-tailed drongo (Dicrurus adsimilis), glossy black with red eyes and deeply forked tail, swooping down to grab a beetle as a group of meerkats scatters toward their burrows in the Kalahari, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Pero a veces lanza una falsa alarma. Los demás huyen, y el drongo se queda con su comida. Puede imitar las llamadas de alarma de otras aves, e incluso las de los suricatos."
+  },
+  {
+   "n": 36,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Se calcula que alrededor de una cuarta parte de lo que come procede de estos robos, aunque un estudio sugiere que recurre a ellos sobre todo cuando escasea la comida. Y tras un engaño, aumenta sus avisos verdaderos para recuperar la confianza de los demás.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a fork-tailed drongo perched on a dry acacia branch above an arid African savanna, watching meerkats foraging below, golden evening light, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Se calcula que alrededor de una cuarta parte de lo que come procede de estos robos, aunque un estudio sugiere que recurre a ellos sobre todo cuando escasea la comida. Y tras un engaño, aumenta sus avisos verdaderos para recuperar la confianza de los demás."
+  },
+  {
+   "n": 37,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Número uno: el pulpo mimo. Vive en el Indo-Pacífico y fue descubierto en 1998 frente a la costa de Sulawesi, en Indonesia, en el fondo fangoso de la desembocadura de un río. Mide unos sesenta centímetros contando los brazos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Mimic_octopus_%28Thaumoctopus_mimicus%29_%2841607220955%29.jpg/1920px-Mimic_octopus_%28Thaumoctopus_mimicus%29_%2841607220955%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Rickard Zerpe",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "Número uno: el pulpo mimo. Vive en el Indo-Pacífico y fue descubierto en 1998 frente a la costa de Sulawesi, en Indonesia, en el fondo fangoso de la desembocadura de un río. Mide unos sesenta centímetros contando los brazos."
+  },
+  {
+   "n": 38,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Su especialidad es hacerse pasar por otros animales, cambiando no solo de color, sino también de forma y de manera de moverse. Extiende los brazos como las espinas de un pez león. Esconde seis brazos y deja dos a la vista, como si fuera una serpiente marina. O junta los ocho brazos detrás del cuerpo y nada como un pez plano.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Mimic_Octopus_%2814487382603%29.jpg/1920px-Mimic_Octopus_%2814487382603%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Elias Levy",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "Su especialidad es hacerse pasar por otros animales, cambiando no solo de color, sino también de forma y de manera de moverse. Extiende los brazos como las espinas de un pez león. Esconde seis brazos y deja dos a la vista, como si fuera una serpiente marina. O junta los ocho brazos detrás del cuerpo y nada como un pez plano."
+  },
+  {
+   "n": 39,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En un estudio, un solo ejemplar imitó a un pez plano casi quinientas veces en cinco días.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a mimic octopus (Thaumoctopus mimicus) with brown and white bands swimming flat over a sandy seabed with all eight arms trailing behind, imitating a flatfish, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "En un estudio, un solo ejemplar imitó a un pez plano casi quinientas veces en cinco días."
+  },
+  {
+   "n": 40,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Y parece elegir el disfraz según la situación: cuando unos peces damisela lo acosaban, imitó a una serpiente marina rayada, un conocido depredador de esos peces. Se le atribuye la capacidad de imitar hasta dieciocho animales marinos distintos.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a mimic octopus (Thaumoctopus mimicus) in a sandy burrow with six arms hidden and two banded black-and-white arms extended in opposite directions like a sea snake, small damselfish retreating, murky tropical water, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Y parece elegir el disfraz según la situación: cuando unos peces damisela lo acosaban, imitó a una serpiente marina rayada, un conocido depredador de esos peces. Se le atribuye la capacidad de imitar hasta dieciocho animales marinos distintos."
+  },
+  {
+   "n": 41,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Tortugas con cebo, pájaros mentirosos, arañas que pescan con perfume y un pulpo de muchos disfraces. En la naturaleza, el engaño es una herramienta más para comer y para no ser comido.",
+     "visual_type": "ai",
+     "visual_prompt": "16:9 painterly realistic wildlife illustration, a collage-like wide tropical scene combining an orchid mantis on a pink flower, a fork-tailed drongo on a branch and a mimic octopus on sand below the waterline, painterly, no text, no letters, no logos",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": null,
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null
+    }
+   ],
+   "narration": "Tortugas con cebo, pájaros mentirosos, arañas que pescan con perfume y un pulpo de muchos disfraces. En la naturaleza, el engaño es una herramienta más para comer y para no ser comido."
+  },
+  {
+   "n": 42,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "¿Cuál de estos tramposos te ha sorprendido más? Cuéntamelo en los comentarios y suscríbete a 5 curiosidades para no perderte el próximo vídeo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg/1920px-Mantis_Hymenopus_coronatus_6_Luc_Viatour.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Luc Viatour",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "¿Cuál de estos tramposos te ha sorprendido más? Cuéntamelo en los comentarios y suscríbete a 5 curiosidades para no perderte el próximo vídeo."
+  }
+ ],
+ "thumbnail_text": "ANIMALES TRAMPOSOS",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": []
+}

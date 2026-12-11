@@ -1,0 +1,211 @@
+{
+ "title": "Este pájaro voló 11 días sin posarse",
+ "tags": [
+  "aguja colipinta",
+  "aves migratorias",
+  "récord",
+  "Alaska",
+  "Tasmania",
+  "animales",
+  "curiosidades"
+ ],
+ "overlay": "CURIOSIDADES DE ANIMALES RAROS",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bar-tailed_godwit",
+   "title": "Bar-tailed godwit — Wikipedia"
+  }
+ ],
+ "description": "En 2022, una aguja colipinta (Limosa lapponica) joven salió de Alaska el 13 de octubre y voló sin escalas hasta Tasmania: al menos 13.560 km en 11 días y 1 hora, el vuelo sin escalas más largo registrado en un ave. Es también el viaje más largo sin parar a comer conocido en un animal. Antes de migrar acumula más grasa que ninguna otra ave migratoria estudiada y reduce el tamaño de sus órganos digestivos.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Bar-tailed_godwit",
+ "music_prompt": "airy wide strings with soft wind textures, wonder and endurance",
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Este pájaro voló once días seguidos sin posarse ni una sola vez.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Bar-tailed_godwit_%28Limosa_lapponica%29_flight.jpg/1280px-Bar-tailed_godwit_%28Limosa_lapponica%29_flight.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Shino jacob koottanad",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Este pájaro voló once días seguidos sin posarse ni una sola vez."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Es la aguja colipinta.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Bar-tailed_godwit_%28Limosa_lapponica%29_2022.jpg/1280px-Bar-tailed_godwit_%28Limosa_lapponica%29_2022.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "TRinaud",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0"
+     }
+    },
+    {
+     "line": "En 2022, un ejemplar joven salió de Alaska y cruzó el océano Pacífico hasta Tasmania: al menos 13.560 kilómetros sin parar.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Dense_flock_of_bar-tailed_godwits_flying_past.jpg/1920px-Dense_flock_of_bar-tailed_godwits_flying_past.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Pseudopanax (English Wikipedia)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain"
+     }
+    }
+   ],
+   "narration": "Es la aguja colipinta. En 2022, un ejemplar joven salió de Alaska y cruzó el océano Pacífico hasta Tasmania: al menos 13.560 kilómetros sin parar."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Es el vuelo sin escalas más largo registrado en un ave.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Limosa_lapponica_in_flight.jpg/1920px-Limosa_lapponica_in_flight.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Paul van de Velde",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    },
+    {
+     "line": "Y ningún animal conocido viaja tanto sin detenerse a comer.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Flock_of_bar-tailed_godwits_flying_past.jpg/1920px-Flock_of_bar-tailed_godwits_flying_past.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Pseudopanax (English Wikipedia)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain"
+     }
+    }
+   ],
+   "narration": "Es el vuelo sin escalas más largo registrado en un ave. Y ningún animal conocido viaja tanto sin detenerse a comer."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "¿Cómo lo aguanta? Antes de salir acumula más grasa que ninguna otra ave migratoria estudiada…",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Bar-tailed_godwit_%28Limosa_lapponica%29_2022.jpg/1280px-Bar-tailed_godwit_%28Limosa_lapponica%29_2022.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "TRinaud",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0"
+     }
+    },
+    {
+     "line": "y encoge sus órganos digestivos para poder cargar con ella.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Bar-tailed_godwit_%28Limosa_lapponica%29_flight.jpg/1280px-Bar-tailed_godwit_%28Limosa_lapponica%29_flight.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Shino jacob koottanad",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "¿Cómo lo aguanta? Antes de salir acumula más grasa que ninguna otra ave migratoria estudiada… y encoge sus órganos digestivos para poder cargar con ella."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Once días en el aire, sin comer y sin posarse… y era un pájaro joven.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Flock_of_bar-tailed_godwits_flying_past.jpg/1920px-Flock_of_bar-tailed_godwits_flying_past.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Pseudopanax (English Wikipedia)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain"
+     }
+    }
+   ],
+   "narration": "Once días en el aire, sin comer y sin posarse… y era un pájaro joven."
+  }
+ ],
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": []
+}

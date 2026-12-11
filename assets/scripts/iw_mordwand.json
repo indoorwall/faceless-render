@@ -1,0 +1,211 @@
+{
+ "title": "La llaman «el muro asesino»",
+ "tags": [
+  "Eiger",
+  "cara norte",
+  "Mordwand",
+  "alpinismo",
+  "historia del alpinismo",
+  "Suiza",
+  "montaña"
+ ],
+ "overlay": "",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Eiger",
+   "title": "Eiger — Wikipedia"
+  }
+ ],
+ "description": "La cara norte del Eiger (Suiza) tiene casi 1.800 metros de roca y hielo y es la mayor cara norte de los Alpes. Desde 1935 han muerto al menos 64 alpinistas intentándola, de ahí su apodo alemán, Mordwand («muro asesino»), un juego de palabras con Nordwand («pared norte»). Los intentos se seguían con telescopios desde Kleine Scheidegg. En 1938, el editor del Alpine Journal Edward Lisle Strutt la llamó «una obsesión para perturbados». Ese mismo año, el 24 de julio, Anderl Heckmair, Ludwig Vörg, Heinrich Harrer y Fritz Kasparek la escalaron por primera vez.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Eiger",
+ "music_prompt": "dark cinematic orchestral tension, low strings and cold wind, slow build",
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "A esta pared la llaman «Mordwand»: el muro asesino.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Eiger-Nordwand_IMG_9984.jpg/1280px-Eiger-Nordwand_IMG_9984.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Fischer.H",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "A esta pared la llaman «Mordwand»: el muro asesino."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Es la cara norte del Eiger, en Suiza.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/The_Eiger_Nordwand_from_Murren_%2810955621173%29.jpg/1280px-The_Eiger_Nordwand_from_Murren_%2810955621173%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Murray Foubister",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    },
+    {
+     "line": "Casi 1.800 metros de roca y hielo: la mayor cara norte de los Alpes.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Eiger_Nordwand_-_panoramio.jpg/1280px-Eiger_Nordwand_-_panoramio.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "qwesy qwesy",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0"
+     }
+    }
+   ],
+   "narration": "Es la cara norte del Eiger, en Suiza. Casi 1.800 metros de roca y hielo: la mayor cara norte de los Alpes."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Desde 1935, al menos 64 alpinistas han muerto intentándola.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/00_3442_Grindelwald_-_Eiger_%28Schweiz%29.jpg/1280px-00_3442_Grindelwald_-_Eiger_%28Schweiz%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "W. Bulach",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "line": "Y desde Kleine Scheidegg, al pie de la montaña, la gente seguía los intentos con telescopios.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Kleine_Scheidegg_Eiger_Nordwand_%285057049189%29.jpg/1280px-Kleine_Scheidegg_Eiger_Nordwand_%285057049189%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Katrin Gilger",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "Desde 1935, al menos 64 alpinistas han muerto intentándola. Y desde Kleine Scheidegg, al pie de la montaña, la gente seguía los intentos con telescopios."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En 1938, el editor de una revista de alpinismo británica la llamó «una obsesión para perturbados».",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Eiger-Nordwand_IMG_9984.jpg/1280px-Eiger-Nordwand_IMG_9984.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Fischer.H",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "En 1938, el editor de una revista de alpinismo británica la llamó «una obsesión para perturbados»."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Ese mismo verano, el 24 de julio, cuatro alpinistas alemanes y austriacos llegaron por fin a la cima.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/The_Eiger_Nordwand_from_Murren_%2810955621173%29.jpg/1280px-The_Eiger_Nordwand_from_Murren_%2810955621173%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Murray Foubister",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    },
+    {
+     "line": "Hoy esa ruta lleva el nombre de quien los guiaba: Heckmair.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Eiger_Nordwand_-_panoramio.jpg/1280px-Eiger_Nordwand_-_panoramio.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "qwesy qwesy",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0"
+     }
+    }
+   ],
+   "narration": "Ese mismo verano, el 24 de julio, cuatro alpinistas alemanes y austriacos llegaron por fin a la cima. Hoy esa ruta lleva el nombre de quien los guiaba: Heckmair."
+  }
+ ],
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": []
+}

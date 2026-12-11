@@ -1,0 +1,197 @@
+{
+ "title": "Desaparecieron a 240 metros de la cima del Everest",
+ "tags": [
+  "Mallory",
+  "Irvine",
+  "Everest",
+  "1924",
+  "alpinismo",
+  "historia del alpinismo",
+  "montaña"
+ ],
+ "overlay": "",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/George_Mallory",
+   "title": "George Mallory — Wikipedia"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/1924_British_Mount_Everest_expedition",
+   "title": "1924 British Mount Everest expedition — Wikipedia"
+  }
+ ],
+ "description": "El 8 de junio de 1924, Noel Odell vio por última vez a George Mallory y Andrew «Sandy» Irvine subiendo hacia la cima del Everest, a unos 240 metros de ella. Nunca volvieron. El 1 de mayo de 1999, la Mallory and Irvine Research Expedition encontró el cuerpo de Mallory a unos 8.150 m (26.760 pies), pero no la cámara Vest Pocket Kodak que llevaba, que podría aclarar si llegaron a la cima. Mallory había dicho que, si llegaba arriba, dejaría allí una foto de su mujer, Ruth; entre sus pertenencias no apareció ninguna foto ni carta de ella. La primera ascensión confirmada fue en 1953.\n\nLa cámara de la imagen es un modelo Vest Pocket Kodak de museo, no la de Mallory.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/George_Mallory\nhttps://en.wikipedia.org/wiki/1924_British_Mount_Everest_expedition",
+ "music_prompt": "cold high-altitude ambient pads with distant wind, mysterious and solemn",
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En 1924, dos alpinistas desaparecieron a unos 240 metros de la cima del Everest.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg/1920px-Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Luca Galuzzi",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.5"
+     }
+    }
+   ],
+   "narration": "En 1924, dos alpinistas desaparecieron a unos 240 metros de la cima del Everest."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Eran George Mallory y Sandy Irvine.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/George_Mallory.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Sandy Wollaston",
+      "source": "Wikimedia Commons",
+      "license": "Public domain"
+     }
+    },
+    {
+     "line": "Su compañero Noel Odell los vio subir por última vez el 8 de junio. Nunca volvieron.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Les_membres_de_l%27exp%C3%A9dition_de_l%27Everest%2C_debout_de_g._%C3%A0_d._Hazard%2C_Mallory%2C_g%C3%A9n%C3%A9ral_Bruce%2C_Odell%2C_major_Hingston_et_colonel_Norton%2C_assis_capitaine_Bruce%2C_docteur_Somervell%2C_Beetham_%28CNews%29_-_btv1b53130292s.jpg/1920px-Les_membres_de_l%27exp%C3%A9dition_de_l%27Everest%2C_debout_de_g._%C3%A0_d._Hazard%2C_Mallory%2C_g%C3%A9n%C3%A9ral_Bruce%2C_Odell%2C_major_Hingston_et_colonel_Norton%2C_assis_capitaine_Bruce%2C_docteur_Somervell%2C_Beetham_%28CNews%29_-_btv1b53130292s.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Agence Rol (1924)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain"
+     }
+    }
+   ],
+   "narration": "Eran George Mallory y Sandy Irvine. Su compañero Noel Odell los vio subir por última vez el 8 de junio. Nunca volvieron."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En 1999, una expedición encontró el cuerpo de Mallory, a unos 8.150 metros de altura.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Mount_Everest_North_Face.jpg/1280px-Mount_Everest_North_Face.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Carsten.nebel",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "En 1999, una expedición encontró el cuerpo de Mallory, a unos 8.150 metros de altura."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Pero no encontraron lo más buscado: su cámara Kodak de bolsillo, que podría demostrar si llegaron a la cima.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Kodak_Vest_Pocket_BW_2015-02-21_14-45-57.jpg/1280px-Kodak_Vest_Pocket_BW_2015-02-21_14-45-57.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Berthold Werner",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Pero no encontraron lo más buscado: su cámara Kodak de bolsillo, que podría demostrar si llegaron a la cima."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Mallory había dicho que, si llegaba arriba, dejaría allí una foto de su mujer, Ruth. Esa foto no estaba en su cuerpo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/George_Mallory.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Sandy Wollaston",
+      "source": "Wikimedia Commons",
+      "license": "Public domain"
+     }
+    },
+    {
+     "line": "La primera cima confirmada llegó en 1953. ¿Llegaron ellos antes? Nadie lo sabe.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Memorial_to_George_Leigh_Mallory_and_Andrew_Comyn_Irvine_in_Chester_Cathedral.jpg/1280px-Memorial_to_George_Leigh_Mallory_and_Andrew_Comyn_Irvine_in_Chester_Cathedral.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Andrewrabbott",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Mallory había dicho que, si llegaba arriba, dejaría allí una foto de su mujer, Ruth. Esa foto no estaba en su cuerpo. La primera cima confirmada llegó en 1953. ¿Llegaron ellos antes? Nadie lo sabe."
+  }
+ ],
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": []
+}

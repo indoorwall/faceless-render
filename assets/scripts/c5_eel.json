@@ -1,0 +1,210 @@
+{
+ "title": "Un pez de 860 voltios que tumbó caballos",
+ "tags": [
+  "anguila eléctrica",
+  "Electrophorus",
+  "Humboldt",
+  "peces",
+  "animales",
+  "curiosidades"
+ ],
+ "overlay": "CURIOSIDADES DE ANIMALES RAROS",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Electric_eel",
+   "title": "Electric eel — Wikipedia"
+  }
+ ],
+ "description": "La anguila eléctrica (Electrophorus) de Sudamérica puede dar descargas de hasta 860 voltios. No es una anguila verdadera: pertenece a los peces cuchillo (Gymnotiformes). Genera el voltaje apilando unas 6.000 células eléctricas (electrocitos) en serie. En 1800, Alexander von Humboldt vio cómo pescadores indígenas metían unos treinta caballos en una charca con anguilas; dos caballos quedaron aturdidos por las descargas y se ahogaron. Un estudio de 2016 (Catania, PNAS) confirmó que saltan fuera del agua para electrocutar amenazas. Su estudio desde 1775 contribuyó a la invención de la pila eléctrica en 1800.\n\nImagen de los caballos: ilustración del relato de Humboldt.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Electric_eel",
+ "music_prompt": "tense pulsing synth with water drips, electric crackle accents",
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Este pez puede soltar una descarga de hasta 860 voltios.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Electrophorus_electricus_in_Ouwehands_Dierenpark_02.jpg/1920px-Electrophorus_electricus_in_Ouwehands_Dierenpark_02.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "FakirNL",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Este pez puede soltar una descarga de hasta 860 voltios."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Es la anguila eléctrica, de Sudamérica.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Electric_eel_2.jpg/1280px-Electric_eel_2.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "katyinthecalacademy",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    },
+    {
+     "line": "Y aunque se llame así, no es una anguila: es pariente de los peces cuchillo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Electrophorus_electricus_showing_lateral_line_pits.jpg/1280px-Electrophorus_electricus_showing_lateral_line_pits.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Oleksandr (Alex) Zakletsky",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0"
+     }
+    }
+   ],
+   "narration": "Es la anguila eléctrica, de Sudamérica. Y aunque se llame así, no es una anguila: es pariente de los peces cuchillo."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Fabrica la electricidad con unas seis mil células especiales, colocadas en fila, como las pilas de una linterna.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Electric_eel_John_Hunter_1775.jpg/1920px-Electric_eel_John_Hunter_1775.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "John Hunter (1775)",
+      "source": "Wikimedia Commons",
+      "license": "Public domain"
+     }
+    }
+   ],
+   "narration": "Fabrica la electricidad con unas seis mil células especiales, colocadas en fila, como las pilas de una linterna."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En 1800, el explorador Alexander von Humboldt vio cómo unos pescadores metían unos treinta caballos en una charca llena de anguilas.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Gymnoten-Humboldt_battle_with_horses.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "James Hope Stewart, según el relato de Alexander von Humboldt",
+      "source": "Wikimedia Commons",
+      "license": "Public domain"
+     }
+    },
+    {
+     "line": "Dos caballos quedaron aturdidos por las descargas… y se ahogaron.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Gymnoten-Humboldt_battle_with_horses.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "James Hope Stewart, según el relato de Alexander von Humboldt",
+      "source": "Wikimedia Commons",
+      "license": "Public domain"
+     }
+    }
+   ],
+   "narration": "En 1800, el explorador Alexander von Humboldt vio cómo unos pescadores metían unos treinta caballos en una charca llena de anguilas. Dos caballos quedaron aturdidos por las descargas… y se ahogaron."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Hoy sabemos que puede saltar fuera del agua para electrocutar a quien la amenaza.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Electrophorus_electricus_in_Ouwehands_Dierenpark_02.jpg/1920px-Electrophorus_electricus_in_Ouwehands_Dierenpark_02.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "FakirNL",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "line": "Y estudiarla ayudó a inventar la pila eléctrica.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Electric_eel_2.jpg/1280px-Electric_eel_2.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "katyinthecalacademy",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Hoy sabemos que puede saltar fuera del agua para electrocutar a quien la amenaza. Y estudiarla ayudó a inventar la pila eléctrica."
+  }
+ ],
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": []
+}

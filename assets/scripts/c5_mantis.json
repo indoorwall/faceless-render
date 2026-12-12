@@ -1,0 +1,189 @@
+{
+ "title": "Un animal de 18 cm que pega a más de 80 km/h",
+ "description": "El camarón mantis pavo real (Odontodactylus scyllarus) mide entre 3 y 18 cm. Golpea con su maza con una aceleración de unas 10.400 g y a unos 23 m/s (unos 83 km/h) desde parado. El golpe es tan rápido que forma burbujas de cavitación; al colapsar golpean a la presa por segunda vez y emiten luz (sonoluminiscencia). Aunque falle, la onda de choque puede aturdir o matar a la presa. Con esa maza rompe conchas de cangrejos, caracoles y ostras de roca. Los ojos de los camarones mantis tienen entre 12 y 16 tipos de fotorreceptores (los humanos, 4). En inglés también los llaman «thumb splitters».\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Mantis_shrimp\nhttps://en.wikipedia.org/wiki/Odontodactylus_scyllarus\nPatek, S. N. y Caldwell, R. L. (2005). Journal of Experimental Biology 208: 3655–3664.\n\nFotos: Diego Delso (CC BY-SA 4.0), Alexander Vasenin (CC BY-SA 3.0), Wikimedia Commons. Algunas imágenes están generadas con IA.",
+ "tags": [
+  "camarón mantis",
+  "galera",
+  "animales",
+  "curiosidades",
+  "océano",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Mantis shrimp — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
+  },
+  {
+   "title": "Odontodactylus scyllarus — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Odontodactylus_scyllarus"
+  }
+ ],
+ "music_prompt": "curious playful underscore with light percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Un animal de menos de veinte centímetros da puñetazos a más de ochenta kilómetros por hora.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Camar%C3%B3n_mantis_%28Odontodactylus_scyllarus%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_167.jpg/1280px-Camar%C3%B3n_mantis_%28Odontodactylus_scyllarus%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_167.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Diego Delso",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "line": "Tan rápido que el agua suelta un destello de luz.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, extreme macro underwater at night, a tiny bright flash of light inside a cloud of collapsing bubbles right in front of a cracked snail shell on coral sand, dark blue water, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Un animal de menos de veinte centímetros da puñetazos a más de ochenta kilómetros por hora. Tan rápido que el agua suelta un destello de luz."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Es el camarón mantis pavo real. Su maza arranca con una aceleración de más de diez mil veces la gravedad.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Camar%C3%B3n_mantis_%28Odontodactylus_scyllarus%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_164.jpg/1280px-Camar%C3%B3n_mantis_%28Odontodactylus_scyllarus%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_164.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Diego Delso",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Es el camarón mantis pavo real. Su maza arranca con una aceleración de más de diez mil veces la gravedad."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El golpe rasga el agua y forma burbujas de vapor. Al reventar, golpean a la presa por segunda vez.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, extreme macro underwater, a swarm of tiny vapor bubbles bursting against a small crab shell on a coral reef, frozen motion, dramatic side light, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    },
+    {
+     "line": "Y aunque falle, la onda de choque puede aturdirla o matarla.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, underwater macro, a small reef crab tumbling backwards through the water inside a visible ring-shaped shockwave ripple of tiny bubbles, coral reef background, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "El golpe rasga el agua y forma burbujas de vapor. Al reventar, golpean a la presa por segunda vez. Y aunque falle, la onda de choque puede aturdirla o matarla."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Así parte las conchas de caracoles, cangrejos y ostras.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, underwater macro on coral sand, a pile of shattered sea snail shells and broken crab claws next to the entrance of a burrow, soft blue light, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Así parte las conchas de caracoles, cangrejos y ostras."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Y sus ojos tienen entre doce y dieciséis tipos de células para captar la luz. Tú tienes cuatro.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Curious_mantis_shrimp_from_Gilli_Banta_reef.JPG/1280px-Curious_mantis_shrimp_from_Gilli_Banta_reef.JPG",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Alexander Vasenin",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Y sus ojos tienen entre doce y dieciséis tipos de células para captar la luz. Tú tienes cuatro."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En inglés lo llaman «parte pulgares». Con razón.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Camar%C3%B3n_mantis_%28Odontodactylus_scyllarus%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-01%2C_DD_09.jpg/1280px-Camar%C3%B3n_mantis_%28Odontodactylus_scyllarus%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-01%2C_DD_09.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Diego Delso",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "En inglés lo llaman «parte pulgares». Con razón."
+  }
+ ]
+}

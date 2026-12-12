@@ -1,0 +1,203 @@
+{
+ "title": "Su lengua le da la vuelta a la cabeza",
+ "description": "Los pájaros carpinteros tienen un hioides (el hueso de la lengua) enormemente alargado: se divide, pasa por los dos lados de la columna, rodea la caja craneal y termina en la cavidad nasal derecha. Hace de «cinturón de seguridad». Al picotear soportan deceleraciones del orden de 10.000 m/s² (unas 1.000 g). Un milisegundo antes del impacto cierran una membrana nictitante engrosada que protege el ojo de las astillas. Su cerebro es pequeño y liso, con poco líquido cefalorraquídeo, lo que evita que se mueva dentro del cráneo. Según simulaciones por ordenador, el 99,7 % de la energía del picotazo se almacena como energía de deformación en el cuerpo y solo una pequeña parte llega al cerebro. Su lengua, larga, pegajosa y con púas, envuelve a la presa para sacarla. Su cráneo y su pico han inspirado diseños de cascos y de cajas negras de avión.\n\nFuente:\nhttps://en.wikipedia.org/wiki/Woodpecker\n\nFotos: Sittaco (CC0), Wildreturn (CC BY 2.0), hedera.baltica (CC BY-SA 2.0), Wikimedia Commons. Algunas imágenes están generadas con IA.",
+ "tags": [
+  "pájaro carpintero",
+  "aves",
+  "animales",
+  "curiosidades",
+  "naturaleza",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Woodpecker — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Woodpecker"
+  }
+ ],
+ "music_prompt": "curious playful underscore with light percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El pájaro carpintero tiene un hueso en la lengua que le da la vuelta a la cabeza.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Picus_canus_%28tongue%29.jpg/960px-Picus_canus_%28tongue%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Sittaco",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    },
+    {
+     "line": "Y termina metido en su nariz.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Red-bellied_Woodpecker_-_look_at_that_tongue%21.jpg/1280px-Red-bellied_Woodpecker_-_look_at_that_tongue%21.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Wildreturn",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "El pájaro carpintero tiene un hueso en la lengua que le da la vuelta a la cabeza. Y termina metido en su nariz."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Le sirve de cinturón de seguridad: cada picotazo frena con unas mil veces la fuerza de la gravedad.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Woodpecker_at_work_%2824982947384%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "hedera.baltica",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "Le sirve de cinturón de seguridad: cada picotazo frena con unas mil veces la fuerza de la gravedad."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Un milisegundo antes del golpe, cierra un párpado extra contra las astillas.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, extreme close-up of a great spotted woodpecker hammering a tree trunk, a translucent whitish third eyelid sliding across its eye, tiny wood chips flying, frozen motion, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Un milisegundo antes del golpe, cierra un párpado extra contra las astillas."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Su cerebro es pequeño, liso y casi sin líquido alrededor, así que apenas se mueve.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, great spotted woodpecker clinging to a mossy oak trunk mid-peck, slight motion blur on the beak, forest background, morning light, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    },
+    {
+     "line": "Y casi toda la energía del golpe se queda en su cuerpo, no en su cabeza.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, great spotted woodpecker seen from the side gripping bark with its stiff tail pressed against the trunk, sawdust drifting in a sunbeam, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Su cerebro es pequeño, liso y casi sin líquido alrededor, así que apenas se mueve. Y casi toda la energía del golpe se queda en su cuerpo, no en su cabeza."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Su lengua, pegajosa y con púas, envuelve a la larva y la saca.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Pileated_Woodpecker_-_what_tongue%21.jpg/1280px-Pileated_Woodpecker_-_what_tongue%21.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Wildreturn",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "Su lengua, pegajosa y con púas, envuelve a la larva y la saca."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Los ingenieros se inspiran en él para diseñar cascos y cajas negras.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, great spotted woodpecker perched next to a fresh round hole in a tree trunk at golden hour, calm, looking sideways, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    },
+    {
+     "line": "Su cinturón de seguridad… lo lleva en la lengua.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Picus_canus_%28tongue%29.jpg/960px-Picus_canus_%28tongue%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Sittaco",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    }
+   ],
+   "narration": "Los ingenieros se inspiran en él para diseñar cascos y cajas negras. Su cinturón de seguridad… lo lleva en la lengua."
+  }
+ ]
+}

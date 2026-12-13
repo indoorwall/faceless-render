@@ -1,0 +1,203 @@
+{
+ "title": "Lleva un truco en la nariz para caer en picado",
+ "description": "El halcón peregrino (Falco peregrinus) caza lanzándose en picado. Unos tubérculos óseos en sus fosas nasales podrían desviar el chorro de aire para que pueda respirar durante el picado (es la explicación que se propone). Para proteger los ojos usa la membrana nictitante, un tercer párpado que extiende las lágrimas y limpia el ojo sin perder la visión. El picado más rápido medido con fiabilidad es de 184 km/h; un programa de National Geographic habló de 389 km/h en 2005, pero el radar nunca ha confirmado esas velocidades. Su frecuencia de fusión del parpadeo es de 129 Hz, mucho más rápida que la de los mamíferos. El DDT lo puso en peligro en muchas zonas; desde su prohibición a principios de los años 70 sus poblaciones se han recuperado. Hoy es la rapaz más extendida del mundo, cada vez más presente en ciudades, donde las palomas son una de sus presas principales.\n\nFuente:\nhttps://en.wikipedia.org/wiki/Peregrine_falcon\n\nFotos: Kytabu, Ermell, Sumeet Moghe, Rhododendrites, Creepanta (CC BY-SA 4.0), Wikimedia Commons. Algunas imágenes están generadas con IA.",
+ "tags": [
+  "halcón peregrino",
+  "aves",
+  "rapaces",
+  "animales",
+  "curiosidades",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Peregrine falcon — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Peregrine_falcon"
+  }
+ ],
+ "music_prompt": "curious playful underscore with light percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Este cazador cae en picado tan rápido que lleva un truco en la nariz para poder respirar.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Peregrine_falcon_%28Falco_peregrinus%29_in_flight%2C_Cape_Baily%2C_Kamay_Botany_Bay_NSW_Jun_2022.jpg/1280px-Peregrine_falcon_%28Falco_peregrinus%29_in_flight%2C_Cape_Baily%2C_Kamay_Botany_Bay_NSW_Jun_2022.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Kytabu",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "line": "Unos bultitos de hueso en la nariz desviarían el aire.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Peregrine_Falcon_%28male%29_cropped.jpg/960px-Peregrine_Falcon_%28male%29_cropped.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Sumeet Moghe",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Este cazador cae en picado tan rápido que lleva un truco en la nariz para poder respirar. Unos bultitos de hueso en la nariz desviarían el aire."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Es el halcón peregrino. Su picado más rápido medido con fiabilidad: ciento ochenta y cuatro kilómetros por hora.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Peregrine_falcon_approaching-20200411-RM-164346.jpg/1280px-Peregrine_falcon_approaching-20200411-RM-164346.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Ermell",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "line": "Se habló de trescientos ochenta y nueve, pero ningún radar lo ha confirmado.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, a peregrine falcon in a steep vertical dive with wings tucked tight against its body, streamlined like a teardrop, blue sky and distant cliffs below, motion blur, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Es el halcón peregrino. Su picado más rápido medido con fiabilidad: ciento ochenta y cuatro kilómetros por hora. Se habló de trescientos ochenta y nueve, pero ningún radar lo ha confirmado."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Para proteger los ojos, pasa un tercer párpado que limpia el ojo sin dejar de ver.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, extreme close-up of a peregrine falcon's dark eye with a translucent whitish third eyelid sliding across it, wind-ruffled feathers, sharp detail, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Para proteger los ojos, pasa un tercer párpado que limpia el ojo sin dejar de ver."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Y su vista capta ciento veintinueve parpadeos por segundo, mucho más rápido que los mamíferos.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, peregrine falcon in flight locking its eyes on a pigeon far ahead, sharp focus on the falcon's head, blurred sky background, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Y su vista capta ciento veintinueve parpadeos por segundo, mucho más rápido que los mamíferos."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El DDT lo puso en peligro. Desde que se prohibió, ha vuelto.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, peregrine falcon perched on a rocky cliff ledge at sunrise above a wide river valley, calm, wind in its feathers, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "El DDT lo puso en peligro. Desde que se prohibió, ha vuelto."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Hoy es la rapaz más extendida del mundo y caza palomas entre rascacielos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Peregrine_falcon_in_CP_%2841020%29.jpg/960px-Peregrine_falcon_in_CP_%2841020%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Rhododendrites",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "line": "Respirando a toda velocidad.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Peregrine_Falcon_Nepal.jpg/960px-Peregrine_Falcon_Nepal.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Creepanta",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Hoy es la rapaz más extendida del mundo y caza palomas entre rascacielos. Respirando a toda velocidad."
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "title": "Cuando se hace vieja, vuelve a ser joven",
+ "description": "La medusa inmortal (Turritopsis dohrnii) mide como máximo unos 4,5 mm de diámetro. Es uno de los pocos animales conocidos capaces de volver por completo a su fase inmadura de pólipo después de haber alcanzado la madurez sexual. Si está estresada, herida, enferma o vieja, vuelve a la fase de pólipo y forma una nueva colonia de pólipos fijada al fondo. Lo hace mediante transdiferenciación: sus células cambian de tipo y se convierten en otras nuevas. En teoría puede repetirlo indefinidamente, por eso se la considera biológicamente inmortal; en la práctica, en la naturaleza la mayoría muere devorada o por enfermedad en la fase de medusa antes de volver a ser pólipo. De los pólipos brotan nuevas medusas, y todos los pólipos y medusas que salen de una misma larva son clones. Vive en aguas templadas y tropicales de todo el mundo.\n\nFuente:\nhttps://en.wikipedia.org/wiki/Turritopsis_dohrnii\n\nFoto: Dr. Karen J. Osborn (CC0), Wikimedia Commons. Algunas imágenes están generadas con IA.",
+ "tags": [
+  "medusa inmortal",
+  "medusas",
+  "animales",
+  "curiosidades",
+  "océano",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Turritopsis dohrnii — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+  }
+ ],
+ "music_prompt": "curious playful underscore with light percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Esta medusa, cuando se hace vieja, puede volver a ser joven.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Turritopsisdohrnii.jpeg/1280px-Turritopsisdohrnii.jpeg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Dr. Karen J. Osborn",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    },
+    {
+     "line": "Y en teoría puede repetirlo una y otra vez, sin fin.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, a tiny transparent bell-shaped jellyfish with fine white tentacles glowing in dark blue water, backlit, macro, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Esta medusa, cuando se hace vieja, puede volver a ser joven. Y en teoría puede repetirlo una y otra vez, sin fin."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Es la medusa inmortal, y mide como mucho cuatro milímetros y medio.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, macro photo of a minuscule transparent jellyfish barely the size of a grain of rice drifting next to a single sand grain in clear water, soft light, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Es la medusa inmortal, y mide como mucho cuatro milímetros y medio."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Si está vieja, enferma o herida, vuelve a ser un pólipo pegado al fondo del mar.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, underwater macro, a shrunken tiny jellyfish turning into a small whitish blob attached to a rock on the sea floor, a few short tendrils, dim blue light, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Si está vieja, enferma o herida, vuelve a ser un pólipo pegado al fondo del mar."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Sus células cambian de tipo y se transforman en otras nuevas.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, underwater macro of a small branching colony of translucent hydroid polyps growing on a rock, delicate stalks, soft blue light, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    },
+    {
+     "line": "De ese pólipo brotan medusas nuevas, todas clones.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, underwater macro, several identical tiny transparent jellyfish budding off and swimming away from a branching hydroid polyp colony, dark water, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Sus células cambian de tipo y se transforman en otras nuevas. De ese pólipo brotan medusas nuevas, todas clones."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Pero no es invencible: la mayoría acaban devoradas o enfermas antes de lograrlo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Turritopsisdohrnii.jpeg/1280px-Turritopsisdohrnii.jpeg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Dr. Karen J. Osborn",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    }
+   ],
+   "narration": "Pero no es invencible: la mayoría acaban devoradas o enfermas antes de lograrlo."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Inmortal… mientras nadie se la coma.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Turritopsisdohrnii.jpeg/960px-Turritopsisdohrnii.jpeg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Dr. Karen J. Osborn",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    }
+   ],
+   "narration": "Inmortal… mientras nadie se la coma."
+  }
+ ]
+}

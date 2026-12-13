@@ -1,0 +1,201 @@
+{
+ "title": "Una avalancha la enterró. 12 días después, hizo cumbre.",
+ "description": "El 4 de mayo de 1975, una avalancha golpeó el campamento de la expedición japonesa al Everest a unos 6.300 metros. La alpinista Junko Tabei y cuatro compañeros quedaron sepultados; ella perdió el conocimiento hasta que los sherpas la desenterraron. No hubo muertos. Magullada y casi sin poder andar, pasó dos días recuperándose y volvió a liderar al equipo montaña arriba. Cerca de la cumbre tuvo que cruzar una fina y peligrosa arista de hielo que no aparecía en los relatos de expediciones anteriores; la cruzó arrastrándose de lado. El 16 de mayo de 1975, doce días después de la avalancha, con el sherpa Ang Tsering, se convirtió en la primera mujer en llegar a la cima del Everest. En 1992 fue la primera mujer en completar las Siete Cumbres. Ella decía que prefería que la recordaran como la persona número 36 en subir el Everest.\n\nFuente:\nhttps://en.wikipedia.org/wiki/Junko_Tabei\n\nFotos (Wikimedia Commons): Jaan Künnap (CC BY-SA 4.0; Junko Tabei en 1985, en el Pamir), Goutam1962 (CC BY-SA 4.0), Debasish biswas kolkata (CC BY-SA 4.0), Matt Wier (CC BY-SA 3.0), tripulación de la Expedición 26 de la ISS (dominio público).",
+ "tags": [
+  "Junko Tabei",
+  "Everest",
+  "1975",
+  "primera mujer",
+  "alpinismo",
+  "Siete Cumbres",
+  "historia del alpinismo"
+ ],
+ "sources": [
+  {
+   "title": "Junko Tabei — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Junko_Tabei"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "tense cinematic mountain underscore, low strings and soft percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Una avalancha la enterró en el Everest. Doce días después, estaba en la cima.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Mount_Everest_from_Kala_Patther.jpg/1280px-Mount_Everest_from_Kala_Patther.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Goutam1962",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Una avalancha la enterró en el Everest. Doce días después, estaba en la cima."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Era el cuatro de mayo de mil novecientos setenta y cinco, y el equipo acampaba a seis mil trescientos metros.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/North_Col_of_Mount_Everest.JPG/1280px-North_Col_of_Mount_Everest.JPG",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "ISS Expedition 26 crew",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Era el cuatro de mayo de mil novecientos setenta y cinco, y el equipo acampaba a seis mil trescientos metros."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Junko Tabei y cuatro compañeros quedaron bajo la nieve. Ella perdió el conocimiento hasta que los sherpas la desenterraron.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Junko_Tabei.jpg/1280px-Junko_Tabei.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Jaan Künnap",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Junko Tabei y cuatro compañeros quedaron bajo la nieve. Ella perdió el conocimiento hasta que los sherpas la desenterraron."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Casi no podía andar. A los dos días, volvió a guiar al equipo hacia arriba.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Starry_night_at_Mount_Everest.jpg/1280px-Starry_night_at_Mount_Everest.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Matt Wier",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Casi no podía andar. A los dos días, volvió a guiar al equipo hacia arriba."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Cerca de la cumbre apareció una arista de hielo finísima que nadie había mencionado. La cruzó de lado, arrastrándose.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Hillary_Step_near_Everest_top_%28retouched%29.jpg/1280px-Hillary_Step_near_Everest_top_%28retouched%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Debasish biswas kolkata",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Cerca de la cumbre apareció una arista de hielo finísima que nadie había mencionado. La cruzó de lado, arrastrándose."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El dieciséis de mayo, con el sherpa Ang Tsering, fue la primera mujer en la cima del Everest.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Junko_Tabei_85_%282%29.jpg/1280px-Junko_Tabei_85_%282%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Jaan Künnap",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "line": "Y aun así, prefería que la recordaran como la persona número treinta y seis en llegar.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Mount_Everest_from_Kala_Patther.jpg/1280px-Mount_Everest_from_Kala_Patther.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Goutam1962",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "El dieciséis de mayo, con el sherpa Ang Tsering, fue la primera mujer en la cima del Everest. Y aun así, prefería que la recordaran como la persona número treinta y seis en llegar."
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "title": "880 metros de pared. Sin cuerda.",
+ "description": "En junio de 2017, el estadounidense Alex Honnold se convirtió en la primera persona en escalar en solitario integral (sin cuerda ni protección) una vía completa de El Capitán, en el parque nacional de Yosemite: Freerider, unos 880 metros (3.000 pies) y 37 largos, de dificultad 5.13a. Tardó 3 horas y 56 minutos. Fue la primera escalada en solitario integral de una gran pared de esa dificultad. Años antes, en 2008, su solitario integral de Moonlight Buttress, en Zion, se anunció un 1 de abril y durante días mucha gente creyó que era una broma. El documental sobre la escalada de El Capitán, «Free Solo», ganó un Óscar y un BAFTA.\n\nFuente:\nhttps://en.wikipedia.org/wiki/Alex_Honnold\n\nFotos (Wikimedia Commons): Faith Sea (dominio público), Niccolò Caranti (CC BY-SA 3.0), Christopher Michel (CC BY-SA 4.0), Clementp1986 (CC BY-SA 4.0), Brian MacIntosh (CC BY-SA 4.0), EF5 (CC0), C-M (CC BY-SA 4.0). Las fotos de Alex Honnold no son de la escalada de 2017.",
+ "tags": [
+  "Alex Honnold",
+  "El Capitán",
+  "Freerider",
+  "Free Solo",
+  "solo integral",
+  "escalada",
+  "Yosemite"
+ ],
+ "sources": [
+  {
+   "title": "Alex Honnold — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alex_Honnold"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "tense cinematic mountain underscore, low strings and soft percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Ochocientos ochenta metros de pared. Sin cuerda. Sin nada que lo sujete.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/El_Capitan_over_the_Merced_River%2C_Yosemite_National_Park.jpg/1280px-El_Capitan_over_the_Merced_River%2C_Yosemite_National_Park.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Faith Sea",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Ochocientos ochenta metros de pared. Sin cuerda. Sin nada que lo sujete."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En junio de 2017, Alex Honnold fue el primero en escalar sin cuerda una vía entera de El Capitán, en Yosemite.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Alex_Honnold_-_Trento_Film_Festival_2014.JPG/1280px-Alex_Honnold_-_Trento_Film_Festival_2014.JPG",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Niccolò Caranti",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "En junio de 2017, Alex Honnold fue el primero en escalar sin cuerda una vía entera de El Capitán, en Yosemite."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "La vía se llama Freerider: treinta y siete largos de pared.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/El_Capitan%2C_Yosemite%2C_from_base_of_southeast_face.jpg/1280px-El_Capitan%2C_Yosemite%2C_from_base_of_southeast_face.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Brian MacIntosh",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "La vía se llama Freerider: treinta y siete largos de pared."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Tardó tres horas y cincuenta y seis minutos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/El_Capitan_Yosemite_California.jpg/1280px-El_Capitan_Yosemite_California.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Clementp1986",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "line": "Nadie había escalado así una gran pared de esa dificultad.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/El_Capitan%E2%80%99s_main_face_from_the_roadside%2C_Yosemite_Valley_05.jpg/1280px-El_Capitan%E2%80%99s_main_face_from_the_roadside%2C_Yosemite_Valley_05.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "EF5",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    }
+   ],
+   "narration": "Tardó tres horas y cincuenta y seis minutos. Nadie había escalado así una gran pared de esa dificultad."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Años antes, otra escalada suya sin cuerda se anunció un uno de abril. Durante días, mucha gente creyó que era una broma.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Alex_Honnold_in_2022.jpg/1280px-Alex_Honnold_in_2022.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Christopher Michel",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Años antes, otra escalada suya sin cuerda se anunció un uno de abril. Durante días, mucha gente creyó que era una broma."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "La película de El Capitán, Free Solo, ganó un Óscar.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Yosemite_night_elcapitan_climbers.jpg/1280px-Yosemite_night_elcapitan_climbers.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "C-M",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "line": "Ochocientos ochenta metros. Y ni un metro de cuerda.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/El_Capitan_over_the_Merced_River%2C_Yosemite_National_Park.jpg/1280px-El_Capitan_over_the_Merced_River%2C_Yosemite_National_Park.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Faith Sea",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "La película de El Capitán, Free Solo, ganó un Óscar. Ochocientos ochenta metros. Y ni un metro de cuerda."
+  }
+ ]
+}

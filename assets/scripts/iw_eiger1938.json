@@ -1,0 +1,231 @@
+{
+ "title": "En 1938 tardaron días. Él, menos de 3 horas.",
+ "description": "La cara norte del Eiger se escaló por primera vez el 24 de julio de 1938. Lo lograron Anderl Heckmair, Ludwig Vörg, Heinrich Harrer y Fritz Kasparek: Harrer y Kasparek (austriacos) empezaron primero y Heckmair y Vörg (alemanes) los alcanzaron en la pared; decidieron unir fuerzas y atarse en una sola cordada de cuatro. Harrer no llevaba crampones. Al tercer día estalló una tormenta y un alud los alcanzó en «la Araña», las grietas llenas de nieve de un campo de hielo de la parte alta, pero ninguno cayó. Llegaron a la cima a las cuatro de la tarde y bajaron por la vía normal en plena ventisca. En 2007, el suizo Ueli Steck puso el récord de velocidad en esa pared con 3 horas y 54 minutos, y en 2008 lo bajó a 2 horas, 47 minutos y 33 segundos. Desde 1935 han muerto al menos 64 escaladores en la cara norte.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Eiger\nhttps://en.wikipedia.org/wiki/Ueli_Steck\n\nFotos (Wikimedia Commons): Leonhard Lenz (CC0), Ludovic Péron (CC BY-SA 3.0), Johannes D. (CC BY-SA 3.0), Fischer.H (CC BY-SA 4.0), Murray Foubister (CC BY-SA 2.0), Katrin Gilger (CC BY-SA 2.0), qwesy qwesy (CC BY 3.0).",
+ "tags": [
+  "Eiger",
+  "cara norte",
+  "1938",
+  "Ueli Steck",
+  "alpinismo",
+  "historia del alpinismo",
+  "escalada"
+ ],
+ "sources": [
+  {
+   "title": "Eiger — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eiger"
+  },
+  {
+   "title": "Ueli Steck — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ueli_Steck"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "sparse cinematic strings with cold wind, building tension, quiet ending",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En 1938, los primeros que subieron la cara norte del Eiger pasaron días colgados de la pared.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Eiger-Nordwand_seen_from_W%C3%A4rgistal_2022-10-02_01.jpg/1920px-Eiger-Nordwand_seen_from_W%C3%A4rgistal_2022-10-02_01.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Leonhard Lenz",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    }
+   ],
+   "narration": "En 1938, los primeros que subieron la cara norte del Eiger pasaron días colgados de la pared."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Setenta años después, un suizo la subió en menos de tres horas.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Ueli_Steck.jpg/1280px-Ueli_Steck.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Ludovic Péron",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Setenta años después, un suizo la subió en menos de tres horas."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En 1938 eran dos cordadas: dos austriacos y dos alemanes que se juntaron en plena pared y se ataron a la misma cuerda.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Eiger_Nordwand%2C_M%C3%B6nch.JPG/1280px-Eiger_Nordwand%2C_M%C3%B6nch.JPG",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Johannes D.",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "En 1938 eran dos cordadas: dos austriacos y dos alemanes que se juntaron en plena pared y se ataron a la misma cuerda."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Uno de ellos, Heinrich Harrer, subía sin crampones.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Eiger-Nordwand_IMG_9984.jpg/1280px-Eiger-Nordwand_IMG_9984.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Fischer.H",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Uno de ellos, Heinrich Harrer, subía sin crampones."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Al tercer día llegó la tormenta. Un alud los pilló en la Araña, un campo de hielo de la parte alta. No cayó ninguno.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/The_Eiger_Nordwand_from_Murren_%2810955621173%29.jpg/1280px-The_Eiger_Nordwand_from_Murren_%2810955621173%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Murray Foubister",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "Al tercer día llegó la tormenta. Un alud los pilló en la Araña, un campo de hielo de la parte alta. No cayó ninguno."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Llegaron a la cima a las cuatro de la tarde y bajaron en plena ventisca.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Kleine_Scheidegg_Eiger_Nordwand_%285057049189%29.jpg/1280px-Kleine_Scheidegg_Eiger_Nordwand_%285057049189%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Katrin Gilger",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "Llegaron a la cima a las cuatro de la tarde y bajaron en plena ventisca."
+  },
+  {
+   "n": 7,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En 2007, Ueli Steck la subió en tres horas y cincuenta y cuatro minutos. Al año siguiente, en dos horas y cuarenta y siete.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Ueli_Steck.jpg/1280px-Ueli_Steck.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Ludovic Péron",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    },
+    {
+     "line": "Días contra menos de tres horas. La misma pared.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Eiger_Nordwand_-_panoramio.jpg/1280px-Eiger_Nordwand_-_panoramio.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "qwesy qwesy",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0"
+     }
+    }
+   ],
+   "narration": "En 2007, Ueli Steck la subió en tres horas y cincuenta y cuatro minutos. Al año siguiente, en dos horas y cuarenta y siete. Días contra menos de tres horas. La misma pared."
+  }
+ ]
+}

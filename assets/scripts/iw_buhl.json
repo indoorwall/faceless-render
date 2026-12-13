@@ -1,0 +1,209 @@
+{
+ "title": "Pasó la noche solo a casi 8.000 metros",
+ "description": "El 3 de julio de 1953, el austriaco Hermann Buhl hizo la primera ascensión del Nanga Parbat. Antes, 31 personas habían muerto intentándolo. Salió del campo V (6.900 m) hacia las 2:30, solo y sin oxígeno embotellado; su compañero Otto Kempter salió una hora después y tuvo que darse la vuelta por agotamiento a unos 7.400 m. Buhl llegó a la cima hacia las 19:00 y dejó su piolet y una bandera de Pakistán como prueba. Pasó la noche solo, a casi 8.000 m, sin equipo de vivac, y sobrevivió gracias a un tiempo inusualmente favorable. Sufrió congelaciones en dos dedos del pie y percepciones alucinatorias. Tras 41 horas volvió al campo V, donde las esperanzas de verlo regresar ya empezaban a desvanecerse. Es el único alpinista que ha hecho en solitario la primera ascensión de un ochomil.\n\nFuente:\nhttps://en.wikipedia.org/wiki/Hermann_Buhl\n\nFotos (Wikimedia Commons): USIS (dominio público), Guilhem Vellut (CC BY-SA 2.0), Mahsoon.asif (CC BY-SA 4.0), Faixeesphotography (CC BY-SA 4.0), Fasih Orakzai (CC BY-SA 3.0).",
+ "tags": [
+  "Hermann Buhl",
+  "Nanga Parbat",
+  "1953",
+  "ochomil",
+  "alpinismo",
+  "historia del alpinismo",
+  "Himalaya"
+ ],
+ "sources": [
+  {
+   "title": "Hermann Buhl — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hermann_Buhl"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "sparse cinematic strings with high-altitude wind, tense and lonely, quiet ending",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Pasó la noche solo a casi ocho mil metros, sin tienda ni saco. Y salió vivo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Nanga_Parbat-upper_rakhiot_face_and_summit.jpg/1280px-Nanga_Parbat-upper_rakhiot_face_and_summit.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Guilhem Vellut",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "Pasó la noche solo a casi ocho mil metros, sin tienda ni saco. Y salió vivo."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Era Hermann Buhl, en el Nanga Parbat, en 1953. Antes que él, treinta y una personas habían muerto intentando subirlo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/USIS_-_Hermann_Buhl.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Fotógrafo del Servicio de Información de EE. UU. (USIS)",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Era Hermann Buhl, en el Nanga Parbat, en 1953. Antes que él, treinta y una personas habían muerto intentando subirlo."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Salió del último campamento a las dos y media de la madrugada, solo y sin oxígeno. Su compañero tuvo que darse la vuelta, agotado.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Nanga_parbat_-_Rakhiot_Face.jpg/1280px-Nanga_parbat_-_Rakhiot_Face.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Mahsoon.asif",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Salió del último campamento a las dos y media de la madrugada, solo y sin oxígeno. Su compañero tuvo que darse la vuelta, agotado."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Llegó a la cima a las siete de la tarde. Dejó allí su piolet y una bandera de Pakistán como prueba.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Nanga_Parbat_from_Rakhiot.jpg/1280px-Nanga_Parbat_from_Rakhiot.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Faixeesphotography",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Llegó a la cima a las siete de la tarde. Dejó allí su piolet y una bandera de Pakistán como prueba."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "La noche lo pilló bajando. Sobrevivió porque hizo un tiempo inusualmente bueno.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Nanga_Parbat_-_aerial_view_from_north-east.jpg/1280px-Nanga_Parbat_-_aerial_view_from_north-east.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Guilhem Vellut",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "La noche lo pilló bajando. Sobrevivió porque hizo un tiempo inusualmente bueno."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Tenía alucinaciones y se le congelaron dos dedos del pie. Tardó cuarenta y una horas en volver al campamento, donde ya casi no lo esperaban.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Light_of_sun_at_Nanga_Parbat.jpg/1280px-Light_of_sun_at_Nanga_Parbat.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Faixeesphotography",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Tenía alucinaciones y se le congelaron dos dedos del pie. Tardó cuarenta y una horas en volver al campamento, donde ya casi no lo esperaban."
+  },
+  {
+   "n": 7,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Nadie más ha hecho solo la primera ascensión de un ochomil.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/View_of_Nanga_Parbat_and_Rakhiot_Glacier_from_Fairy_Meadows.jpg/1280px-View_of_Nanga_Parbat_and_Rakhiot_Glacier_from_Fairy_Meadows.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Fasih Orakzai",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Nadie más ha hecho solo la primera ascensión de un ochomil."
+  }
+ ]
+}

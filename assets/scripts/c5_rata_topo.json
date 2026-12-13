@@ -1,0 +1,205 @@
+{
+ "title": "Aguanta 18 minutos sin oxígeno",
+ "description": "En un experimento sin nada de oxígeno, la rata topo desnuda (Heterocephalus glaber) sobrevivió 18 minutos sin daño aparente; ninguna superó una prueba de 30 minutos. Durante ese tiempo pierde el conocimiento, su corazón baja de unos 200 a unos 50 latidos por minuto y deja de respirar salvo intentos esporádicos. Su metabolismo pasa a funcionar sin oxígeno quemando fructosa, que acumula y transforma en lactato en el cerebro. Con solo un 5 % de oxígeno en el aire aguanta al menos cinco horas con actividad normal. No siente dolor con el ácido ni con la capsaicina (lo que pica de la guindilla) y puede vivir más de 37 años, más que cualquier otro roedor.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Naked_mole-rat\nPark, T. J. et al. (2017). Fructose-driven glycolysis supports anoxia resistance in the naked mole-rat. Science 356: 307–311. https://europepmc.org/article/MED/28428423\n\nFotos: Mehgan Murphy (CC0), Ltshears (dominio público), Javier Ábalos (CC BY-SA 2.0), Paul Korecky (CC BY-SA 2.0), Wikimedia Commons. Alguna imagen está generada con IA.",
+ "tags": [
+  "rata topo desnuda",
+  "animales",
+  "curiosidades",
+  "naturaleza",
+  "ciencia",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Naked mole-rat — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Naked_mole-rat"
+  },
+  {
+   "title": "Park et al. 2017, Science (Europe PMC)",
+   "url": "https://europepmc.org/article/MED/28428423"
+  }
+ ],
+ "music_prompt": "curious playful underscore with light percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Este roedor aguanta dieciocho minutos sin nada de oxígeno.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Naked_mole-rat.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Mehgan Murphy",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    },
+    {
+     "line": "Y se recupera sin daño aparente.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Heterocephalus_glaber_%286507320569%29.jpg/1280px-Heterocephalus_glaber_%286507320569%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Javier Ábalos",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "Este roedor aguanta dieciocho minutos sin nada de oxígeno. Y se recupera sin daño aparente."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Sin oxígeno, pierde el conocimiento, deja de respirar y su corazón baja de doscientos a cincuenta latidos por minuto.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, a pink hairless naked mole-rat with long front teeth curled up motionless on the floor of a dark earthen tunnel, faint cold light, eerie stillness, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Sin oxígeno, pierde el conocimiento, deja de respirar y su corazón baja de doscientos a cincuenta latidos por minuto."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Entonces cambia de combustible: quema fructosa, el azúcar de la fruta, sin necesitar oxígeno.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Naked_Mole_Rat_Eating.jpg/1280px-Naked_Mole_Rat_Eating.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Ltshears",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Entonces cambia de combustible: quema fructosa, el azúcar de la fruta, sin necesitar oxígeno."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Con solo un cinco por ciento de oxígeno en el aire, pasa horas tan tranquilo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Naked_Molerats_004.jpg/1280px-Naked_Molerats_004.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Ltshears",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    },
+    {
+     "line": "Es la rata topo desnuda, y vive en túneles bajo tierra con muy poco aire.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Heterocephalus_glaber_%286507324251%29.jpg/1280px-Heterocephalus_glaber_%286507324251%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Javier Ábalos",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "Con solo un cinco por ciento de oxígeno en el aire, pasa horas tan tranquilo. Es la rata topo desnuda, y vive en túneles bajo tierra con muy poco aire."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "No le duele el ácido ni el picante. Y puede vivir más de treinta y siete años, más que cualquier otro roedor.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/2018-05-31_AT_Wien_13_Hietzing%2C_W%C3%BCstenhaus%2C_Heterocephalus_glaber_%2848794948187%29.jpg/1280px-2018-05-31_AT_Wien_13_Hietzing%2C_W%C3%BCstenhaus%2C_Heterocephalus_glaber_%2848794948187%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Paul Korecky",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "No le duele el ácido ni el picante. Y puede vivir más de treinta y siete años, más que cualquier otro roedor."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Treinta minutos sin oxígeno no los aguantó ninguna. Dieciocho, sí.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, close-up of a pink wrinkled naked mole-rat waking up in an underground tunnel, eyes barely open, big front teeth, warm dim light, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Treinta minutos sin oxígeno no los aguantó ninguna. Dieciocho, sí."
+  }
+ ]
+}

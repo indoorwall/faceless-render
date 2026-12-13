@@ -1,0 +1,189 @@
+{
+ "title": "Este escarabajo se guía por la Vía Láctea",
+ "description": "El escarabajo pelotero africano (Scarabaeus satyrus) empuja su bola de estiércol en línea recta para alejarse del montón, donde otros escarabajos intentan robársela. De día se orienta con el sol y la luz polarizada; de noche, con la luna. Pero incluso en noches claras sin luna sigue yendo recto. En 2013, el equipo de Marie Dacke publicó en Current Biology que bajo un cielo estrellado los escarabajos van recto, pero con el cielo cubierto pierden el rumbo. En el planetario de Johannesburgo, dentro de un recipiente de paredes negras para que no usaran el horizonte, se orientaron igual de bien con todo el cielo estrellado que solo con la franja de la Vía Láctea. Es la primera demostración documentada de un animal que usa la Vía Láctea para orientarse.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Scarabaeus_satyrus\nhttps://en.wikipedia.org/wiki/Dung_beetle\nDacke, M. et al. (2013). Dung beetles use the Milky Way for orientation. Current Biology 23: 298–300. https://europepmc.org/article/MED/23352694\n\nFotos: Bernard Dupont (CC BY-SA 2.0), Gilles San Martin (CC BY-SA 3.0), Alex Wild (CC0), Wikimedia Commons. Algunas imágenes están generadas con IA.",
+ "tags": [
+  "escarabajo pelotero",
+  "vía láctea",
+  "animales",
+  "curiosidades",
+  "insectos",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Scarabaeus satyrus — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Scarabaeus_satyrus"
+  },
+  {
+   "title": "Dacke et al. 2013, Current Biology (Europe PMC)",
+   "url": "https://europepmc.org/article/MED/23352694"
+  }
+ ],
+ "music_prompt": "curious playful underscore with light percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Este escarabajo que empuja una bola de caca se orienta con la Vía Láctea.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Plum_Dung_Beetle_%28Anachalcos_convexus%29_rolling_a_ball_at_night_%2812598065815%29.jpg/1280px-Plum_Dung_Beetle_%28Anachalcos_convexus%29_rolling_a_ball_at_night_%2812598065815%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Bernard Dupont",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    },
+    {
+     "line": "Es el primer animal en el que se ha demostrado.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, a small black dung beetle on top of a dung ball on dry African savanna ground at night, the bright band of the Milky Way stretching across the starry sky above, long exposure, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Este escarabajo que empuja una bola de caca se orienta con la Vía Láctea. Es el primer animal en el que se ha demostrado."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "De noche tiene que alejarse en línea recta del montón, antes de que otro le robe la bola.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Large_Copper_Dung_Beetle_%28Kheper_nigroaeneus%29_rolling_a_dung_ball_%2815823074113%29.jpg/1280px-Large_Copper_Dung_Beetle_%28Kheper_nigroaeneus%29_rolling_a_dung_ball_%2815823074113%29.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Bernard Dupont",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "De noche tiene que alejarse en línea recta del montón, antes de que otro le robe la bola."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En noches claras sin luna, sigue yendo recto. Pero con el cielo cubierto, pierde el rumbo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Scarabaeus_sp_20110414_163633_1995M.JPG/1280px-Scarabaeus_sp_20110414_163633_1995M.JPG",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Gilles San Martin",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "En noches claras sin luna, sigue yendo recto. Pero con el cielo cubierto, pierde el rumbo."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Para comprobarlo, lo metieron en un planetario, en un recinto de paredes negras para que no viera el horizonte.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, inside a dark planetarium dome with a projected starry sky, a small round black-walled arena on the floor with a tiny dung beetle pushing a dung ball in its center, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Para comprobarlo, lo metieron en un planetario, en un recinto de paredes negras para que no viera el horizonte."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Con todas las estrellas encendidas, iba recto.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, a dung beetle pushing a dung ball in a straight line across dark sand, seen from low angle, thousands of stars above, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    },
+    {
+     "line": "Y solo con la franja de la Vía Láctea, igual de recto.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, a dung beetle silhouetted on a dung ball, only the glowing Milky Way band visible in an otherwise dark sky, no other stars, dramatic, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Con todas las estrellas encendidas, iba recto. Y solo con la franja de la Vía Láctea, igual de recto."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Empuja caca… mirando a la galaxia.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Dung_Beetle1.jpg/1280px-Dung_Beetle1.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Alex Wild",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    }
+   ],
+   "narration": "Empuja caca… mirando a la galaxia."
+  }
+ ]
+}

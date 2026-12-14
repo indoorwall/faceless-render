@@ -1,0 +1,213 @@
+{
+ "title": "Sus pies podrían sostener 133 kilos",
+ "description": "Cada milímetro cuadrado de la almohadilla de los dedos de un gecko tiene unas 14.000 sedas (pelillos) de unas 5 micras de diámetro, y cada una termina en entre 100 y 1.000 espátulas de unas 0,2 micras, justo por debajo de la longitud de onda de la luz visible. En teoría, las sedas de un gecko adulto de 70 g podrían sostener 133 kg. Se adhieren sin líquidos ni pegamento: tradicionalmente se atribuye a las fuerzas de van der Waals, aunque un estudio de 2014 propone que domina la atracción electrostática. Para soltarse, despegan los dedos desde la punta hacia dentro, como quien quita una cinta adhesiva. Las sedas se limpian solas: sueltan la suciedad en pocos pasos. Casi todos los geckos no tienen párpados (salvo la familia Eublepharidae) y se lamen los ojos para limpiarlos.\n\nFuente:\nhttps://en.wikipedia.org/wiki/Gecko\n\nFotos: Bjørn Christian Tørrissen (CC BY-SA 3.0), FurryScaly (CC BY-SA 2.0), ZooFari (CC BY-SA 3.0), Matteo Gabaglio (CC BY-SA 3.0), Wikimedia Commons. Algunas imágenes están generadas con IA.",
+ "tags": [
+  "gecko",
+  "reptiles",
+  "animales",
+  "curiosidades",
+  "ciencia",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Gecko — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gecko"
+  }
+ ],
+ "music_prompt": "curious playful underscore with light percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En teoría, los pies de un gecko de setenta gramos podrían sostener ciento treinta y tres kilos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Gecko_foot_on_glass.JPG/1280px-Gecko_foot_on_glass.JPG",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Bjørn Christian Tørrissen",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    },
+    {
+     "line": "Y sin una gota de pegamento.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, a gecko walking upside down across a smooth white ceiling at night, seen from below, sharp detail on its toe pads, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "En teoría, los pies de un gecko de setenta gramos podrían sostener ciento treinta y tres kilos. Y sin una gota de pegamento."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En cada milímetro cuadrado de sus dedos hay unos catorce mil pelillos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Lamellae.jpg/1280px-Lamellae.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "FurryScaly",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "En cada milímetro cuadrado de sus dedos hay unos catorce mil pelillos."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Cada uno acaba en cientos de puntas más pequeñas que la longitud de onda de la luz visible.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, extreme macro of gecko toe pads pressed against glass, rows of fine ridged lamellae, soft backlight, shallow depth of field, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    },
+    {
+     "line": "Son tantas las puntas que tocan la pared que se quedan pegadas por pura atracción.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, a gecko clinging vertically to a smooth glass window with all four feet spread wide, night city lights blurred behind, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Cada uno acaba en cientos de puntas más pequeñas que la longitud de onda de la luz visible. Son tantas las puntas que tocan la pared que se quedan pegadas por pura atracción."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Para soltarse, despega los dedos desde la punta, como quien quita cinta adhesiva.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Gecko%27s_secret_power_-_Matteo_Gabaglio.jpg/1280px-Gecko%27s_secret_power_-_Matteo_Gabaglio.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Matteo Gabaglio",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    },
+    {
+     "line": "Y se limpian solos: en pocos pasos sueltan la suciedad.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, a gecko running across a dusty stone wall leaving small clean footprints, warm evening light, motion, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Para soltarse, despega los dedos desde la punta, como quien quita cinta adhesiva. Y se limpian solos: en pocos pasos sueltan la suciedad."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Pero casi ningún gecko tiene párpados.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Mediterranean_house_gecko.JPG/1280px-Mediterranean_house_gecko.JPG",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "ZooFari",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Pero casi ningún gecko tiene párpados."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Así que, para limpiárselos…",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, close-up of a tokay gecko licking its own eye with its long pink tongue, vivid blue-grey skin with orange spots, dark background, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    },
+    {
+     "line": "se los lame. Pies de superhéroe… y ojos a lametazos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Gecko_foot_on_glass.JPG/1280px-Gecko_foot_on_glass.JPG",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Bjørn Christian Tørrissen",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Así que, para limpiárselos… se los lame. Pies de superhéroe… y ojos a lametazos."
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "title": "Diez días en el vacío del espacio. Y volvió a moverse.",
+ "description": "Los tardígrados u «osos de agua» son animales microscópicos de ocho patas. Los describió por primera vez Johann August Ephraim Goeze en 1773 y los llamó «pequeño oso de agua». Cuando se secan, recogen las patas y entran en criptobiosis (estado de «tonel»): así pueden pasar años sin comida ni agua y resistir temperaturas de −272 °C a +149 °C (al menos durante poco tiempo), falta de oxígeno, vacío, radiación ionizante y presiones muy altas. Su ADN está protegido de la radiación por la proteína Dsup. Han sobrevivido a impactos de hasta unos 900 m/s. En 2007, en la misión FOTON-M3, tardígrados deshidratados pasaron 10 días expuestos al vacío del espacio; el vacío solo no tuvo efecto significativo, aunque la radiación ultravioleta solar completa mató a casi todos. En 2019 la sonda israelí Beresheet, que llevaba una cápsula con tardígrados en criptobiosis, se estrelló en la Luna.\n\nFuente:\nhttps://en.wikipedia.org/wiki/Tardigrade\n\nImágenes: Schokraie E. et al. (CC BY 2.5), J. A. E. Goeze (dominio público), Hnapel (CC BY-SA 4.0), Chiswick Chap (CC BY-SA 4.0), Wikimedia Commons. Algunas imágenes están generadas con IA.",
+ "tags": [
+  "tardígrado",
+  "oso de agua",
+  "animales",
+  "curiosidades",
+  "espacio",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Tardigrade — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tardigrade"
+  }
+ ],
+ "music_prompt": "curious playful underscore with light percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Este animal pasó diez días en el vacío del espacio, sin traje.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Biopan_Space_Expo_001.jpg/1280px-Biopan_Space_Expo_001.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Hnapel",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    },
+    {
+     "line": "Y al volver, lo mojaron… y siguió vivo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2.png/1280px-SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2.png",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Schokraie E, Warnken U, Hotz-Wagenblatt A et al.",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.5"
+     }
+    }
+   ],
+   "narration": "Este animal pasó diez días en el vacío del espacio, sin traje. Y al volver, lo mojaron… y siguió vivo."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Es el tardígrado: microscópico, ocho patas. En 1773 lo llamaron «pequeño oso de agua».",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/First_Recorded_Image_of_Tardigrade.jpg/960px-First_Recorded_Image_of_Tardigrade.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Johann August Ephraim Goeze",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Es el tardígrado: microscópico, ocho patas. En 1773 lo llamaron «pequeño oso de agua»."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Cuando se seca, recoge las patas y se queda como un barrilito.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, scanning electron microscope style image of a dried-up tardigrade curled into a small wrinkled barrel shape with its legs pulled in, resting on a moss leaf, grey tones, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    },
+    {
+     "line": "Así aguanta años sin comer ni beber.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, macro photo of a translucent tardigrade water bear crawling on a green moss leaf next to a water droplet, soft light, shallow depth of field, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Cuando se seca, recoge las patas y se queda como un barrilito. Así aguanta años sin comer ni beber."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Resiste desde menos doscientos setenta y dos grados hasta ciento cuarenta y nueve.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, macro photo of a tiny translucent tardigrade on a frosted moss leaf covered in ice crystals, cold blue light, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    },
+    {
+     "line": "Aguanta radiación y presiones enormes: una proteína protege su ADN.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, macro photo of a translucent eight-legged tardigrade water bear floating in a clear water droplet, glowing backlight, dark background, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    }
+   ],
+   "narration": "Resiste desde menos doscientos setenta y dos grados hasta ciento cuarenta y nueve. Aguanta radiación y presiones enormes: una proteína protege su ADN."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Ha sobrevivido a impactos de unos novecientos metros por segundo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/USNM_1616673_-_Florarctus_white_background.jpg/1280px-USNM_1616673_-_Florarctus_white_background.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Chiswick Chap",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Ha sobrevivido a impactos de unos novecientos metros por segundo."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En 2019, una sonda se estrelló en la Luna con tardígrados a bordo.",
+     "visual_type": "ai",
+     "visual_prompt": "photorealistic nature documentary photo, vertical 9:16, sharp detail, natural light, a small crashed robotic lunar lander lying broken on the grey dusty surface of the Moon, black sky, Earth on the horizon, realistic, no text, no numbers, no letters, no logos, no signs",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_kind": "image",
+     "fit": "cover"
+    },
+    {
+     "line": "Microscópico… y ya ha estado en el espacio y en la Luna.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2.png/1280px-SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2.png",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Schokraie E, Warnken U, Hotz-Wagenblatt A et al.",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.5"
+     }
+    }
+   ],
+   "narration": "En 2019, una sonda se estrelló en la Luna con tardígrados a bordo. Microscópico… y ya ha estado en el espacio y en la Luna."
+  }
+ ]
+}

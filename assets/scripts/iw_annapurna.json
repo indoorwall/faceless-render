@@ -1,0 +1,201 @@
+{
+ "title": "Fueron los primeros en un ochomil. Lo difícil fue bajar.",
+ "description": "El 3 de junio de 1950, a las 14:00, los franceses Maurice Herzog y Louis Lachenal llegaron a la cima del Annapurna I (8.091 m), en Nepal: la primera montaña de más de 8.000 metros escalada y la cima más alta alcanzada hasta entonces, en el primer intento a una montaña nunca explorada. Subieron sin oxígeno embotellado. En la bajada, en plena tormenta, Herzog perdió los guantes (en relatos posteriores él mismo dio otra versión) y Lachenal sufrió una caída larga. Al día siguiente, con Gaston Rébuffat y Lionel Terray, no encontraron el campamento IVA; Lachenal cayó por una nieve que tapaba una grieta y allí, en una cueva de nieve, pasaron la noche los cuatro, sin comida ni agua y con un solo saco. Por la mañana Terray y Rébuffat estaban ciegos por la nieve, y los dos congelados guiaron a los dos ciegos hasta que los encontró Marcel Schatz. Más abajo, un alud arrastró a la cordada de Herzog unos 150 metros (500 pies) hasta que la cuerda se enganchó en una arista; Herzog quedó colgando boca abajo con la cuerda alrededor del cuello. El médico de la expedición, Jacques Oudot, tuvo que amputar todos los dedos de los pies a Lachenal y los de manos y pies a Herzog.\n\nFuente:\nhttps://en.wikipedia.org/wiki/1950_French_Annapurna_expedition\n\nFotos (Wikimedia Commons): Jean-Marie Hullot (CC BY 2.0), Александр Пушкин (CC BY 3.0), PrajwalMohan (CC BY-SA 4.0), Tanweer Morshed (CC BY-SA 4.0).",
+ "tags": [
+  "Annapurna",
+  "1950",
+  "Maurice Herzog",
+  "Louis Lachenal",
+  "ochomiles",
+  "alpinismo",
+  "historia del alpinismo"
+ ],
+ "sources": [
+  {
+   "title": "1950 French Annapurna expedition — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1950_French_Annapurna_expedition"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "tense cinematic mountain underscore, low strings and soft percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Fueron los primeros en pisar una montaña de más de ocho mil metros. Lo difícil fue bajar.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_annapurna_sunrise.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Tanweer Morshed",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Fueron los primeros en pisar una montaña de más de ocho mil metros. Lo difícil fue bajar."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Annapurna, Nepal, tres de junio de mil novecientos cincuenta. Maurice Herzog y Louis Lachenal llegan a la cima a las dos de la tarde.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_annapurna_sickle.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Jean-Marie Hullot",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "Annapurna, Nepal, tres de junio de mil novecientos cincuenta. Maurice Herzog y Louis Lachenal llegan a la cima a las dos de la tarde."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Bajan metidos en una tormenta. Al día siguiente no encuentran el campamento.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_annapurna_miristi.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Александр Пушкин",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0"
+     }
+    },
+    {
+     "line": "Lachenal cae por la nieve que tapaba una grieta. Dentro hay una cueva: pasan ahí la noche cuatro hombres, sin comida, sin agua y con un solo saco.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_annapurna_south.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "PrajwalMohan",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Bajan metidos en una tormenta. Al día siguiente no encuentran el campamento. Lachenal cae por la nieve que tapaba una grieta. Dentro hay una cueva: pasan ahí la noche cuatro hombres, sin comida, sin agua y con un solo saco."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Al salir, dos de ellos están ciegos por la nieve. Los congelados guían a los ciegos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_annapurna_sickle.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Jean-Marie Hullot",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "Al salir, dos de ellos están ciegos por la nieve. Los congelados guían a los ciegos."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Más abajo, un alud los arrastra unos ciento cincuenta metros. Herzog queda colgando boca abajo, con la cuerda al cuello.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_annapurna_south.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "PrajwalMohan",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Más abajo, un alud los arrastra unos ciento cincuenta metros. Herzog queda colgando boca abajo, con la cuerda al cuello."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El médico tuvo que amputarle los dedos de manos y pies. A Lachenal, todos los de los pies. La primera cima de ocho mil la pagaron con los dedos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_annapurna_sunrise.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Tanweer Morshed",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "El médico tuvo que amputarle los dedos de manos y pies. A Lachenal, todos los de los pies. La primera cima de ocho mil la pagaron con los dedos."
+  }
+ ]
+}

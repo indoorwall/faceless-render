@@ -1,0 +1,201 @@
+{
+ "title": "Una noche a 8.100 metros. Sin tienda y sin saco.",
+ "description": "En la expedición italiana al K2 de 1954, el 30 de julio Walter Bonatti y el porteador Amir Mahdi subían las botellas de oxígeno para Achille Compagnoni y Lino Lacedelli, que debían montar el campamento IX. Lo previsto era montarlo a 7.900 m, pero lo instalaron a 8.150 m, tras una travesía difícil por placas de roca. Bonatti y Mahdi llamaron, oyeron respuesta, pero no encontraron la tienda ni huellas que seguir, y en una pendiente de 50° tuvieron que parar a 8.100 m. Bonatti excavó un escalón en el hielo para vivaquear sin tienda ni sacos. A las 22:00 vieron una linterna cerca y algo más arriba, y oyeron a Lacedelli gritarles que dejaran el oxígeno y bajaran; después, la luz se apagó. Pasaron la noche al raso. A la mañana siguiente, Compagnoni y Lacedelli recuperaron las botellas y llegaron a la cima del K2 el 31 de julio de 1954, hacia las 18:00. Mahdi fue el más afectado por las congelaciones: le amputaron casi todos los dedos de manos y pies. La versión oficial de 1954 acabó desacreditada, y en 2007 un nuevo relato oficial del Club Alpino Italiano dio la razón en gran parte a Bonatti.\n\nFuente:\nhttps://en.wikipedia.org/wiki/1954_Italian_expedition_to_K2\n\nFotos (Wikimedia Commons): Syed Hasan Shabbar (CC BY-SA 4.0), Svy123 y EMajor (CC BY 3.0), Zacharie Grossen (CC BY-SA 4.0), expedición del duque de los Abruzzos de 1909 (dominio público), Lino Lacedelli (dominio público; Compagnoni en la cima, 1954).",
+ "tags": [
+  "K2",
+  "1954",
+  "Walter Bonatti",
+  "Amir Mahdi",
+  "ochomiles",
+  "alpinismo",
+  "historia del alpinismo"
+ ],
+ "sources": [
+  {
+   "title": "1954 Italian expedition to K2 — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1954_Italian_expedition_to_K2"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "tense cinematic mountain underscore, low strings and soft percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Pasaron la noche a ocho mil cien metros. Sin tienda y sin saco.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_k2_camp4.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Syed Hasan Shabbar",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Pasaron la noche a ocho mil cien metros. Sin tienda y sin saco."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "K2, julio de mil novecientos cincuenta y cuatro. Walter Bonatti y el porteador Amir Mahdi suben las botellas de oxígeno para los dos que van a intentar la cima.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_k2_abruzzi.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Svy123; obra derivada: EMajor",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0"
+     }
+    }
+   ],
+   "narration": "K2, julio de mil novecientos cincuenta y cuatro. Walter Bonatti y el porteador Amir Mahdi suben las botellas de oxígeno para los dos que van a intentar la cima."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Pero el último campamento no está donde habían quedado: lo han montado más arriba, tras una travesía peligrosa.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_k2_chogori.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Zacharie Grossen",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Pero el último campamento no está donde habían quedado: lo han montado más arriba, tras una travesía peligrosa."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Llaman. No encuentran la tienda. En una pendiente de cincuenta grados, a ocho mil cien metros, tienen que parar.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_k2_east1909.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Expedición del duque de los Abruzzos, 1909",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    },
+    {
+     "line": "Bonatti excava un escalón en el hielo. A las diez de la noche ven una linterna: les gritan que dejen el oxígeno y bajen. Y la luz se apaga.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_k2_camp4.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Syed Hasan Shabbar",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Llaman. No encuentran la tienda. En una pendiente de cincuenta grados, a ocho mil cien metros, tienen que parar. Bonatti excava un escalón en el hielo. A las diez de la noche ven una linterna: les gritan que dejen el oxígeno y bajen. Y la luz se apaga."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Al día siguiente, con ese oxígeno, los otros dos hacen cumbre.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_k2_compagnoni.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Lino Lacedelli",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Al día siguiente, con ese oxígeno, los otros dos hacen cumbre."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "A Mahdi le amputaron casi todos los dedos de manos y pies. Hasta dos mil siete no se reconoció oficialmente lo que habían hecho.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_k2_chogori.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Zacharie Grossen",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "A Mahdi le amputaron casi todos los dedos de manos y pies. Hasta dos mil siete no se reconoció oficialmente lo que habían hecho."
+  }
+ ]
+}

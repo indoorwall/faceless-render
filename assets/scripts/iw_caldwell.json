@@ -1,0 +1,175 @@
+{
+ "title": "Le faltaba un dedo. Y escaló el Dawn Wall.",
+ "description": "En agosto de 2000, el escalador estadounidense Tommy Caldwell y otros tres escaladores (Beth Rodden, John Dickey y Jason Smith) estuvieron seis días como rehenes de unos rebeldes en Kirguistán. En 2001 se cortó accidentalmente con una sierra de mesa gran parte del índice izquierdo. Se lo reimplantaron, pero los médicos le dijeron que nunca curaría del todo ni podría escalar con él, y decidió que se lo quitaran. En enero de 2015, tras seis años de planificación y preparación, Caldwell y Kevin Jorgeson hicieron en 19 días la primera ascensión en libre de The Dawn Wall, en El Capitán (parque nacional de Yosemite): la primera gran pared escalada en libre con grado 9a de la historia. En inglés, esa pared se llama también «Wall of Early Morning Light».\n\nFuente:\nhttps://en.wikipedia.org/wiki/Tommy_Caldwell\n\nFotos (Wikimedia Commons): Rachel Sapp (CC BY-SA 2.0), C-M (CC BY-SA 4.0), Meros Felsenmaus (CC BY-SA 3.0), Little Mountain 5 (CC BY-SA 3.0).",
+ "tags": [
+  "Tommy Caldwell",
+  "Dawn Wall",
+  "El Capitán",
+  "Yosemite",
+  "escalada",
+  "escalada en libre",
+  "Kevin Jorgeson"
+ ],
+ "sources": [
+  {
+   "title": "Tommy Caldwell — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tommy_Caldwell"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "tense cinematic mountain underscore, low strings and soft percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Le faltaba un dedo. Y aun así hizo historia en El Capitán, en Yosemite.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_elcap_climbers.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "C-M",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Le faltaba un dedo. Y aun así hizo historia en El Capitán, en Yosemite."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Tommy Caldwell. En dos mil, él y otros tres escaladores pasaron seis días secuestrados por rebeldes en Kirguistán.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_caldwell_2015.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Rachel Sapp",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0"
+     }
+    }
+   ],
+   "narration": "Tommy Caldwell. En dos mil, él y otros tres escaladores pasaron seis días secuestrados por rebeldes en Kirguistán."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Un año después se cortó gran parte del índice izquierdo con una sierra de mesa.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_elcap_2009.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Little Mountain 5",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    },
+    {
+     "line": "Se lo reimplantaron, pero los médicos le dijeron que nunca podría escalar con él. Y decidió que se lo quitaran.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_elcap_dawnwall.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Meros Felsenmaus",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Un año después se cortó gran parte del índice izquierdo con una sierra de mesa. Se lo reimplantaron, pero los médicos le dijeron que nunca podría escalar con él. Y decidió que se lo quitaran."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En enero de dos mil quince, con Kevin Jorgeson y tras seis años de preparación, pasó diecinueve días en esta pared: el Dawn Wall de El Capitán.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_elcap_dawnwall.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Meros Felsenmaus",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "En enero de dos mil quince, con Kevin Jorgeson y tras seis años de preparación, pasó diecinueve días en esta pared: el Dawn Wall de El Capitán."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Fue la primera gran pared escalada en libre con un grado nueve a de la historia. Con nueve dedos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_elcap_climbers.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "C-M",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Fue la primera gran pared escalada en libre con un grado nueve a de la historia. Con nueve dedos."
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "title": "Seis veces al Everest. La séptima, la cima.",
+ "description": "Tenzing Norgay tuvo su primera oportunidad en una expedición al Everest a los 20 años, en la expedición británica de reconocimiento de 1935. En 1952, con la expedición suiza, él y Raymond Lambert llegaron a unos 8.595 m en la arista sureste, un nuevo récord de altura. En 1953, cuando se unió a la expedición de John Hunt, ya había estado en el Everest seis veces. En esa expedición, Edmund Hillary cayó en una grieta y Tenzing lo salvó asegurando rápido la cuerda con el piolet, por lo que Hillary lo quiso como compañero para cualquier intento de cumbre. El 29 de mayo de 1953, tras encontrar Hillary sus botas congeladas fuera de la tienda, superaron un muro de roca de unos 12 m (40 pies), hoy llamado «escalón Hillary», y llegaron a la cima a las 11:30. Estuvieron unos 15 minutos arriba. Hillary hizo la famosa foto de Tenzing con su piolet; de Hillary en la cima no quedó foto.\n\nFuente:\nhttps://en.wikipedia.org/wiki/Tenzing_Norgay\n\nFotos (Wikimedia Commons): Pavel Novak (CC BY-SA 2.5), Debasish biswas kolkata (CC BY-SA 4.0), Moving Mountains Trust (CC BY 2.0), Vyacheslav Argenberg (CC BY 4.0), Jamling Tenzing Norgay (CC BY-SA 3.0; Hillary y Tenzing hacia 1971), Ocrambo (dominio público).",
+ "tags": [
+  "Tenzing Norgay",
+  "Edmund Hillary",
+  "Everest",
+  "1953",
+  "ochomiles",
+  "alpinismo",
+  "historia del alpinismo"
+ ],
+ "sources": [
+  {
+   "title": "Tenzing Norgay — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tenzing_Norgay"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "tense cinematic mountain underscore, low strings and soft percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Antes de pisar la cima del Everest, había ido seis veces.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_tz_kala.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Pavel Novak",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.5"
+     }
+    }
+   ],
+   "narration": "Antes de pisar la cima del Everest, había ido seis veces."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Tenzing Norgay. Fue por primera vez en mil novecientos treinta y cinco, con veinte años.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_tz_rongbuk.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Ocrambo",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Tenzing Norgay. Fue por primera vez en mil novecientos treinta y cinco, con veinte años."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En mil novecientos cincuenta y dos, con el suizo Raymond Lambert, llega a unos ocho mil seiscientos metros. Récord de altura.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_tz_southcol.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Vyacheslav Argenberg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0"
+     }
+    }
+   ],
+   "narration": "En mil novecientos cincuenta y dos, con el suizo Raymond Lambert, llega a unos ocho mil seiscientos metros. Récord de altura."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Mil novecientos cincuenta y tres. Edmund Hillary cae en una grieta y Tenzing lo frena con la cuerda y el piolet.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_tz_cwm.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Moving Mountains Trust",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    },
+    {
+     "line": "Desde entonces, Hillary lo quiere a él de compañero.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_tz_pair.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Jamling Tenzing Norgay",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Mil novecientos cincuenta y tres. Edmund Hillary cae en una grieta y Tenzing lo frena con la cuerda y el piolet. Desde entonces, Hillary lo quiere a él de compañero."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Veintinueve de mayo. Superan un muro de roca de unos doce metros, hoy el escalón Hillary. A las once y media están en la cima.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_tz_step.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Debasish biswas kolkata",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Veintinueve de mayo. Superan un muro de roca de unos doce metros, hoy el escalón Hillary. A las once y media están en la cima."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Hillary le hace la foto a Tenzing con su piolet. De Hillary en la cima no hay ninguna. Era el séptimo viaje de Tenzing.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_tz_kala.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Pavel Novak",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.5"
+     }
+    }
+   ],
+   "narration": "Hillary le hace la foto a Tenzing con su piolet. De Hillary en la cima no hay ninguna. Era el séptimo viaje de Tenzing."
+  }
+ ]
+}

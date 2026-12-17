@@ -1,0 +1,192 @@
+{
+ "title": "Se inventó un aparato para escalar la vía más difícil del mundo",
+ "description": "El alemán Wolfgang Güllich (1960-1992) inventó el campus board en 1988 mientras se entrenaba para Action Directe, una vía que exigía una fuerza explosiva extrema en los dedos. El primer campus board se colgó en un gimnasio universitario de Núremberg llamado «The Campus Centre», de ahí el nombre; se sube solo con las manos, muchas veces saltando de listón en listón. Desde entonces se ha convertido en un entrenamiento estándar para escaladores. Action Directe es una vía deportiva desplomada de 15 metros en la pared de Waldkopf, en el Frankenjura (Alemania). Güllich la encadenó el 14 de septiembre de 1991, tras 11 días de trabajo repartidos en tres semanas, con una secuencia de 16 movimientos que empieza con un salto a un agujero de dos dedos. Se había casado cinco días antes. Fue la primera vía del mundo con un grado 9a de consenso. Güllich murió en un accidente de coche en 1992, con 31 años.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Campus_board\nhttps://en.wikipedia.org/wiki/Action_Directe_(climb)\nhttps://en.wikipedia.org/wiki/Wolfgang_G%C3%BCllich\n\nFotos (Wikimedia Commons): Immanuel Giel y MagentaGreen (CC0), Rolf Bittner (CC BY-SA 3.0), Jorgos Megos (CC BY-SA 3.0), Akira Kamikura (CC BY 2.0), Alpenhexe (CC BY-SA 4.0).",
+ "tags": [
+  "Wolfgang Güllich",
+  "Action Directe",
+  "campus board",
+  "9a",
+  "escalada deportiva",
+  "Frankenjura",
+  "rocódromo",
+  "entrenamiento de escalada"
+ ],
+ "sources": [
+  {
+   "title": "Campus board — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Campus_board"
+  },
+  {
+   "title": "Action Directe (climb) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Action_Directe_(climb)"
+  },
+  {
+   "title": "Wolfgang Güllich — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wolfgang_G%C3%BCllich"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "tense cinematic mountain underscore, low strings and soft percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Para escalar la vía más difícil del mundo, se inventó su propio aparato de entrenamiento.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_gl_board.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Alpenhexe",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Para escalar la vía más difícil del mundo, se inventó su propio aparato de entrenamiento."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Wolfgang Güllich, Alemania. En mil novecientos ochenta y ocho cuelga unos listones de madera en un gimnasio de Núremberg llamado Campus Centre.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_gl_portrait.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Immanuel Giel; obra derivada: MagentaGreen",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    }
+   ],
+   "narration": "Wolfgang Güllich, Alemania. En mil novecientos ochenta y ocho cuelga unos listones de madera en un gimnasio de Núremberg llamado Campus Centre."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Se sube solo con las manos, muchas veces saltando de listón en listón. Por ese gimnasio, se llamó campus board.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_gl_campus.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Akira Kamikura",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "Se sube solo con las manos, muchas veces saltando de listón en listón. Por ese gimnasio, se llamó campus board."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Su objetivo: Action Directe. Quince metros de roca desplomada en el Frankenjura. Empieza con un salto a un agujero donde solo caben dos dedos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_gl_ad_wald.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Rolf Bittner (Sloper)",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Su objetivo: Action Directe. Quince metros de roca desplomada en el Frankenjura. Empieza con un salto a un agujero donde solo caben dos dedos."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El catorce de septiembre de mil novecientos noventa y uno la encadena, tras once días de intentos. Se había casado cinco días antes.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_gl_ad_megos.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Jorgos Megos",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "El catorce de septiembre de mil novecientos noventa y uno la encadena, tras once días de intentos. Se había casado cinco días antes."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Fue el primer nueve a reconocido de la historia. Y aquel aparato de listones se convirtió en un entrenamiento estándar para escaladores.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_gl_board.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Alpenhexe",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "Fue el primer nueve a reconocido de la historia. Y aquel aparato de listones se convirtió en un entrenamiento estándar para escaladores."
+  }
+ ]
+}

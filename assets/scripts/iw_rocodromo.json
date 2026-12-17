@@ -1,0 +1,183 @@
+{
+ "title": "El primer rocódromo lo mandó construir un rey",
+ "description": "Según el libro «Bel'Wall», de Mark Sebille, la primera pared de escalada artificial del mundo parece ser la que encargó el rey Leopoldo III de Bélgica en 1937 cerca de su palacio. Algunos consideran que Schurman Rock, en Seattle (1939), fue la primera estructura de escalada artificial de Estados Unidos. El rocódromo moderno empezó en el Reino Unido: en 1964 Don Robinson, profesor de educación física de la Universidad de Leeds, encajó trozos de roca en la pared de un pasillo. Las primeras paredes cubiertas solían ser de ladrillo, lo que limitaba la inclinación y la variedad de presas. El primer gimnasio de escalada cubierto del mundo, Terres Neuves, abrió en Bruselas el 16 de mayo de 1987; el primero de Norteamérica, Vertical World (Seattle), empezó a vender abonos a finales de octubre de 1987. Hoy la mayoría de paredes son de tablero con agujeros donde se atornillan las presas.\n\nFuente:\nhttps://en.wikipedia.org/wiki/Climbing_wall\n\nFotos (Wikimedia Commons): Willem van de Poll (CC BY-SA 3.0; Leopoldo III en 1934), Arpingstone (dominio público), RoboHobo (CC BY-SA 3.0), Gvjekoslav (CC0), Romary (CC BY-SA 3.0), Christoph2109 (CC BY-SA 3.0).",
+ "tags": [
+  "rocódromo",
+  "historia de la escalada",
+  "escalada indoor",
+  "Leopoldo III",
+  "boulder",
+  "escalada",
+  "Indoorwall"
+ ],
+ "sources": [
+  {
+   "title": "Climbing wall — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Climbing_wall"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "tense cinematic mountain underscore, low strings and soft percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El primer rocódromo del mundo, por lo que se sabe, lo mandó construir un rey.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_rc_haus.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Gvjekoslav",
+      "source": "Wikimedia Commons",
+      "license": "CC0"
+     }
+    }
+   ],
+   "narration": "El primer rocódromo del mundo, por lo que se sabe, lo mandó construir un rey."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Leopoldo tercero de Bélgica. En mil novecientos treinta y siete encarga una pared de escalada cerca de su palacio.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_rc_leopold.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Willem van de Poll",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Leopoldo tercero de Bélgica. En mil novecientos treinta y siete encarga una pared de escalada cerca de su palacio."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Dos años después, en Seattle, levantan una roca artificial que algunos consideran la primera de Estados Unidos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_rc_bath.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Arpingstone",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Dos años después, en Seattle, levantan una roca artificial que algunos consideran la primera de Estados Unidos."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En mil novecientos sesenta y cuatro, Don Robinson, profesor de educación física en Leeds, encaja trozos de roca en la pared de un pasillo. Aquellas primeras paredes eran casi siempre de ladrillo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_rc_wood.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "RoboHobo",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "En mil novecientos sesenta y cuatro, Don Robinson, profesor de educación física en Leeds, encaja trozos de roca en la pared de un pasillo. Aquellas primeras paredes eran casi siempre de ladrillo."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El primer gimnasio de escalada cubierto abre en mil novecientos ochenta y siete. ¿Dónde? En Bruselas.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_rc_voiron.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Romary",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "El primer gimnasio de escalada cubierto abre en mil novecientos ochenta y siete. ¿Dónde? En Bruselas."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Cincuenta años después del rey, y en el mismo país. Hoy casi todas son tableros con agujeros donde se atornillan las presas.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/2b5a4db62599d1f80f4fc24a0aeaf364b8b4873f/assets/media/iw_rc_fitz.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Christoph2109",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Cincuenta años después del rey, y en el mismo país. Hoy casi todas son tableros con agujeros donde se atornillan las presas."
+  }
+ ]
+}

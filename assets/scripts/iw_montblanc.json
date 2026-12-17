@@ -1,0 +1,209 @@
+{
+ "title": "Subieron al Mont Blanc sin cuerda. Uno se llevó la gloria.",
+ "description": "El 8 de agosto de 1786, el cazador de cristales Jacques Balmat y el médico Michel-Gabriel Paccard, los dos de Chamonix, hicieron la primera ascensión del Mont Blanc, la montaña más alta de los Alpes (unos 4.805-4.808 m según la medición). C. Douglas Milner la describió como una hazaña de resistencia de dos hombres solos, sin cuerda y sin piolet, muy cargados con instrumentos científicos y largos bastones con punta de hierro; el buen tiempo y la luna les permitieron volver con vida. Eric Shipton escribió que la ruta era una que todos los guías creían imposible. Balmat cobró la recompensa que Horace-Bénédict de Saussure había ofrecido 25 años antes al primero que subiera el Mont Blanc, y el rey Víctor Amadeo III le dio el título honorífico «du Mont Blanc». Su relato de la ascensión fue criticado porque restaba importancia a Paccard. Paccard se casó más tarde con una hermana de Balmat. Los dos tienen estatua en Chamonix.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Jacques_Balmat\nhttps://en.wikipedia.org/wiki/Michel-Gabriel_Paccard\nhttps://en.wikipedia.org/wiki/Mont_Blanc\n\nFotos (Wikimedia Commons): Balmat, autor desconocido (dominio público); Paccard, Charles Edward Mathews (dominio público); monumento a Saussure y Balmat, Detroit Publishing Company (dominio público); Mont Blanc, August CY (CC BY 4.0); grabado de 1823 (dominio público); estatua de Paccard, Jean-Pol Grandmont (CC BY 3.0).",
+ "tags": [
+  "Mont Blanc",
+  "Jacques Balmat",
+  "Michel-Gabriel Paccard",
+  "primera ascensión",
+  "Chamonix",
+  "historia del alpinismo",
+  "alpinismo"
+ ],
+ "sources": [
+  {
+   "title": "Jacques Balmat — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jacques_Balmat"
+  },
+  {
+   "title": "Michel-Gabriel Paccard — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Michel-Gabriel_Paccard"
+  },
+  {
+   "title": "Mont Blanc — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mont_Blanc"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "tense cinematic mountain underscore, low strings and soft percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Subieron la montaña más alta de los Alpes sin cuerda y sin piolet. Y luego, uno se quedó con la gloria.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/aafade56ff20755ea8c7b3e06bea94813258b530/assets/media/iw_mb_statue.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Detroit Publishing Company",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Subieron la montaña más alta de los Alpes sin cuerda y sin piolet. Y luego, uno se quedó con la gloria."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El Mont Blanc. Más de cuatro mil ochocientos metros. Los guías creían que aquella ruta era imposible.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/aafade56ff20755ea8c7b3e06bea94813258b530/assets/media/iw_mb_peak.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "August CY",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0"
+     }
+    }
+   ],
+   "narration": "El Mont Blanc. Más de cuatro mil ochocientos metros. Los guías creían que aquella ruta era imposible."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El ocho de agosto de mil setecientos ochenta y seis llegan arriba dos hombres de Chamonix: Jacques Balmat…",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/aafade56ff20755ea8c7b3e06bea94813258b530/assets/media/iw_mb_balmat.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "autor desconocido",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    },
+    {
+     "line": "y el médico Michel-Gabriel Paccard.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/aafade56ff20755ea8c7b3e06bea94813258b530/assets/media/iw_mb_paccard.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Charles Edward Mathews",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "El ocho de agosto de mil setecientos ochenta y seis llegan arriba dos hombres de Chamonix: Jacques Balmat… y el médico Michel-Gabriel Paccard."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Iban cargados con instrumentos científicos y largos bastones con punta de hierro. Volvieron vivos gracias al buen tiempo… y a la luna.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/aafade56ff20755ea8c7b3e06bea94813258b530/assets/media/iw_mb_1823.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "grabado de 1823",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Iban cargados con instrumentos científicos y largos bastones con punta de hierro. Volvieron vivos gracias al buen tiempo… y a la luna."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Balmat cobró el premio que llevaba veinticinco años esperando ganador. El rey le dio un título: Balmat del Mont Blanc. Y contó la historia restando mérito a Paccard.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/aafade56ff20755ea8c7b3e06bea94813258b530/assets/media/iw_mb_balmat.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "autor desconocido",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Balmat cobró el premio que llevaba veinticinco años esperando ganador. El rey le dio un título: Balmat del Mont Blanc. Y contó la historia restando mérito a Paccard."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Hoy los dos tienen estatua en Chamonix. Y Paccard… acabó casándose con la hermana de Balmat.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/aafade56ff20755ea8c7b3e06bea94813258b530/assets/media/iw_mb_paccstat.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Jean-Pol Grandmont",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0"
+     }
+    }
+   ],
+   "narration": "Hoy los dos tienen estatua en Chamonix. Y Paccard… acabó casándose con la hermana de Balmat."
+  }
+ ]
+}

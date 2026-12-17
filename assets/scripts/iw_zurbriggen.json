@@ -1,0 +1,218 @@
+{
+ "title": "Subieron el día de Navidad para ganar a un extranjero",
+ "description": "Aoraki / monte Cook es la montaña más alta de Nueva Zelanda. La primera ascensión conocida fue el 25 de diciembre de 1894, cuando los neozelandeses Tom Fyfe, Jack Clarke y George Graham llegaron a la cima; tras un intento fallido el 20 de diciembre, les empujaba el deseo de que la primera ascensión fuera neozelandesa, ante las noticias de que el estadounidense Edward FitzGerald quería subirla. El guía suizo Matthias Zurbriggen, del grupo de FitzGerald, hizo la segunda ascensión el 14 de marzo de 1895 por la cresta que hoy lleva su nombre; se considera la primera ascensión en solitario, aunque J. Adamson lo acompañó en parte de la subida. Después pasaron diez años sin que nadie volviera a subirla. El 14 de enero de 1897, en la expedición de FitzGerald, Zurbriggen hizo la primera ascensión registrada del Aconcagua, la montaña más alta fuera de Asia, en solitario. FitzGerald no llegó a la cima en ocho intentos entre diciembre de 1896 y febrero de 1897.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook\nhttps://en.wikipedia.org/wiki/Aconcagua\nhttps://en.wikipedia.org/wiki/Matthias_Zurbriggen\n\nFotos (Wikimedia Commons): monte Cook, C.M. Lynch (CC BY-SA 3.0) y Adrian Pingstone (dominio público); Zurbriggen en 1895, Joseph James Kinsey (dominio público); Aconcagua, Daniel Peppes Gauer (CC BY 2.0) y Bjørn Christian Tørrissen (CC BY-SA 4.0); placa en el paso de Monte Moro, Lucignolobrescia (CC BY-SA 4.0).",
+ "tags": [
+  "Matthias Zurbriggen",
+  "Aconcagua",
+  "monte Cook",
+  "Aoraki",
+  "Edward FitzGerald",
+  "primera ascensión",
+  "historia del alpinismo",
+  "alpinismo"
+ ],
+ "sources": [
+  {
+   "title": "Aoraki / Mount Cook — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook"
+  },
+  {
+   "title": "Aconcagua — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aconcagua"
+  },
+  {
+   "title": "Matthias Zurbriggen — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Matthias_Zurbriggen"
+  }
+ ],
+ "overlay": "",
+ "music_prompt": "tense cinematic mountain underscore, low strings and soft percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": [],
+ "scenes": [
+  {
+   "n": 1,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Subieron esta montaña el día de Navidad. Para que no la subiera primero un extranjero.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/7b7cddd876066387f0a78ceb773c7a3fcd393703/assets/media/iw_zb_cook.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "C.M. Lynch",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "Subieron esta montaña el día de Navidad. Para que no la subiera primero un extranjero."
+  },
+  {
+   "n": 2,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El monte Cook, el más alto de Nueva Zelanda. Mil ochocientos noventa y cuatro: se corre la voz de que el estadounidense Edward FitzGerald va a por él. Tres neozelandeses se adelantan.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/7b7cddd876066387f0a78ceb773c7a3fcd393703/assets/media/iw_zb_cook2.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Adrian Pingstone",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "El monte Cook, el más alto de Nueva Zelanda. Mil ochocientos noventa y cuatro: se corre la voz de que el estadounidense Edward FitzGerald va a por él. Tres neozelandeses se adelantan."
+  },
+  {
+   "n": 3,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Pero FitzGerald llevaba un guía suizo: Matthias Zurbriggen.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/7b7cddd876066387f0a78ceb773c7a3fcd393703/assets/media/iw_zb_portrait.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Joseph James Kinsey",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     }
+    }
+   ],
+   "narration": "Pero FitzGerald llevaba un guía suizo: Matthias Zurbriggen."
+  },
+  {
+   "n": 4,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "En marzo de mil ochocientos noventa y cinco, Zurbriggen sube por otra cresta, acompañado solo en parte del camino. Es la primera ascensión en solitario. Y esa cresta hoy lleva su nombre.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/7b7cddd876066387f0a78ceb773c7a3fcd393703/assets/media/iw_zb_cook.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "C.M. Lynch",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "narration": "En marzo de mil ochocientos noventa y cinco, Zurbriggen sube por otra cresta, acompañado solo en parte del camino. Es la primera ascensión en solitario. Y esa cresta hoy lleva su nombre."
+  },
+  {
+   "n": 5,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "Dos años después, FitzGerald va a por el Aconcagua, la montaña más alta fuera de Asia. Ocho intentos. No llega.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/7b7cddd876066387f0a78ceb773c7a3fcd393703/assets/media/iw_zb_acon.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Daniel Peppes Gauer",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     }
+    }
+   ],
+   "narration": "Dos años después, FitzGerald va a por el Aconcagua, la montaña más alta fuera de Asia. Ocho intentos. No llega."
+  },
+  {
+   "n": 6,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El catorce de enero de mil ochocientos noventa y siete, Zurbriggen llega arriba. Solo.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/7b7cddd876066387f0a78ceb773c7a3fcd393703/assets/media/iw_zb_acon2.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Bjørn Christian Tørrissen",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "El catorce de enero de mil ochocientos noventa y siete, Zurbriggen llega arriba. Solo."
+  },
+  {
+   "n": 7,
+   "sfx": "",
+   "keywords": [],
+   "shots": [
+    {
+     "line": "El jefe de la expedición se quedó sin cima. Su guía subió las dos.",
+     "visual_type": "archive",
+     "visual_prompt": "",
+     "reframe": null,
+     "stock_query": "",
+     "archive_query": "",
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/7b7cddd876066387f0a78ceb773c7a3fcd393703/assets/media/iw_zb_plaque.jpg",
+     "media_kind": "image",
+     "fit": "cover",
+     "gen": null,
+     "vfix": 1,
+     "credit": {
+      "author": "Lucignolobrescia",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     }
+    }
+   ],
+   "narration": "El jefe de la expedición se quedó sin cima. Su guía subió las dos."
+  }
+ ]
+}

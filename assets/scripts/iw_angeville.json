@@ -1,0 +1,175 @@
+{
+ "title": "Subió al Mont Blanc a los 44. Por su propio pie.",
+ "description": "Henriette d'Angeville llegó a la cima del Mont Blanc el 4 de septiembre de 1838. Fue la segunda mujer en hacerlo, y se la suele considerar la primera que lo subió por sus propios medios: Maria Paradis (1808) contó que sus guías la llevaron en parte. Siguió escalando 25 años; su última ascensión alpina, al Oldenhorn, fue con 65.\n\nFuente: https://en.wikipedia.org/wiki/Henriette_d%27Angeville\n\nImágenes (Wikimedia Commons): J. Hébert, 1838 (dominio público); grabado anónimo de Maria Paradis (dominio público); Detroit Publishing Company (dominio público); August CY (CC BY 4.0).",
+ "tags": [
+  "Mont Blanc",
+  "Henriette d'Angeville",
+  "alpinismo",
+  "historia del alpinismo",
+  "mujeres en la montaña",
+  "escalada",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Henriette_d%27Angeville",
+   "title": "Henriette d'Angeville - Wikipedia"
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "narration": "En 1838, una mujer de cuarenta y cuatro años subió al Mont Blanc. Y lo hizo con sus propias piernas.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "En 1838, una mujer de cuarenta y cuatro años subió al Mont Blanc. Y lo hizo con sus propias piernas.",
+     "vfix": 1,
+     "credit": {
+      "author": "J. Hébert",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/ee7b946a604d8e45dbe8e166cbc4c51191c40be4/assets/media/iw_ang_heb.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "narration": "Antes solo lo había conseguido otra mujer, Maria Paradis, en 1808. Y según su propio relato, los guías la llevaron en parte a cuestas.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Antes solo lo había conseguido otra mujer, Maria Paradis, en 1808. Y según su propio relato, los guías la llevaron en parte a cuestas.",
+     "vfix": 1,
+     "credit": {
+      "author": "autor desconocido",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/ee7b946a604d8e45dbe8e166cbc4c51191c40be4/assets/media/iw_ang_parad.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "narration": "Henriette d'Angeville llegó a Chamonix con seis guías y seis porteadores. La gente la despidió con vítores.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Henriette d'Angeville llegó a Chamonix con seis guías y seis porteadores. La gente la despidió con vítores.",
+     "vfix": 1,
+     "credit": {
+      "author": "Detroit Publishing Company",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     },
+     "reframe": {
+      "x": 0.5,
+      "y": 0.32,
+      "zoom": 1.5
+     },
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/aafade56ff20755ea8c7b3e06bea94813258b530/assets/media/iw_mb_statue.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "narration": "Salieron a las dos de la madrugada. Sufrió palpitaciones y sueño, pero en la roca trepó tan bien como los hombres.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Salieron a las dos de la madrugada. Sufrió palpitaciones y sueño, pero en la roca trepó tan bien como los hombres.",
+     "vfix": 1,
+     "credit": {
+      "author": "J. Hébert",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     },
+     "reframe": {
+      "x": 0.4,
+      "y": 0.2,
+      "zoom": 2.0
+     },
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/ee7b946a604d8e45dbe8e166cbc4c51191c40be4/assets/media/iw_ang_heb.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "narration": "A la una y cuarto pisó la cima. Brindaron con champán, soltaron palomas y la subieron a hombros.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "A la una y cuarto pisó la cima. Brindaron con champán, soltaron palomas y la subieron a hombros.",
+     "vfix": 1,
+     "credit": {
+      "author": "August CY",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0"
+     },
+     "reframe": {
+      "x": 0.6,
+      "y": 0.42,
+      "zoom": 1.8
+     },
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/aafade56ff20755ea8c7b3e06bea94813258b530/assets/media/iw_mb_peak.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "narration": "Siguió escalando veinticinco años más. Su última cumbre en los Alpes la hizo con sesenta y cinco.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Siguió escalando veinticinco años más. Su última cumbre en los Alpes la hizo con sesenta y cinco.",
+     "vfix": 1,
+     "credit": {
+      "author": "J. Hébert",
+      "source": "Wikimedia Commons",
+      "license": "Dominio público"
+     },
+     "reframe": {
+      "x": 0.45,
+      "y": 0.6,
+      "zoom": 1.3
+     },
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/ee7b946a604d8e45dbe8e166cbc4c51191c40be4/assets/media/iw_ang_heb.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  }
+ ]
+}

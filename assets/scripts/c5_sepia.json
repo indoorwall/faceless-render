@@ -1,0 +1,122 @@
+{
+ "tags": [
+  "sepia",
+  "camuflaje",
+  "cefalópodos",
+  "animales marinos",
+  "animales",
+  "curiosidades",
+  "shorts"
+ ],
+ "title": "No ve los colores. Y los copia en un instante",
+ "scenes": [
+  {
+   "n": 1,
+   "narration": "Este animal no distingue los colores. Y aun así cambia de color en un instante para copiar el fondo.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Este animal no distingue los colores. Y aun así cambia de color en un instante para copiar el fondo.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, natural underwater light, ultra detailed, a common cuttlefish hovering just above a sandy seabed, its skin perfectly matching the sand colour and pattern, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "narration": "Lo hace incluso casi a oscuras. Copia el color, el contraste y hasta la textura de lo que tiene debajo.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Lo hace incluso casi a oscuras. Copia el color, el contraste y hasta la textura de lo que tiene debajo.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, natural underwater light, ultra detailed, a cuttlefish resting on dark rocks at night, barely lit by faint blue moonlight, its mottled skin blending into the rocks, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "narration": "Es la sepia. Su piel puede levantar pinchos y bultos para parecer un alga o una roca.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Es la sepia. Su piel puede levantar pinchos y bultos para parecer un alga o una roca.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, natural underwater light, ultra detailed, extreme close-up of cuttlefish skin with raised spiky papillae and bumps imitating seaweed, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "narration": "Dos sepias a pocos pasos, una en la arena y otra entre algas, se camuflan de formas totalmente distintas.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Dos sepias a pocos pasos, una en la arena y otra entre algas, se camuflan de formas totalmente distintas.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, natural underwater light, ultra detailed, a cuttlefish camouflaged among swaying green algae on a shallow reef, mottled green and brown skin, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "narration": "Tiene las pupilas en forma de W y uno de los cerebros más grandes, para su tamaño, de todos los invertebrados.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Tiene las pupilas en forma de W y uno de los cerebros más grandes, para su tamaño, de todos los invertebrados.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, natural underwater light, ultra detailed, extreme macro of a cuttlefish eye with a distinct W-shaped pupil, iridescent skin around it, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "narration": "Y su tinta dio nombre a un color: el sepia. Un color que ella no puede ver.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Y su tinta dio nombre a un color: el sepia. Un color que ella no puede ver.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, natural underwater light, ultra detailed, a cuttlefish jetting away and leaving a cloud of dark brown ink in clear blue water, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  }
+ ],
+ "overlay": "CURIOSIDADES DE LAS SEPIAS",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Cuttlefish",
+   "title": "Cuttlefish — Wikipedia"
+  }
+ ],
+ "music_meta": {
+  "sec": 180,
+  "prompt": "curious playful underscore with light percussion",
+  "library": true
+ },
+ "description": "Las sepias (familia Sepiidae) son moluscos cefalópodos, parientes de calamares y pulpos. Pueden cambiar rápidamente el color de su piel para imitar su entorno y crear patrones complejos, a pesar de no poder percibir los colores, gracias a los cromatóforos y otros mecanismos que aún no se entienden del todo. Se las ha visto igualar el color, el contraste y la textura del fondo incluso casi a oscuras. También cambian la textura de la piel, que puede formar pequeños pinchos, bultos o láminas para parecerse a algas o rocas. Una sepia en la arena y otra a pocos pasos entre algas se camuflan de formas muy distintas. Tienen pupilas en forma de W y una de las mayores proporciones entre cerebro y cuerpo de todos los invertebrados. La palabra griega y latina para sepia dio nombre al color sepia, por el pigmento marrón de su tinta.\n\nFuente:\nhttps://en.wikipedia.org/wiki/Cuttlefish",
+ "music_prompt": "curious playful underscore with light percussion",
+ "thumbnail_text": "",
+ "thumbnail_texts": [],
+ "thumbnail_prompt": "",
+ "thumbnail_concepts": []
+}

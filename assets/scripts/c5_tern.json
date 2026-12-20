@@ -1,0 +1,163 @@
+{
+ "title": "Cien gramos. Y vuela 96.000 km en diez meses",
+ "description": "El charrán ártico hace la migración más larga conocida del reino animal: un ejemplar de las islas Farne recorrió unos 96.000 km en diez meses (estudio 2015-2017), y los de Groenlandia e Islandia hacen de media 70.900 km al año (estudio de 2010). Ve dos veranos al año.\n\nFuente: https://en.wikipedia.org/wiki/Arctic_tern\n\nFotos (Wikimedia Commons): Charles J. Sharp (CC BY-SA 4.0), AWeith (CC BY-SA 4.0).",
+ "tags": [
+  "charrán ártico",
+  "migración",
+  "aves",
+  "animales",
+  "curiosidades",
+  "récords animales",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+   "title": "Arctic tern - Wikipedia"
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "narration": "Este pájaro de cien gramos voló noventa y seis mil kilómetros en solo diez meses.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Este pájaro de cien gramos voló noventa y seis mil kilómetros en solo diez meses.",
+     "vfix": 1,
+     "credit": {
+      "author": "Charles J. Sharp",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/c07dffbabf83e65a3042e78a61f47e6b36cf8732/assets/media/c5_tern_flight.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "narration": "Más del doble de la vuelta a la Tierra. Es la migración más larga que se conoce.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Más del doble de la vuelta a la Tierra. Es la migración más larga que se conoce.",
+     "vfix": 1,
+     "credit": {
+      "author": "AWeith",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/c07dffbabf83e65a3042e78a61f47e6b36cf8732/assets/media/c5_tern_attack.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "narration": "Es el charrán ártico. Cría en el Ártico y pasa el verano del sur junto al hielo de la Antártida.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Es el charrán ártico. Cría en el Ártico y pasa el verano del sur junto al hielo de la Antártida.",
+     "vfix": 1,
+     "credit": {
+      "author": "Charles J. Sharp",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/c07dffbabf83e65a3042e78a61f47e6b36cf8732/assets/media/c5_tern_flatey.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "narration": "Así vive dos veranos al año. Ningún otro ser vivo ve tanta luz del día.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Así vive dos veranos al año. Ningún otro ser vivo ve tanta luz del día.",
+     "vfix": 1,
+     "credit": {
+      "author": "Charles J. Sharp",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/c07dffbabf83e65a3042e78a61f47e6b36cf8732/assets/media/c5_tern_hover.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "narration": "No vuela en línea recta: da rodeos para aprovechar los vientos. Un pollo anillado en Inglaterra llegó a Australia tres meses después de echar a volar.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "No vuela en línea recta: da rodeos para aprovechar los vientos. Un pollo anillado en Inglaterra llegó a Australia tres meses después de echar a volar.",
+     "vfix": 1,
+     "credit": {
+      "author": "Charles J. Sharp",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/c07dffbabf83e65a3042e78a61f47e6b36cf8732/assets/media/c5_tern_juv.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "narration": "Si vive treinta años, recorre unos dos millones cuatrocientos mil kilómetros. Más de tres viajes de ida y vuelta a la Luna. Con cien gramos.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Si vive treinta años, recorre unos dos millones cuatrocientos mil kilómetros. Más de tres viajes de ida y vuelta a la Luna. Con cien gramos.",
+     "vfix": 1,
+     "credit": {
+      "author": "Charles J. Sharp",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     },
+     "reframe": {
+      "x": 0.5,
+      "y": 0.45,
+      "zoom": 1.3
+     },
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/c07dffbabf83e65a3042e78a61f47e6b36cf8732/assets/media/c5_tern_flight.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  }
+ ]
+}

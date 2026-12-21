@@ -1,0 +1,111 @@
+{
+ "title": "Vive al menos 272 años. Y es el pez más lento",
+ "description": "El tiburón de Groenlandia es el vertebrado más longevo que se conoce: al menos 272 años, y el ejemplar más viejo estudiado se estimó en unos 392 años (±120), por datación con carbono 14 del cristalino de sus ojos. Madura hacia los 150 años, la gestación se estima en 8-18 años y nada más despacio que cualquier pez de su tamaño.\n\nFuente: https://en.wikipedia.org/wiki/Greenland_shark",
+ "tags": [
+  "tiburón de Groenlandia",
+  "longevidad",
+  "tiburones",
+  "animales marinos",
+  "animales",
+  "curiosidades",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Greenland_shark",
+   "title": "Greenland shark - Wikipedia"
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "narration": "Este tiburón vive al menos doscientos setenta y dos años. Es el vertebrado más longevo que se conoce.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Este tiburón vive al menos doscientos setenta y dos años. Es el vertebrado más longevo que se conoce.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, natural deep sea light, a Greenland shark (Somniosus microcephalus), thickset grey-brown body, short rounded snout, very small dorsal and pectoral fins, small pale eyes gliding slowly through dark icy Arctic water, ice above, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "narration": "Y no es adulto hasta los ciento cincuenta. Las crías pasan entre ocho y dieciocho años dentro de su madre.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Y no es adulto hasta los ciento cincuenta. Las crías pasan entre ocho y dieciocho años dentro de su madre.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, dim blue Arctic water, a huge old a Greenland shark (Somniosus microcephalus), thickset grey-brown body, short rounded snout, very small dorsal and pectoral fins, small pale eyes seen from the side near the seabed, scarred skin, slow and calm, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "narration": "Es el tiburón de Groenlandia. Vive en aguas heladas, a veces a más de mil metros, y nada más despacio que cualquier pez de su tamaño.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Es el tiburón de Groenlandia. Vive en aguas heladas, a veces a más de mil metros, y nada más despacio que cualquier pez de su tamaño.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, almost black deep ocean, faint light beam from above, a Greenland shark (Somniosus microcephalus), thickset grey-brown body, short rounded snout, very small dorsal and pectoral fins, small pale eyes swimming very slowly in the abyss, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "narration": "Aun así, en su estómago han aparecido focas, e incluso un reno entero.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Aun así, en su estómago han aparecido focas, e incluso un reno entero.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, underwater Arctic scene, a Greenland shark (Somniosus microcephalus), thickset grey-brown body, short rounded snout, very small dorsal and pectoral fins, small pale eyes approaching a sleeping seal resting under sea ice, tense, dim light, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "narration": "Su edad se calculó con carbono catorce, en el cristalino de sus ojos. El más viejo estudiado rondaba los trescientos noventa años.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Su edad se calculó con carbono catorce, en el cristalino de sus ojos. El más viejo estudiado rondaba los trescientos noventa años.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, extreme close-up of the small pale eye of a Greenland shark (Somniosus microcephalus), thickset grey-brown body, short rounded snout, very small dorsal and pectoral fins, small pale eyes, dark water, tiny particles floating, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "narration": "El pez más lento para su tamaño… es el vertebrado que más vive.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "El pez más lento para su tamaño… es el vertebrado que más vive.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, wide shot, a Greenland shark (Somniosus microcephalus), thickset grey-brown body, short rounded snout, very small dorsal and pectoral fins, small pale eyes slowly disappearing into deep dark blue Arctic water beneath floating ice, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  }
+ ]
+}

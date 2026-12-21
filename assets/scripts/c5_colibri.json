@@ -1,0 +1,111 @@
+{
+ "title": "Su corazón late 1.260 veces por minuto",
+ "description": "El colibrí tiene el metabolismo más alto de todos los vertebrados. Se han medido 1.260 latidos por minuto (colibrí gorjiazul), hasta 99 aleteos por segundo al quedarse quieto en el aire (colibrí abejorro) y un gasto equivalente a 150.000 calorías humanas al día. De noche entra en letargo: el corazón baja a unos 50-180 latidos y la temperatura puede caer de 40 a 18 °C.\n\nFuente: https://en.wikipedia.org/wiki/Hummingbird",
+ "tags": [
+  "colibrí",
+  "corazón",
+  "aves",
+  "metabolismo",
+  "animales",
+  "curiosidades",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hummingbird",
+   "title": "Hummingbird - Wikipedia"
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "narration": "El corazón de este pájaro puede latir mil doscientas sesenta veces por minuto.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "El corazón de este pájaro puede latir mil doscientas sesenta veces por minuto.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, natural light, a tiny hummingbird hovering in front of a red tubular flower, wings blurred with speed, shallow depth of field, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "narration": "Y por la noche lo frena a entre cincuenta y ciento ochenta latidos. Entra en un sueño profundo: el letargo.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Y por la noche lo frena a entre cincuenta y ciento ochenta latidos. Entra en un sueño profundo: el letargo.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, night, moonlight, a tiny hummingbird asleep motionless on a thin branch, feathers fluffed, eyes closed, dark blue background, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "narration": "Es el colibrí. Tiene el metabolismo más alto de todos los vertebrados.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Es el colibrí. Tiene el metabolismo más alto de todos los vertebrados.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, macro close-up of an iridescent green hummingbird perched, shimmering throat feathers, soft background, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "narration": "Bate las alas hasta noventa y nueve veces por segundo para quedarse quieto en el aire.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Bate las alas hasta noventa y nueve veces por segundo para quedarse quieto en el aire.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, high-speed photography, a hummingbird frozen in mid-air hovering, wings in a figure-eight blur, flower nearby, bright light, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "narration": "Gasta tanto que, a nuestra escala, serían ciento cincuenta mil calorías al día: diez veces lo que quema un maratoniano.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Gasta tanto que, a nuestra escala, serían ciento cincuenta mil calorías al día: diez veces lo que quema un maratoniano.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, a hummingbird drinking nectar from a flower with its long tongue visible, many flowers around, morning sun, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "narration": "De noche, su cuerpo puede bajar de cuarenta grados a dieciocho. Y al amanecer, ese corazón vuelve a pasar de mil.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "De noche, su cuerpo puede bajar de cuarenta grados a dieciocho. Y al amanecer, ese corazón vuelve a pasar de mil.",
+     "visual_type": "ai",
+     "visual_prompt": "cinematic nature documentary photo, vertical 9:16, ultra detailed, dawn light, a hummingbird taking off from a branch at sunrise, warm golden glow, wings opening, no text, no numbers, no letters, no logos, no signs",
+     "stock_query": "",
+     "archive_query": ""
+    }
+   ]
+  }
+ ]
+}

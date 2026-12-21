@@ -1,0 +1,159 @@
+{
+ "title": "La primera mujer en el K2. Nunca volvió del Kangchenjunga",
+ "description": "Wanda Rutkiewicz (1943-1992), ingeniera polaca, fue la primera europea en la cima del Everest (16 de octubre de 1978, el día en que Karol Wojtyła fue elegido papa) y la primera mujer en el K2 (1986, sin oxígeno embotellado). En 1992 desapareció en el Kangchenjunga, el que habría sido su noveno ochomil; su cuerpo no se ha encontrado.\n\nFuente: https://en.wikipedia.org/wiki/Wanda_Rutkiewicz\n\nImágenes de montaña (Wikimedia Commons): Pavel Novak (CC BY-SA 2.5), Moving Mountains Trust (CC BY 2.0), Zacharie Grossen (CC BY-SA 4.0), Syed Hasan Shabbar (CC BY-SA 4.0), Sumita Roy Dutta (CC BY-SA 4.0), Tanweer Morshed (CC BY-SA 4.0).",
+ "tags": [
+  "Wanda Rutkiewicz",
+  "K2",
+  "Everest",
+  "Kangchenjunga",
+  "ochomiles",
+  "alpinismo",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Wanda_Rutkiewicz",
+   "title": "Wanda Rutkiewicz - Wikipedia"
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "narration": "En 1978, una ingeniera polaca subió al Everest con anemia. Llevaba inyecciones de hierro para no perder el conocimiento.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "En 1978, una ingeniera polaca subió al Everest con anemia. Llevaba inyecciones de hierro para no perder el conocimiento.",
+     "vfix": 1,
+     "credit": {
+      "author": "Pavel Novak",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.5"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/d1ac99dea478ba9ce48f2660da54d9104aa63c5f/assets/media/iw_everest_kalapatthar.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "narration": "Era Wanda Rutkiewicz, la primera europea en la cima del Everest. Ese mismo día, un polaco fue elegido papa.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Era Wanda Rutkiewicz, la primera europea en la cima del Everest. Ese mismo día, un polaco fue elegido papa.",
+     "vfix": 1,
+     "credit": {
+      "author": "Moving Mountains Trust",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/d1ac99dea478ba9ce48f2660da54d9104aa63c5f/assets/media/iw_western_cwm.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "narration": "En 1986 fue la primera mujer en subir el K2. Sin oxígeno embotellado.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "En 1986 fue la primera mujer en subir el K2. Sin oxígeno embotellado.",
+     "vfix": 1,
+     "credit": {
+      "author": "Zacharie Grossen",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_k2_chogori.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "narration": "Pero aquel verano murieron trece escaladores en el K2. Entre ellos, Liliane y Maurice Barrard, los jefes de su expedición, al bajar.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Pero aquel verano murieron trece escaladores en el K2. Entre ellos, Liliane y Maurice Barrard, los jefes de su expedición, al bajar.",
+     "vfix": 1,
+     "credit": {
+      "author": "Syed Hasan Shabbar",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_k2_camp4.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "narration": "Quería ser la primera mujer en los catorce ochomiles. En 1992, con cuarenta y nueve años, fue a por el noveno: el Kangchenjunga.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "Quería ser la primera mujer en los catorce ochomiles. En 1992, con cuarenta y nueve años, fue a por el noveno: el Kangchenjunga.",
+     "vfix": 1,
+     "credit": {
+      "author": "Sumita Roy Dutta",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/d1ac99dea478ba9ce48f2660da54d9104aa63c5f/assets/media/iw_nuptse_lhotse.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "narration": "El último que la vio con vida fue el mexicano Carlos Carsolio. Estaba débil, pero no quiso bajar. Su cuerpo nunca se ha encontrado.",
+   "visual_type": "ai",
+   "shots": [
+    {
+     "fit": "cover",
+     "line": "El último que la vio con vida fue el mexicano Carlos Carsolio. Estaba débil, pero no quiso bajar. Su cuerpo nunca se ha encontrado.",
+     "vfix": 1,
+     "credit": {
+      "author": "Tanweer Morshed",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0"
+     },
+     "reframe": null,
+     "media_url": "https://raw.githubusercontent.com/indoorwall/faceless-render/0464d3d4fb01bcf7e029126bcb5086f8c3b62bda/assets/media/iw_annapurna_sunrise.jpg",
+     "media_kind": "image",
+     "stock_query": "",
+     "visual_type": "archive",
+     "archive_query": ""
+    }
+   ]
+  }
+ ]
+}

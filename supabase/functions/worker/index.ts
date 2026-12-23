@@ -399,6 +399,14 @@ async function claude(model: string, system: string, user: string, opts: { searc
     text += (d.content ?? []).filter((b: any) => b.type === "text").map((b: any) => b.text).join("");
     stop = d.stop_reason ?? "";
     if (d.stop_reason === "pause_turn") { messages.push({ role: "assistant", content: d.content }); continue; }
+    // Si se corta por el tope de tokens, se continúa desde donde iba (prefill) en vez de rehacer
+    // el guion entero: antes esto lanzaba error y el trabajo se repetía hasta 3 veces (gastaba IA
+    // y dejaba el vídeo sin hacer). El tope de palabras/validación se comprueba igual después.
+    if (d.stop_reason === "max_tokens") {
+      // deno-lint-ignore no-explicit-any
+      const parcial = (d.content ?? []).filter((b: any) => b.type === "text").map((b: any) => b.text).join("").trimEnd();
+      if (parcial) { messages.push({ role: "assistant", content: parcial }); continue; }
+    }
     break;
   }
   return { text, inTok, outTok, searches, model, stop, batch: !!opts.batch };
